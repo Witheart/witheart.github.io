@@ -1,0 +1,21 @@
+{
+  "name": "Witheart的小窝",
+  "short_name": "Witheart",
+  "description": "Witheart的小窝 - 记录生活点滴，分享技术心得",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#383b43",
+  "icons": [
+    {
+      "src": "/assets/favicon/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/favicon/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

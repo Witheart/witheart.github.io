@@ -38,9 +38,9 @@ Errors were encountered while processing:
 但是libjpeg62-turbo这个包在apt软件源中不存在，使用下面的方式安装：
 
 ```bash
-wget http://ftp.debian.org/debian/pool/main/libj/libjpeg-turbo/libjpeg62-turbo_2.1.5-2_arm64.debsudo apt install libjpeg62-turbo:arm64^C
+wget http://ftp.debian.org/debian/pool/main/libj/libjpeg-turbo/libjpeg62-turbo_2.1.5-2_arm64.deb
 
-sudo apt install libjpeg62-turbo:arm64
+sudo apt install ./libjpeg62-turbo_2.1.5-2_arm64.deb
 
 ```
 

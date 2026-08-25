@@ -111,17 +111,17 @@
         el.style.height = cell + 'px';
         el.style.borderRadius = '2px';
         if (inWindow) {
-          (function (c, k) {
-            el.addEventListener('mouseenter', function () {
+          (function (cellEl, c, k) {
+            cellEl.addEventListener('mouseenter', function () {
               tip.textContent = tipFor(c, k, true);
-              var r = el.getBoundingClientRect();
+              var r = cellEl.getBoundingClientRect();
               tip.style.left = (r.left + r.width / 2) + 'px';
               tip.style.top = (r.top - 6) + 'px';
               tip.style.transform = 'translate(-50%, -100%)';
               tip.classList.add('show');
             });
-            el.addEventListener('mouseleave', function () { tip.classList.remove('show'); });
-          })(cnt, key);
+            cellEl.addEventListener('mouseleave', function () { tip.classList.remove('show'); });
+          })(el, cnt, key);
         }
         root.appendChild(el);
       }

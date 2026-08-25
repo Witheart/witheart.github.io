@@ -6,7 +6,7 @@ layout: single
 
 {% assign act = site.data.activity %}
 
-<h2>这一年，笔没有停。</h2>
+<h2 class="activity-title">这一年，笔没有停。</h2>
 
 <div class="activity-stats">
   <div class="stat">

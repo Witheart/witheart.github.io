@@ -267,7 +267,9 @@ pre.highlight .clipboard-copy-button { color: #57606a; }
   margin: 1.1em 0 1.5em;
 
   .stat { display: flex; flex-direction: column; }
-  .stat-num { font-size: 1.9em; font-weight: 700; line-height: 1.1; color: #24292e; }
+  .stat-num { font-size: 1.9em; font-weight: 500; line-height: 1.1; color: #57606a; }
+.activity-title { font-weight: 500; color: #57606a; }
+[data-theme="dark"] .activity-title { color: #8b949e; }
   .stat-label { font-size: 0.78em; color: #57606a; margin-top: 0.2em; }
   .stat-sub { font-size: 0.72em; color: #8b949e; margin-top: 0.1em; }
 }

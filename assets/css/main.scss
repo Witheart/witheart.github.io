@@ -258,3 +258,111 @@ pre.highlight .clipboard-copy-button { color: #57606a; }
   background: rgba(234, 234, 234, 0.35);
 }
 
+// ===== 笔耕日历（更新活跃度热力图）=====
+// 统计卡片
+.activity-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6em 3em;
+  margin: 1.1em 0 1.5em;
+
+  .stat { display: flex; flex-direction: column; }
+  .stat-num { font-size: 1.9em; font-weight: 700; line-height: 1.1; color: #24292e; }
+  .stat-label { font-size: 0.78em; color: #57606a; margin-top: 0.2em; }
+  .stat-sub { font-size: 0.72em; color: #8b949e; margin-top: 0.1em; }
+}
+[data-theme="dark"] .activity-stats .stat-num { color: #eaeaea; }
+[data-theme="dark"] .activity-stats .stat-label { color: #8b949e; }
+[data-theme="dark"] .activity-stats .stat-sub { color: #6e7681; }
+
+// 热力图外层（移动端横向滚动）
+.activity-heatmap-wrap,
+.activity-strip-wrap {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+// 星期/月份标签
+.activity-weekday {
+  text-align: right;
+  padding-right: 5px;
+  font-size: 0.72em;
+  color: #57606a;
+  box-sizing: content-box;
+  white-space: nowrap;
+}
+.activity-month {
+  font-size: 0.72em;
+  color: #57606a;
+  white-space: nowrap;
+}
+[data-theme="dark"] .activity-weekday,
+[data-theme="dark"] .activity-month { color: #8b949e; }
+
+// 单元格：GitHub 五档绿色
+.activity-cell {
+  box-sizing: border-box;
+}
+.activity-cell.lv0, .activity-cell { background: #ebedf0; }
+.activity-cell.lv1 { background: #9be9a8; }
+.activity-cell.lv2 { background: #40c463; }
+.activity-cell.lv3 { background: #30a14e; }
+.activity-cell.lv4 { background: #216e39; }
+.activity-cell.out { background: transparent; }
+[data-theme="dark"] .activity-cell, [data-theme="dark"] .activity-cell.lv0 { background: #2d333b; }
+[data-theme="dark"] .activity-cell.lv1 { background: #0e4429; }
+[data-theme="dark"] .activity-cell.lv2 { background: #006d32; }
+[data-theme="dark"] .activity-cell.lv3 { background: #26a641; }
+[data-theme="dark"] .activity-cell.lv4 { background: #39d353; }
+
+// 图例
+.activity-legend {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+  justify-content: flex-end;
+  margin: 0.7em 0 0;
+  font-size: 0.72em;
+  color: #57606a;
+}
+.activity-legend .sw {
+  width: 11px;
+  height: 11px;
+  border-radius: 2px;
+}
+.activity-legend .sw, .activity-legend .sw.l0 { background: #ebedf0; }
+.activity-legend .sw.l1 { background: #9be9a8; }
+.activity-legend .sw.l2 { background: #40c463; }
+.activity-legend .sw.l3 { background: #30a14e; }
+.activity-legend .sw.l4 { background: #216e39; }
+[data-theme="dark"] .activity-legend .sw, [data-theme="dark"] .activity-legend .sw.l0 { background: #2d333b; }
+[data-theme="dark"] .activity-legend .sw.l1 { background: #0e4429; }
+[data-theme="dark"] .activity-legend .sw.l2 { background: #006d32; }
+[data-theme="dark"] .activity-legend .sw.l3 { background: #26a641; }
+[data-theme="dark"] .activity-legend .sw.l4 { background: #39d353; }
+
+// 悬浮提示
+.activity-tooltip {
+  position: fixed;
+  z-index: 4000;
+  pointer-events: none;
+  background: #24292e;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 0.72em;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  transition: opacity 0.1s;
+  white-space: nowrap;
+}
+.activity-tooltip.show { opacity: 1; }
+
+// 首页迷你条标题
+.activity-strip-caption {
+  margin: 0 0 0.4em;
+  font-size: 0.9em;
+  color: #57606a;
+}
+[data-theme="dark"] .activity-strip-caption { color: #8b949e; }
+

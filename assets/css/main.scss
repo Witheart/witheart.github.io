@@ -466,7 +466,7 @@ pre.highlight .clipboard-copy-button { color: #57606a; }
   .record-disc {
     position: absolute;
     top: 0;
-    right: -35px; // 唱片从右缘探出（约 1/4 在屏外）
+    right: -30px; // 唱片从右缘探出
     width: 150px;
     height: 150px;
     border-radius: 50%;
@@ -506,8 +506,8 @@ pre.highlight .clipboard-copy-button { color: #57606a; }
 
   .record-tonearm {
     position: absolute;
-    left: 104px;
-    top: -6px;
+    left: 102px;
+    top: -2px;
     z-index: 3;
     transition: transform 0.5s ease;
   }
@@ -515,7 +515,7 @@ pre.highlight .clipboard-copy-button { color: #57606a; }
 
   .record-play-toggle {
     position: absolute;
-    left: 50%;
+    left: 105px;
     top: 50%;
     transform: translate(-50%, -50%);
     width: 38px;

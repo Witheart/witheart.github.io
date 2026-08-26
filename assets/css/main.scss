@@ -444,7 +444,7 @@ pre.highlight .clipboard-copy-button { color: #57606a; }
     left: auto;
     bottom: auto;
     transform: translateY(-50%);
-    width: 128px;
+    width: 96px;
     height: 192px;
     background: transparent;
     border: none;
@@ -462,14 +462,14 @@ pre.highlight .clipboard-copy-button { color: #57606a; }
   .record-player .song-title { display: block; }
 
   .record-wrapper {
-    position: relative;
+    position: absolute;
+    top: 0;
+    right: -48px;
     width: 192px;
     height: 192px;
-    margin-left: -64px;
     display: flex;
     align-items: center;
     justify-content: center;
-    clip-path: inset(0 35% 0 0);
     background: transparent;
   }
 
@@ -613,9 +613,7 @@ pre.highlight .clipboard-copy-button { color: #57606a; }
 
 @keyframes glowPulse { 0% { opacity: 0.2; stroke-width: 16; } 100% { opacity: 0.7; stroke-width: 28; } }
 @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-@media (min-width: 1500px) {
-  .record.spinning { animation: spin 2s linear infinite; }
-}
+.record.spinning { animation: spin 2s linear infinite; }
 
 // 底部条时，回到顶部按钮上移避让
 @media (max-width: 1499px) {

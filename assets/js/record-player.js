@@ -9,15 +9,41 @@
   var barBtn = document.getElementById('record-bar-toggle');
   if (!audio || !player || !wrapper || !record) return;
 
+  // 逐帧驱动旋转：角度持久保存在内存，暂停时锁定当前角度，不复位、不跳转
+  var rotation = 0;
+  var animId = null;
+  var lastTimestamp = 0;
+  var SPEED = 180; // 度/秒
+
+  function rotateLoop(timestamp) {
+    if (!lastTimestamp) lastTimestamp = timestamp;
+    var delta = (timestamp - lastTimestamp) / 1000;
+    lastTimestamp = timestamp;
+    rotation += delta * SPEED;
+    record.style.transform = 'rotate(' + rotation + 'deg)';
+    animId = requestAnimationFrame(rotateLoop);
+  }
+
+  function startSpin() {
+    if (animId) return;
+    lastTimestamp = 0;
+    animId = requestAnimationFrame(rotateLoop);
+  }
+
+  function stopSpin() {
+    if (animId) { cancelAnimationFrame(animId); animId = null; }
+    lastTimestamp = 0;
+  }
+
   function setPlaying(playing) {
     if (playing) {
       player.classList.add('is-playing');
       wrapper.classList.add('playing');
-      record.classList.add('spinning');
+      startSpin();
     } else {
       player.classList.remove('is-playing');
       wrapper.classList.remove('playing');
-      record.classList.remove('spinning');
+      stopSpin();
     }
   }
 

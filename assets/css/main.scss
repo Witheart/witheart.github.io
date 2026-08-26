@@ -490,7 +490,7 @@ pre.highlight .clipboard-copy-button { color: #57606a; }
       inset 0 0 8px rgba(255, 255, 255, 0.03),
       0 0 30px rgba(255, 255, 255, 0.04),
       3.2px 0 9.6px rgba(0, 0, 0, 0.06);
-    transition: transform 0.1s linear, box-shadow 0.4s ease;
+    transition: box-shadow 0.4s ease;
     will-change: transform;
   }
   .record::after {
@@ -612,8 +612,6 @@ pre.highlight .clipboard-copy-button { color: #57606a; }
 }
 
 @keyframes glowPulse { 0% { opacity: 0.2; stroke-width: 16; } 100% { opacity: 0.7; stroke-width: 28; } }
-@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-.record.spinning { animation: spin 2s linear infinite; }
 
 // 底部条时，回到顶部按钮上移避让
 @media (max-width: 1499px) {

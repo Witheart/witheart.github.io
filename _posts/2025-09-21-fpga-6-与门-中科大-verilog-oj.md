@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/6-与门-中科大-verilog-oj/
+share_link: /s/66sA6Z/
+redirect_from:
+  - /s/66sA6Z/
 toc: true
 ---
 

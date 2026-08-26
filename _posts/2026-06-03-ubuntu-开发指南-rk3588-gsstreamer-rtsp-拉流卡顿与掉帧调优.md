@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk3588-gsstreamer-rtsp-拉流卡顿与掉帧调优/
+share_link: /s/7i26lR/
+redirect_from:
+  - /s/7i26lR/
 toc: true
 ---
 

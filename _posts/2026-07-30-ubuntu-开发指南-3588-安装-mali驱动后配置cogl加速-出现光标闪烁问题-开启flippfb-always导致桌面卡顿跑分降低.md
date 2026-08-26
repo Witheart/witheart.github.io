@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/3588-安装-mali驱动后配置cogl加速-出现光标闪烁问题-开启flippfb-always导致桌面卡顿跑分降低/
+share_link: /s/6AoN6h/
+redirect_from:
+  - /s/6AoN6h/
 toc: true
 ---
 

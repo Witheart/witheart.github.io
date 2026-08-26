@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/构建根文件系统由于没有设置密码导致串口无法登录root的问题/
+share_link: /s/H4RMAo/
+redirect_from:
+  - /s/H4RMAo/
 toc: true
 ---
 

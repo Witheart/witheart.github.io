@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核设计与实现 —— 笔记"
 permalink: /linux内核设计与实现-笔记/linux-flusher-线程/
+share_link: /s/CLS0I5/
+redirect_from:
+  - /s/CLS0I5/
 toc: true
 ---
 

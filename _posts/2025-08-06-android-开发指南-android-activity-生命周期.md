@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-activity-生命周期/
+share_link: /s/5teTFo/
+redirect_from:
+  - /s/5teTFo/
 toc: true
 ---
 

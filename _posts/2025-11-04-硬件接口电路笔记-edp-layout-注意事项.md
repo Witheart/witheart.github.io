@@ -7,6 +7,9 @@ categories:
 tags:
   - "硬件接口电路笔记"
 permalink: /硬件接口电路笔记/edp-layout-注意事项/
+share_link: /s/EJBbJx/
+redirect_from:
+  - /s/EJBbJx/
 toc: true
 ---
 

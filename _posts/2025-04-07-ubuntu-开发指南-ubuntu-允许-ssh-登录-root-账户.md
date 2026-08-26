@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-允许-ssh-登录-root-账户/
+share_link: /s/ITkGkc/
+redirect_from:
+  - /s/ITkGkc/
 toc: true
 ---
 

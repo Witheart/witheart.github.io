@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/gnome-shell-常用命令/
+share_link: /s/AmYqSM/
+redirect_from:
+  - /s/AmYqSM/
 toc: true
 ---
 

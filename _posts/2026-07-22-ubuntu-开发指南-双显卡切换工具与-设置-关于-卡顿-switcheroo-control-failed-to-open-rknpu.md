@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/双显卡切换工具与-设置-关于-卡顿-switcheroo-control-failed-to-open-rknpu/
+share_link: /s/8pYHKe/
+redirect_from:
+  - /s/8pYHKe/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/3588-android-13-预装apk失败-不再使用apps-mk/
+share_link: /s/9hcF0k/
+redirect_from:
+  - /s/9hcF0k/
 toc: true
 ---
 

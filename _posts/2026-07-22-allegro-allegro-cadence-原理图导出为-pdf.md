@@ -7,6 +7,9 @@ categories:
 tags:
   - "Allegro"
 permalink: /allegro/allegro-cadence-原理图导出为-pdf/
+share_link: /s/BMVkF7/
+redirect_from:
+  - /s/BMVkF7/
 toc: true
 ---
 

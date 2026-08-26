@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu用户改名后无法ssh登录-账户被锁定-access-denied/
+share_link: /s/5Gv3OJ/
+redirect_from:
+  - /s/5Gv3OJ/
 toc: true
 ---
 

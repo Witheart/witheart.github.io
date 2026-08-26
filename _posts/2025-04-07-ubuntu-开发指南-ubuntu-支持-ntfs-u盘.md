@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-支持-ntfs-u盘/
+share_link: /s/AAQNMU/
+redirect_from:
+  - /s/AAQNMU/
 toc: true
 ---
 

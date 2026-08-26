@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-下命令行可视化系统资源占用/
+share_link: /s/BV48Yd/
+redirect_from:
+  - /s/BV48Yd/
 toc: true
 ---
 

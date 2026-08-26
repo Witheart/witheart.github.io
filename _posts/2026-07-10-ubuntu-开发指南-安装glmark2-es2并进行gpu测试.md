@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/安装glmark2-es2并进行gpu测试/
+share_link: /s/D8T2F1/
+redirect_from:
+  - /s/D8T2F1/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/什么是-qemu-user-static/
+share_link: /s/79Or9i/
+redirect_from:
+  - /s/79Or9i/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/rk-adb-调试方式/
+share_link: /s/uUgtmc/
+redirect_from:
+  - /s/uUgtmc/
 toc: true
 ---
 

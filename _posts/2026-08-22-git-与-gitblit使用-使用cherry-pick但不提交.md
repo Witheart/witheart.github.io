@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/使用cherry-pick但不提交/
+share_link: /s/2HPXgZ/
+redirect_from:
+  - /s/2HPXgZ/
 toc: true
 ---
 

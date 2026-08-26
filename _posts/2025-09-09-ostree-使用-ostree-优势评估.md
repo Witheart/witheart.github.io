@@ -7,6 +7,9 @@ categories:
 tags:
   - "OSTree 使用"
 permalink: /ostree-使用/ostree-优势评估/
+share_link: /s/I5r8PD/
+redirect_from:
+  - /s/I5r8PD/
 toc: true
 ---
 

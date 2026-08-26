@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu两种ntp服务对比/
+share_link: /s/4vMS2X/
+redirect_from:
+  - /s/4vMS2X/
 toc: true
 ---
 

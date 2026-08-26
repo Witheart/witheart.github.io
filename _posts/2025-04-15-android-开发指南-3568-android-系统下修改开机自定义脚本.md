@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/3568-android-系统下修改开机自定义脚本/
+share_link: /s/DDdOoT/
+redirect_from:
+  - /s/DDdOoT/
 toc: true
 ---
 

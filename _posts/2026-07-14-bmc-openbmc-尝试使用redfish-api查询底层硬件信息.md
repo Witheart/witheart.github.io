@@ -7,6 +7,9 @@ categories:
 tags:
   - "BMC"
 permalink: /bmc/openbmc-尝试使用redfish-api查询底层硬件信息/
+share_link: /s/3YkEaG/
+redirect_from:
+  - /s/3YkEaG/
 toc: true
 ---
 

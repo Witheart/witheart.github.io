@@ -7,6 +7,9 @@ categories:
 tags:
   - "VSCode使用"
 permalink: /vscode使用/vscode禁止自动升级/
+share_link: /s/CrzFlS/
+redirect_from:
+  - /s/CrzFlS/
 toc: true
 ---
 

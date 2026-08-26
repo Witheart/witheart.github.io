@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-软键盘相关知识/
+share_link: /s/GGxwZ2/
+redirect_from:
+  - /s/GGxwZ2/
 toc: true
 ---
 

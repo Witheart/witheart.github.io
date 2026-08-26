@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk3588-配置显卡栈显卡驱动配置-libmali-桌面加速/
+share_link: /s/7otJ8d/
+redirect_from:
+  - /s/7otJ8d/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "MIT 6.S081 操作系统笔记"
 permalink: /mit-6-s081-操作系统笔记/任务段-task-segmentt-和内核栈/
+share_link: /s/D6PgQG/
+redirect_from:
+  - /s/D6PgQG/
 toc: true
 ---
 

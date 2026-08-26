@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce-桌面下背光亮度调节/
+share_link: /s/7X3Lyt/
+redirect_from:
+  - /s/7X3Lyt/
 toc: true
 ---
 

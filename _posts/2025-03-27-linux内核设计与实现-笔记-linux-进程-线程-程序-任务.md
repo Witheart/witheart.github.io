@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核设计与实现 —— 笔记"
 permalink: /linux内核设计与实现-笔记/linux-进程-线程-程序-任务/
+share_link: /s/FZr8al/
+redirect_from:
+  - /s/FZr8al/
 toc: true
 ---
 

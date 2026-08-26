@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/rk-android-otg切换/
+share_link: /s/1Okj8y/
+redirect_from:
+  - /s/1Okj8y/
 toc: true
 ---
 

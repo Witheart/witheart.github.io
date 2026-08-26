@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/msata-支持-设备树配置/
+share_link: /s/2mX4km/
+redirect_from:
+  - /s/2mX4km/
 toc: true
 ---
 

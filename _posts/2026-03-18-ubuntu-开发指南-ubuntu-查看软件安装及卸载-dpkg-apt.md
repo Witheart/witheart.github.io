@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-查看软件安装及卸载-dpkg-apt/
+share_link: /s/CtlwTz/
+redirect_from:
+  - /s/CtlwTz/
 toc: true
 ---
 

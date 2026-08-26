@@ -7,6 +7,9 @@ categories:
 tags:
   - "Rockchip SDK repo、Redmine系统"
 permalink: /rockchip-sdk-repo-redmine系统/rockchip-sdk-repo-同步与内网开发仓库架构/
+share_link: /s/6MvBSY/
+redirect_from:
+  - /s/6MvBSY/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "AndroidSDK 使用技巧"
 permalink: /androidsdk-使用技巧/适用于android内核boot-img生成流程/
+share_link: /s/ETcjVP/
+redirect_from:
+  - /s/ETcjVP/
 toc: true
 ---
 

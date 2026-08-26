@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux Kernel 知识"
 permalink: /linux-kernel-知识/设备树dts编译流程/
+share_link: /s/G4ctrH/
+redirect_from:
+  - /s/G4ctrH/
 toc: true
 ---
 

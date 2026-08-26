@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu SDK 编译指南"
 permalink: /ubuntu-sdk-编译指南/linux-sdk-中-build-sh-打包-updateimg-流程分析/
+share_link: /s/9XrZ8t/
+redirect_from:
+  - /s/9XrZ8t/
 toc: true
 ---
 

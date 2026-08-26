@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu下测量命令或脚本的执行时间/
+share_link: /s/IWnI86/
+redirect_from:
+  - /s/IWnI86/
 toc: true
 ---
 

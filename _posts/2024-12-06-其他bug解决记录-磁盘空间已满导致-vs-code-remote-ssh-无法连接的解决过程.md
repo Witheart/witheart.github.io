@@ -7,6 +7,9 @@ categories:
 tags:
   - "其他bug解决记录"
 permalink: /其他bug解决记录/磁盘空间已满导致-vs-code-remote-ssh-无法连接的解决过程/
+share_link: /s/CcxVyu/
+redirect_from:
+  - /s/CcxVyu/
 toc: true
 ---
 

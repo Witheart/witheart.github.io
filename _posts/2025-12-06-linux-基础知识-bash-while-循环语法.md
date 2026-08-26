@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/bash-while-循环语法/
+share_link: /s/7jPPLr/
+redirect_from:
+  - /s/7jPPLr/
 toc: true
 ---
 

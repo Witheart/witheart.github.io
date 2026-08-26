@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/linux-header-安装说明/
+share_link: /s/JAQndr/
+redirect_from:
+  - /s/JAQndr/
 toc: true
 ---
 

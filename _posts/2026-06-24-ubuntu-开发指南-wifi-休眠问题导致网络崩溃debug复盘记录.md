@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/wifi-休眠问题导致网络崩溃debug复盘记录/
+share_link: /s/BjQ9CT/
+redirect_from:
+  - /s/BjQ9CT/
 toc: true
 ---
 

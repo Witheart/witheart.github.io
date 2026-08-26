@@ -7,6 +7,9 @@ categories:
 tags:
   - "BMC"
 permalink: /bmc/什么是bmcweb/
+share_link: /s/CaUvBP/
+redirect_from:
+  - /s/CaUvBP/
 toc: true
 ---
 

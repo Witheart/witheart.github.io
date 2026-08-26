@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/使用-audit2allow-工具生成-selinux-权限/
+share_link: /s/7YKmLG/
+redirect_from:
+  - /s/7YKmLG/
 toc: true
 ---
 

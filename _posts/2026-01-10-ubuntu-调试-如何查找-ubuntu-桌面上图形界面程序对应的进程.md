@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 调试"
 permalink: /ubuntu-调试/如何查找-ubuntu-桌面上图形界面程序对应的进程/
+share_link: /s/GDZB7v/
+redirect_from:
+  - /s/GDZB7v/
 toc: true
 ---
 

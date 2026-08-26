@@ -7,6 +7,9 @@ categories:
 tags:
   - "visual studio使用"
 permalink: /visual-studio使用/vs-切换分支-更换图标后-新编译程序图标不更新/
+share_link: /s/9lDphL/
+redirect_from:
+  - /s/9lDphL/
 toc: true
 ---
 

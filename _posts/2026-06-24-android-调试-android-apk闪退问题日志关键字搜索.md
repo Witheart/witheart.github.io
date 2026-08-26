@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 调试"
 permalink: /android-调试/android-apk闪退问题日志关键字搜索/
+share_link: /s/9rKl8x/
+redirect_from:
+  - /s/9rKl8x/
 toc: true
 ---
 

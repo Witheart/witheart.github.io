@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu下定时执行命令-watch-用于实时更新命令运行结果/
+share_link: /s/GmmxTw/
+redirect_from:
+  - /s/GmmxTw/
 toc: true
 ---
 

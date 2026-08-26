@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/data分区由fsf2改为ext4导致的启动卡在android-logo的问题/
+share_link: /s/EuxD5P/
+redirect_from:
+  - /s/EuxD5P/
 toc: true
 ---
 

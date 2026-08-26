@@ -7,6 +7,9 @@ categories:
 tags:
   - "blog"
 permalink: /blog/jekyll-minimal-mistakes-github-page-建站/
+share_link: /s/1Vwd5J/
+redirect_from:
+  - /s/1Vwd5J/
 toc: true
 ---
 

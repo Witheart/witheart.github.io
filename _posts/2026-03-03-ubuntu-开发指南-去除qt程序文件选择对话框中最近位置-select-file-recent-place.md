@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/去除qt程序文件选择对话框中最近位置-select-file-recent-place/
+share_link: /s/OjHPzz/
+redirect_from:
+  - /s/OjHPzz/
 toc: true
 ---
 

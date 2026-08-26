@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/git-如何更改远程仓库的链接/
+share_link: /s/FV9rNG/
+redirect_from:
+  - /s/FV9rNG/
 toc: true
 ---
 

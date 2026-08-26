@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-20-04-停用-snap-的方法/
+share_link: /s/CMUVnQ/
+redirect_from:
+  - /s/CMUVnQ/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "HW-T3568安卓源码阅读笔记"
 permalink: /hw-t3568安卓源码阅读笔记/rockchip-panel-c/
+share_link: /s/AwkTRB/
+redirect_from:
+  - /s/AwkTRB/
 toc: true
 ---
 

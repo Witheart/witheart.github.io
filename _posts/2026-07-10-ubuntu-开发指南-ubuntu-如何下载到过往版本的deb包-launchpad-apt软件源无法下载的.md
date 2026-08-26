@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-如何下载到过往版本的deb包-launchpad-apt软件源无法下载的/
+share_link: /s/BXmT4f/
+redirect_from:
+  - /s/BXmT4f/
 toc: true
 ---
 

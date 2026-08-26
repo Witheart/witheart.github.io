@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/linux-上文件夹打包方式-权限-所有权-符号链接保留/
+share_link: /s/1mNU7z/
+redirect_from:
+  - /s/1mNU7z/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-下查看当前目录下目录及文件大小/
+share_link: /s/2ZDq2u/
+redirect_from:
+  - /s/2ZDq2u/
 toc: true
 ---
 

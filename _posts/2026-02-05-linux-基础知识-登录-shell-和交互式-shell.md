@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/登录-shell-和交互式-shell/
+share_link: /s/F2GGvB/
+redirect_from:
+  - /s/F2GGvB/
 toc: true
 ---
 

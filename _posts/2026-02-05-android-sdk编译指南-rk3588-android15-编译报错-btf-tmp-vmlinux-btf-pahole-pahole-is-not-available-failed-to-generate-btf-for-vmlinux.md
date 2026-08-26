@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android SDK编译指南"
 permalink: /android-sdk编译指南/rk3588-android15-编译报错-btf-tmp-vmlinux-btf-pahole-pahole-is-not-available-failed-to-generate-btf-for-vmlinux/
+share_link: /s/6hhS3x/
+redirect_from:
+  - /s/6hhS3x/
 toc: true
 ---
 

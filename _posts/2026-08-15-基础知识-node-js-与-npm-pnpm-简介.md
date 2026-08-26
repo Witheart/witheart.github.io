@@ -7,6 +7,9 @@ categories:
 tags:
   - "基础知识"
 permalink: /基础知识/node-js-与-npm-pnpm-简介/
+share_link: /s/7sfg9A/
+redirect_from:
+  - /s/7sfg9A/
 toc: true
 ---
 

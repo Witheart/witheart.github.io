@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/开发记录/
+share_link: /s/EqJurY/
+redirect_from:
+  - /s/EqJurY/
 toc: true
 ---
 

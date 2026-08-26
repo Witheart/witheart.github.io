@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce-安装新语言时报错-policykit-error-failed/
+share_link: /s/E4Fx19/
+redirect_from:
+  - /s/E4Fx19/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/shell中和android-init进程中的exec命令对比/
+share_link: /s/GwITBA/
+redirect_from:
+  - /s/GwITBA/
 toc: true
 ---
 

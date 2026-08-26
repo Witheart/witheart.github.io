@@ -7,6 +7,9 @@ categories:
 tags:
   - "硬件"
 permalink: /硬件/datasheet中关于引脚电平-芯片电气特性的阅读方式/
+share_link: /s/GzcFCI/
+redirect_from:
+  - /s/GzcFCI/
 toc: true
 ---
 

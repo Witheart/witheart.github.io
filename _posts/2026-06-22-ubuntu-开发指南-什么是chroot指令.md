@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/什么是chroot指令/
+share_link: /s/Fh9j8f/
+redirect_from:
+  - /s/Fh9j8f/
 toc: true
 ---
 

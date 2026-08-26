@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/gitlfs-使用问题/
+share_link: /s/9JEVWy/
+redirect_from:
+  - /s/9JEVWy/
 toc: true
 ---
 

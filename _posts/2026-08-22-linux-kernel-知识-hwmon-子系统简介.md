@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux Kernel 知识"
 permalink: /linux-kernel-知识/hwmon-子系统简介/
+share_link: /s/FCcxwr/
+redirect_from:
+  - /s/FCcxwr/
 toc: true
 ---
 

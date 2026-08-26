@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/自行构建的-deb-在安装时处理依赖时报错/
+share_link: /s/5fIQmW/
+redirect_from:
+  - /s/5fIQmW/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "C"
 permalink: /c/c语言-volatile-关键字/
+share_link: /s/GHXMQn/
+redirect_from:
+  - /s/GHXMQn/
 toc: true
 ---
 

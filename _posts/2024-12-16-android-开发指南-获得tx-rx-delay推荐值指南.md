@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/获得tx-rx-delay推荐值指南/
+share_link: /s/2TxYYZ/
+redirect_from:
+  - /s/2TxYYZ/
 toc: true
 mathjax: true
 ---

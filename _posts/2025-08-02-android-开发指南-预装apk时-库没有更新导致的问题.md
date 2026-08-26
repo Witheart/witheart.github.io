@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/预装apk时-库没有更新导致的问题/
+share_link: /s/CylwC4/
+redirect_from:
+  - /s/CylwC4/
 toc: true
 ---
 

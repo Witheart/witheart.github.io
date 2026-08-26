@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/deb包在windows下解压缺少软链接的问题/
+share_link: /s/36oZtU/
+redirect_from:
+  - /s/36oZtU/
 toc: true
 ---
 

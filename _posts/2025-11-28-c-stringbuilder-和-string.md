@@ -7,6 +7,9 @@ categories:
 tags:
   - "C#"
 permalink: /c/stringbuilder-和-string/
+share_link: /s/2GkrFQ/
+redirect_from:
+  - /s/2GkrFQ/
 toc: true
 ---
 

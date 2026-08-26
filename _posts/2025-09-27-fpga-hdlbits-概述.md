@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/hdlbits-概述/
+share_link: /s/Coq73C/
+redirect_from:
+  - /s/Coq73C/
 toc: true
 ---
 

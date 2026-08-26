@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/缺少librag-so/
+share_link: /s/Fleg2a/
+redirect_from:
+  - /s/Fleg2a/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "PCB layout"
 permalink: /pcb-layout/gt-s-是什么单位/
+share_link: /s/78Y34o/
+redirect_from:
+  - /s/78Y34o/
 toc: true
 ---
 

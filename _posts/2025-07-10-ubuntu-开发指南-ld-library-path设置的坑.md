@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ld-library-path设置的坑/
+share_link: /s/2sv72a/
+redirect_from:
+  - /s/2sv72a/
 toc: true
 ---
 

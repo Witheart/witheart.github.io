@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/linux-上的免费vnc客户端推荐/
+share_link: /s/3iTAMU/
+redirect_from:
+  - /s/3iTAMU/
 toc: true
 ---
 

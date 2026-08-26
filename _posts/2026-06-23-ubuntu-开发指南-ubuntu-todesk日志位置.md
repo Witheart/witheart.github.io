@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-todesk日志位置/
+share_link: /s/Gk87CO/
+redirect_from:
+  - /s/Gk87CO/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "对外文档"
 permalink: /对外文档/rk-rootfs-img-刷写教程/
+share_link: /s/BZbIY6/
+redirect_from:
+  - /s/BZbIY6/
 toc: true
 ---
 

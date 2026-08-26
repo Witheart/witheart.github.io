@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/rkmpp-视频编解码相关/
+share_link: /s/IIs1fb/
+redirect_from:
+  - /s/IIs1fb/
 toc: true
 ---
 

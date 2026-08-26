@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/开发指南-实现-apk-自动安装与打开/
+share_link: /s/96ZBxa/
+redirect_from:
+  - /s/96ZBxa/
 toc: true
 ---
 

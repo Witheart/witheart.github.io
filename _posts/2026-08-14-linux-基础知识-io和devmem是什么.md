@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/io和devmem是什么/
+share_link: /s/Cyg5ge/
+redirect_from:
+  - /s/Cyg5ge/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/rk3588-从eeprom中读取mac地址-8211f-at24/
+share_link: /s/FiqQVQ/
+redirect_from:
+  - /s/FiqQVQ/
 toc: true
 ---
 

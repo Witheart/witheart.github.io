@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/glamor-是什么/
+share_link: /s/JEeaSM/
+redirect_from:
+  - /s/JEeaSM/
 toc: true
 ---
 

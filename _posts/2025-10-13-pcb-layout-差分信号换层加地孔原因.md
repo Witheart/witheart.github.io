@@ -7,6 +7,9 @@ categories:
 tags:
   - "PCB layout"
 permalink: /pcb-layout/差分信号换层加地孔原因/
+share_link: /s/IDVm4F/
+redirect_from:
+  - /s/IDVm4F/
 toc: true
 ---
 

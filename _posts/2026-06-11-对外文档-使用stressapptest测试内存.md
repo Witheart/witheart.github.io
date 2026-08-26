@@ -7,6 +7,9 @@ categories:
 tags:
   - "对外文档"
 permalink: /对外文档/使用stressapptest测试内存/
+share_link: /s/GEooSm/
+redirect_from:
+  - /s/GEooSm/
 toc: true
 ---
 

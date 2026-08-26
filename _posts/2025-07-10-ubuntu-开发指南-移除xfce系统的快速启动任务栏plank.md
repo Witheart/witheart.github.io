@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/移除xfce系统的快速启动任务栏plank/
+share_link: /s/2ZhY6D/
+redirect_from:
+  - /s/2ZhY6D/
 toc: true
 ---
 

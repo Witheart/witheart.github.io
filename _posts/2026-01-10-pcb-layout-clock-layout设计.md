@@ -7,6 +7,9 @@ categories:
 tags:
   - "PCB layout"
 permalink: /pcb-layout/clock-layout设计/
+share_link: /s/3h272Q/
+redirect_from:
+  - /s/3h272Q/
 toc: true
 ---
 

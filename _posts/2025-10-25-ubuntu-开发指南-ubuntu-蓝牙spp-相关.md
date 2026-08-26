@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-蓝牙spp-相关/
+share_link: /s/F2WVj6/
+redirect_from:
+  - /s/F2WVj6/
 toc: true
 ---
 

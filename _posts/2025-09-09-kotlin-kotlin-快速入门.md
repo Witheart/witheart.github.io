@@ -7,6 +7,9 @@ categories:
 tags:
   - "Kotlin"
 permalink: /kotlin/kotlin-快速入门/
+share_link: /s/9CIA7Z/
+redirect_from:
+  - /s/9CIA7Z/
 toc: true
 ---
 

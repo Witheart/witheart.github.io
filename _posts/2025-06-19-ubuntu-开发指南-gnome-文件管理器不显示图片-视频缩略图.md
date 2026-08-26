@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/gnome-文件管理器不显示图片-视频缩略图/
+share_link: /s/6lMG9X/
+redirect_from:
+  - /s/6lMG9X/
 toc: true
 ---
 

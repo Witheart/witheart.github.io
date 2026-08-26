@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/linux-无线网络工具-iw-常用命令/
+share_link: /s/I3Vkxa/
+redirect_from:
+  - /s/I3Vkxa/
 toc: true
 ---
 

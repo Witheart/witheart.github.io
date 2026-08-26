@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-firefly-resize2fs-根文件系统扩展分析及禁用/
+share_link: /s/CAj92a/
+redirect_from:
+  - /s/CAj92a/
 toc: true
 ---
 

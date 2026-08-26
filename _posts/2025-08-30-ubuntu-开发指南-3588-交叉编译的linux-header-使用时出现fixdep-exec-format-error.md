@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/3588-交叉编译的linux-header-使用时出现fixdep-exec-format-error/
+share_link: /s/F52r0f/
+redirect_from:
+  - /s/F52r0f/
 toc: true
 ---
 

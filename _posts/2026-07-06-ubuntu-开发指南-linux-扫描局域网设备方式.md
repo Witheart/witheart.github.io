@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/linux-扫描局域网设备方式/
+share_link: /s/14Pkye/
+redirect_from:
+  - /s/14Pkye/
 toc: true
 ---
 

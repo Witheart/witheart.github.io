@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 调试"
 permalink: /android-调试/3568-android-usb相机-uvc摄像头-问题排查与日志捕捉/
+share_link: /s/Fy2lsu/
+redirect_from:
+  - /s/Fy2lsu/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核设计与实现 —— 笔记"
 permalink: /linux内核设计与实现-笔记/linux-slab-层/
+share_link: /s/2pEH3V/
+redirect_from:
+  - /s/2pEH3V/
 toc: true
 ---
 

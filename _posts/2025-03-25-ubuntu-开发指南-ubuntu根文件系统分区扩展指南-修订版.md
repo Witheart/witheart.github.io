@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu根文件系统分区扩展指南-修订版/
+share_link: /s/FJuK09/
+redirect_from:
+  - /s/FJuK09/
 toc: true
 ---
 

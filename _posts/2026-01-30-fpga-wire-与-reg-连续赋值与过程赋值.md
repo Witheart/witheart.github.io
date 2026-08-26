@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/wire-与-reg-连续赋值与过程赋值/
+share_link: /s/AhQMLk/
+redirect_from:
+  - /s/AhQMLk/
 toc: true
 ---
 

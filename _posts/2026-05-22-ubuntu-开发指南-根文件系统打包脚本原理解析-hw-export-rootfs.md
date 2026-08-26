@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/根文件系统打包脚本原理解析-hw-export-rootfs/
+share_link: /s/8LAM0n/
+redirect_from:
+  - /s/8LAM0n/
 toc: true
 ---
 

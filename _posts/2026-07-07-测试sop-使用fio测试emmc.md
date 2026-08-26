@@ -7,6 +7,9 @@ categories:
 tags:
   - "测试SOP"
 permalink: /测试sop/使用fio测试emmc/
+share_link: /s/1gpvOt/
+redirect_from:
+  - /s/1gpvOt/
 toc: true
 ---
 

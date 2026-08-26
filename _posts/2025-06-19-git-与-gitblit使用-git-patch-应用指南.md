@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/git-patch-应用指南/
+share_link: /s/9XyT93/
+redirect_from:
+  - /s/9XyT93/
 toc: true
 ---
 

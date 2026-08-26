@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-下-nmcli-修改网络优先级/
+share_link: /s/DWWGTe/
+redirect_from:
+  - /s/DWWGTe/
 toc: true
 ---
 

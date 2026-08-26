@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-下使用-stress命令进行压力测试/
+share_link: /s/ETuLaH/
+redirect_from:
+  - /s/ETuLaH/
 toc: true
 ---
 

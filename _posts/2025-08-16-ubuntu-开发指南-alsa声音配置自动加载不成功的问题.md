@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/alsa声音配置自动加载不成功的问题/
+share_link: /s/6T2Dpa/
+redirect_from:
+  - /s/6T2Dpa/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android SDK编译指南"
 permalink: /android-sdk编译指南/android-rk-sdk只编译和烧录kernel-boot-img/
+share_link: /s/6POy3x/
+redirect_from:
+  - /s/6POy3x/
 toc: true
 ---
 

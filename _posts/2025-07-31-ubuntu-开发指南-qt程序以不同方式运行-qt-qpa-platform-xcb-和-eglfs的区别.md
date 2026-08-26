@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/qt程序以不同方式运行-qt-qpa-platform-xcb-和-eglfs的区别/
+share_link: /s/CZhOKH/
+redirect_from:
+  - /s/CZhOKH/
 toc: true
 ---
 

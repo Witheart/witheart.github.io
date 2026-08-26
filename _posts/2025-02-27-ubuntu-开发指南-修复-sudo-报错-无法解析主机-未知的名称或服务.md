@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/修复-sudo-报错-无法解析主机-未知的名称或服务/
+share_link: /s/CeJxXu/
+redirect_from:
+  - /s/CeJxXu/
 toc: true
 ---
 

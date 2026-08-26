@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-默认允许usb设备授权/
+share_link: /s/IWfYpB/
+redirect_from:
+  - /s/IWfYpB/
 toc: true
 ---
 

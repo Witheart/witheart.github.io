@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ec200m-ecm模式不使用局域网ip-网卡模式/
+share_link: /s/bEQiQj/
+redirect_from:
+  - /s/bEQiQj/
 toc: true
 ---
 

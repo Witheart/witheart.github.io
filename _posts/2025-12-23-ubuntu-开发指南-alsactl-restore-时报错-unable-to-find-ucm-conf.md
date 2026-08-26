@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/alsactl-restore-时报错-unable-to-find-ucm-conf/
+share_link: /s/7KKsfc/
+redirect_from:
+  - /s/7KKsfc/
 toc: true
 ---
 

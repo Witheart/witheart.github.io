@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/git-批量修改一段连续commit的用户名和邮箱-rebase/
+share_link: /s/DGZOfx/
+redirect_from:
+  - /s/DGZOfx/
 toc: true
 ---
 

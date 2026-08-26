@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核设计与实现 —— 笔记"
 permalink: /linux内核设计与实现-笔记/linux-进程描述符和任务结构/
+share_link: /s/1Dd0OI/
+redirect_from:
+  - /s/1Dd0OI/
 toc: true
 ---
 

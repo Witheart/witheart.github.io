@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce-壁纸位置/
+share_link: /s/GNrP2m/
+redirect_from:
+  - /s/GNrP2m/
 toc: true
 ---
 

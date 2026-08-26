@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/lvds-闪屏-跳屏解决方式之一-调整时钟频率/
+share_link: /s/8vKHYV/
+redirect_from:
+  - /s/8vKHYV/
 toc: true
 ---
 

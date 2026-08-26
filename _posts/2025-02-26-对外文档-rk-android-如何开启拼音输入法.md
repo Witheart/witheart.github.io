@@ -7,6 +7,9 @@ categories:
 tags:
   - "对外文档"
 permalink: /对外文档/rk-android-如何开启拼音输入法/
+share_link: /s/3oG2vy/
+redirect_from:
+  - /s/3oG2vy/
 toc: true
 ---
 

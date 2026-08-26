@@ -7,6 +7,9 @@ categories:
 tags:
   - "测试SOP"
 permalink: /测试sop/ubuntu-stress-压力测试指南/
+share_link: /s/IAdyFp/
+redirect_from:
+  - /s/IAdyFp/
 toc: true
 ---
 

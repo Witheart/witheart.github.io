@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu网速查看小工具/
+share_link: /s/3bfmnn/
+redirect_from:
+  - /s/3bfmnn/
 toc: true
 ---
 

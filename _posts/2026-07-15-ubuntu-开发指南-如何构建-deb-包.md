@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/如何构建-deb-包/
+share_link: /s/FVmDXT/
+redirect_from:
+  - /s/FVmDXT/
 toc: true
 ---
 

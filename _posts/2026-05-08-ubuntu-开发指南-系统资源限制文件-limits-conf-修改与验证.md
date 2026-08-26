@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/系统资源限制文件-limits-conf-修改与验证/
+share_link: /s/APj482/
+redirect_from:
+  - /s/APj482/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/什么是mesa-3d/
+share_link: /s/16wyLD/
+redirect_from:
+  - /s/16wyLD/
 toc: true
 ---
 

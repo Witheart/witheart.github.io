@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android SDK编译指南"
 permalink: /android-sdk编译指南/编译sdk过程记录/
+share_link: /s/ONFWT3/
+redirect_from:
+  - /s/ONFWT3/
 toc: true
 ---
 

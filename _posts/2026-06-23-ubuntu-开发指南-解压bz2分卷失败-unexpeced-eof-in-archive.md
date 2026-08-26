@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/解压bz2分卷失败-unexpeced-eof-in-archive/
+share_link: /s/7rOKbM/
+redirect_from:
+  - /s/7rOKbM/
 toc: true
 ---
 

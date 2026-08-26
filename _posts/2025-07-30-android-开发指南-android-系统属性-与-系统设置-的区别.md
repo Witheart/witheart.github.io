@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-系统属性-与-系统设置-的区别/
+share_link: /s/7na0gz/
+redirect_from:
+  - /s/7na0gz/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核调试"
 permalink: /linux内核调试/正则去除有关hdmiin相关刷屏日志/
+share_link: /s/Dh2Dik/
+redirect_from:
+  - /s/Dh2Dik/
 toc: true
 ---
 

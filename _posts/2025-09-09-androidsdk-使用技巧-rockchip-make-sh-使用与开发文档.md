@@ -7,6 +7,9 @@ categories:
 tags:
   - "AndroidSDK 使用技巧"
 permalink: /androidsdk-使用技巧/rockchip-make-sh-使用与开发文档/
+share_link: /s/76D5Z9/
+redirect_from:
+  - /s/76D5Z9/
 toc: true
 ---
 

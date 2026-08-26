@@ -7,6 +7,9 @@ categories:
 tags:
   - "硬件接口电路笔记"
 permalink: /硬件接口电路笔记/wifi-bt-layout/
+share_link: /s/F8iFKz/
+redirect_from:
+  - /s/F8iFKz/
 toc: true
 ---
 

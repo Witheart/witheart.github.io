@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 通用编译指南"
 permalink: /linux-通用编译指南/defconfig-编译选项依赖关系-kconfig-select-depends-on/
+share_link: /s/C7dszA/
+redirect_from:
+  - /s/C7dszA/
 toc: true
 ---
 

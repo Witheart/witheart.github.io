@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/expect工具介绍/
+share_link: /s/5IBCOl/
+redirect_from:
+  - /s/5IBCOl/
 toc: true
 ---
 

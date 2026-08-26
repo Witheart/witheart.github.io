@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/gnome-onboard软键盘在全屏下无法显示/
+share_link: /s/DGPan9/
+redirect_from:
+  - /s/DGPan9/
 toc: true
 ---
 

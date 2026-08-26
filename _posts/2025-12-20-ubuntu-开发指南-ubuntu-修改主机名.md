@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-修改主机名/
+share_link: /s/HU1YRn/
+redirect_from:
+  - /s/HU1YRn/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/rk-otg-模式切换源码解析/
+share_link: /s/3QJvBY/
+redirect_from:
+  - /s/3QJvBY/
 toc: true
 ---
 

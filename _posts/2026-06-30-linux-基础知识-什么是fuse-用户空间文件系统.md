@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/什么是fuse-用户空间文件系统/
+share_link: /s/DdjNXc/
+redirect_from:
+  - /s/DdjNXc/
 toc: true
 ---
 

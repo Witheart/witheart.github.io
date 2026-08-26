@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-中查看所有用户/
+share_link: /s/JCnM3o/
+redirect_from:
+  - /s/JCnM3o/
 toc: true
 ---
 

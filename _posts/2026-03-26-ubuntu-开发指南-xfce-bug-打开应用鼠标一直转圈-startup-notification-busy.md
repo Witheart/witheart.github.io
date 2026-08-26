@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce-bug-打开应用鼠标一直转圈-startup-notification-busy/
+share_link: /s/7Midsk/
+redirect_from:
+  - /s/7Midsk/
 toc: true
 ---
 

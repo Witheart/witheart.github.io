@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核调试"
 permalink: /linux内核调试/linux系统进程状态-r-s-d-t-z-x-i/
+share_link: /s/AwvojW/
+redirect_from:
+  - /s/AwvojW/
 toc: true
 ---
 

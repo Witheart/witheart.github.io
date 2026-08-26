@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk3588-软解与-mppvideodec硬解对比/
+share_link: /s/5V0NhO/
+redirect_from:
+  - /s/5V0NhO/
 toc: true
 ---
 

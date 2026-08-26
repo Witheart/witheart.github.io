@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ssh-连接问候信息配置指南/
+share_link: /s/Feek9R/
+redirect_from:
+  - /s/Feek9R/
 toc: true
 ---
 

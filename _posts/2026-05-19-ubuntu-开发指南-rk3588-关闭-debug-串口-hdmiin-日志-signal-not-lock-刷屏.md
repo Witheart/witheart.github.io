@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk3588-关闭-debug-串口-hdmiin-日志-signal-not-lock-刷屏/
+share_link: /s/C0usCr/
+redirect_from:
+  - /s/C0usCr/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/fallocate-快速分配文件空间原理与用法/
+share_link: /s/2apPFS/
+redirect_from:
+  - /s/2apPFS/
 toc: true
 ---
 

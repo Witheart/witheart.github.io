@@ -7,6 +7,9 @@ categories:
 tags:
   - "硬件接口电路笔记"
 permalink: /硬件接口电路笔记/分割端接-split-termination/
+share_link: /s/3Pm76k/
+redirect_from:
+  - /s/3Pm76k/
 toc: true
 ---
 

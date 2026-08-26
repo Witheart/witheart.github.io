@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/解决-ubuntu-下网络管理工具的混乱问题/
+share_link: /s/9ZKDFb/
+redirect_from:
+  - /s/9ZKDFb/
 toc: true
 ---
 

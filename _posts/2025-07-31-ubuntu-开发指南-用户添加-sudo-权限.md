@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/用户添加-sudo-权限/
+share_link: /s/2C4d95/
+redirect_from:
+  - /s/2C4d95/
 toc: true
 ---
 

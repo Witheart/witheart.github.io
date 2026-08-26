@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android SDK编译指南"
 permalink: /android-sdk编译指南/android-驱动编译为模块或者built-in内核/
+share_link: /s/Au3rKf/
+redirect_from:
+  - /s/Au3rKf/
 toc: true
 ---
 

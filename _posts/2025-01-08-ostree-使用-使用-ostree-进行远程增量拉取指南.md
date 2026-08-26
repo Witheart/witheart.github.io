@@ -7,6 +7,9 @@ categories:
 tags:
   - "OSTree 使用"
 permalink: /ostree-使用/使用-ostree-进行远程增量拉取指南/
+share_link: /s/28Ooka/
+redirect_from:
+  - /s/28Ooka/
 toc: true
 ---
 

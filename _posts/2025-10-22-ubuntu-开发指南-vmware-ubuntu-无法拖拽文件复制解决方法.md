@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/vmware-ubuntu-无法拖拽文件复制解决方法/
+share_link: /s/3PmCzC/
+redirect_from:
+  - /s/3PmCzC/
 toc: true
 ---
 

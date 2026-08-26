@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/查看-ttysx-基础波特率和运行时实际波特率/
+share_link: /s/8yfaoH/
+redirect_from:
+  - /s/8yfaoH/
 toc: true
 ---
 

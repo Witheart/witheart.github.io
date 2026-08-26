@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-sn读取工具/
+share_link: /s/74glDY/
+redirect_from:
+  - /s/74glDY/
 toc: true
 ---
 

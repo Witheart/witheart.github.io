@@ -7,6 +7,9 @@ categories:
 tags:
   - "PCB layout"
 permalink: /pcb-layout/bga-layout/
+share_link: /s/2V451E/
+redirect_from:
+  - /s/2V451E/
 toc: true
 ---
 

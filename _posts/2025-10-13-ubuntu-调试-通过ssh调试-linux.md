@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 调试"
 permalink: /ubuntu-调试/通过ssh调试-linux/
+share_link: /s/FSfsK5/
+redirect_from:
+  - /s/FSfsK5/
 toc: true
 ---
 

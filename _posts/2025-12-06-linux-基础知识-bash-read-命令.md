@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/bash-read-命令/
+share_link: /s/4YG5lB/
+redirect_from:
+  - /s/4YG5lB/
 toc: true
 ---
 

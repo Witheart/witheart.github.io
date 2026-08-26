@@ -63,6 +63,7 @@ plugins:
   - jekyll-feed
   - jemoji
   - jekyll-include-cache
+  - jekyll-redirect-from
 
 # 访问统计（百度统计）
 analytics:

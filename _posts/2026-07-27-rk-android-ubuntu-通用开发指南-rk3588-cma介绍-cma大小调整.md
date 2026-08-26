@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/rk3588-cma介绍-cma大小调整/
+share_link: /s/xvEq5x/
+redirect_from:
+  - /s/xvEq5x/
 toc: true
 ---
 

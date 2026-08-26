@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/tslib-库-与-触摸屏校准软件-ts-calibrate-编译安装指南/
+share_link: /s/2CTyWI/
+redirect_from:
+  - /s/2CTyWI/
 toc: true
 ---
 

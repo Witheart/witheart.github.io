@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/linux-桌面环境设置应用开机自启-config-autostart-方式/
+share_link: /s/22cvOY/
+redirect_from:
+  - /s/22cvOY/
 toc: true
 ---
 

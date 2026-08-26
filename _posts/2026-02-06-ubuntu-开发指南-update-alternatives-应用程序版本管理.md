@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/update-alternatives-应用程序版本管理/
+share_link: /s/72HNgv/
+redirect_from:
+  - /s/72HNgv/
 toc: true
 ---
 

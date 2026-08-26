@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/键码查询-generic-kl-keyevent-java/
+share_link: /s/B8qJe2/
+redirect_from:
+  - /s/B8qJe2/
 toc: true
 ---
 

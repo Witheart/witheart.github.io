@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/linux-驱动开发示例/
+share_link: /s/fKvUnW/
+redirect_from:
+  - /s/fKvUnW/
 toc: true
 ---
 

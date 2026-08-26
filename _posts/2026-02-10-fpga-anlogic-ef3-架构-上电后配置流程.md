@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/anlogic-ef3-架构-上电后配置流程/
+share_link: /s/9OALDK/
+redirect_from:
+  - /s/9OALDK/
 toc: true
 ---
 

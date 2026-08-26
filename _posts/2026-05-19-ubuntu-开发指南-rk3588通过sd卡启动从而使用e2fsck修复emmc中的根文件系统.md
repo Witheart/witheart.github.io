@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk3588通过sd卡启动从而使用e2fsck修复emmc中的根文件系统/
+share_link: /s/2oQb0h/
+redirect_from:
+  - /s/2oQb0h/
 toc: true
 ---
 

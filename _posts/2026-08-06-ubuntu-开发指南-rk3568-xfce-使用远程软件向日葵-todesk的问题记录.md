@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk3568-xfce-使用远程软件向日葵-todesk的问题记录/
+share_link: /s/GuZL0V/
+redirect_from:
+  - /s/GuZL0V/
 toc: true
 ---
 

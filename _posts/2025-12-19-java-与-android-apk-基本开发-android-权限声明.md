@@ -7,6 +7,9 @@ categories:
 tags:
   - "JAVA 与 Android apk 基本开发"
 permalink: /java-与-android-apk-基本开发/android-权限声明/
+share_link: /s/DvaJXc/
+redirect_from:
+  - /s/DvaJXc/
 toc: true
 ---
 

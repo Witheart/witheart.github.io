@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/理解shell中的输出重定向/
+share_link: /s/BNqXZs/
+redirect_from:
+  - /s/BNqXZs/
 toc: true
 ---
 

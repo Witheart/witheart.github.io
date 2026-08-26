@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/查看应用包名和-activity-名称/
+share_link: /s/HskbvC/
+redirect_from:
+  - /s/HskbvC/
 toc: true
 ---
 

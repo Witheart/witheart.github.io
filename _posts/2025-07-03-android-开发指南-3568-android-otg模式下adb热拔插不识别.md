@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/3568-android-otg模式下adb热拔插不识别/
+share_link: /s/2U6hkZ/
+redirect_from:
+  - /s/2U6hkZ/
 toc: true
 ---
 

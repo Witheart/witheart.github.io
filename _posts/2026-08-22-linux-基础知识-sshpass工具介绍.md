@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/sshpass工具介绍/
+share_link: /s/84bq9c/
+redirect_from:
+  - /s/84bq9c/
 toc: true
 ---
 

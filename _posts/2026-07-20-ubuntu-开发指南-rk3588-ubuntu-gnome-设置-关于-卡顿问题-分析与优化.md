@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk3588-ubuntu-gnome-设置-关于-卡顿问题-分析与优化/
+share_link: /s/GMtVSs/
+redirect_from:
+  - /s/GMtVSs/
 toc: true
 ---
 

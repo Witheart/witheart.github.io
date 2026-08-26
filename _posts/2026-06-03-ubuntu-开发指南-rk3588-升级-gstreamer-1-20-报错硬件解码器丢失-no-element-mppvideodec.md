@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk3588-升级-gstreamer-1-20-报错硬件解码器丢失-no-element-mppvideodec/
+share_link: /s/IzO9Iu/
+redirect_from:
+  - /s/IzO9Iu/
 toc: true
 ---
 

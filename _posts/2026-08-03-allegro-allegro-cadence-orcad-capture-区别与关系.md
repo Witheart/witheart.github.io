@@ -7,6 +7,9 @@ categories:
 tags:
   - "Allegro"
 permalink: /allegro/allegro-cadence-orcad-capture-区别与关系/
+share_link: /s/Abvsar/
+redirect_from:
+  - /s/Abvsar/
 toc: true
 ---
 

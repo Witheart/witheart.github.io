@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/关于rk3568-rk3588-电源域配置-io-domains/
+share_link: /s/j5hyoK/
+redirect_from:
+  - /s/j5hyoK/
 toc: true
 ---
 

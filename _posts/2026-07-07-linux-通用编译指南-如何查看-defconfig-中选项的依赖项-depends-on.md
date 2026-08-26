@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 通用编译指南"
 permalink: /linux-通用编译指南/如何查看-defconfig-中选项的依赖项-depends-on/
+share_link: /s/J1yGjE/
+redirect_from:
+  - /s/J1yGjE/
 toc: true
 ---
 

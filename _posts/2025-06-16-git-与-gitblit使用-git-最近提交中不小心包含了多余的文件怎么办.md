@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/git-最近提交中不小心包含了多余的文件怎么办/
+share_link: /s/HpAQOV/
+redirect_from:
+  - /s/HpAQOV/
 toc: true
 ---
 

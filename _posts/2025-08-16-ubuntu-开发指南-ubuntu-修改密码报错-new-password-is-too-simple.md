@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-修改密码报错-new-password-is-too-simple/
+share_link: /s/9mwe7u/
+redirect_from:
+  - /s/9mwe7u/
 toc: true
 ---
 

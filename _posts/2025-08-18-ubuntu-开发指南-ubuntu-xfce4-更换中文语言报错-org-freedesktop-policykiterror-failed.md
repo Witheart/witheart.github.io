@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-xfce4-更换中文语言报错-org-freedesktop-policykiterror-failed/
+share_link: /s/7Iknei/
+redirect_from:
+  - /s/7Iknei/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-支持-exfat-u盘/
+share_link: /s/Bt1GP4/
+redirect_from:
+  - /s/Bt1GP4/
 toc: true
 ---
 

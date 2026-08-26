@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-webview测试与更新-rk3568/
+share_link: /s/6lrWID/
+redirect_from:
+  - /s/6lrWID/
 toc: true
 ---
 

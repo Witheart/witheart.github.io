@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/linux-自定义桌面图标执行自定义命令/
+share_link: /s/1XSK3R/
+redirect_from:
+  - /s/1XSK3R/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-无法切换到-tty-终端界面-切换后终端界面不显示-问题/
+share_link: /s/GrdJdP/
+redirect_from:
+  - /s/GrdJdP/
 toc: true
 ---
 

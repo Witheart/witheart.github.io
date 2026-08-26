@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu下修改ntp服务器配置/
+share_link: /s/5gIWHH/
+redirect_from:
+  - /s/5gIWHH/
 toc: true
 ---
 

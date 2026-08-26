@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 调试"
 permalink: /ubuntu-调试/ifconfig-txrx-dropped-error解析/
+share_link: /s/790cMc/
+redirect_from:
+  - /s/790cMc/
 toc: true
 ---
 

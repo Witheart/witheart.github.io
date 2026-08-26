@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/1-输出-1-中科大-verilog-oj/
+share_link: /s/BM2ZZN/
+redirect_from:
+  - /s/BM2ZZN/
 toc: true
 ---
 

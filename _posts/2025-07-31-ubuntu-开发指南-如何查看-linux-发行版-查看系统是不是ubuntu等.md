@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/如何查看-linux-发行版-查看系统是不是ubuntu等/
+share_link: /s/I3hJLf/
+redirect_from:
+  - /s/I3hJLf/
 toc: true
 ---
 

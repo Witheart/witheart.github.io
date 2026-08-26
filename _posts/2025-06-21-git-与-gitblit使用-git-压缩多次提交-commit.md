@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/git-压缩多次提交-commit/
+share_link: /s/FBW3aX/
+redirect_from:
+  - /s/FBW3aX/
 toc: true
 ---
 

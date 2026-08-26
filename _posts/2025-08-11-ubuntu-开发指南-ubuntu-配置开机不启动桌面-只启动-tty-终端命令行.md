@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-配置开机不启动桌面-只启动-tty-终端命令行/
+share_link: /s/9bWgOW/
+redirect_from:
+  - /s/9bWgOW/
 toc: true
 ---
 

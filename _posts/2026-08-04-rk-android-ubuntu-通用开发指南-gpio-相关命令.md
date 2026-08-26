@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/gpio-相关命令/
+share_link: /s/CKfXTg/
+redirect_from:
+  - /s/CKfXTg/
 toc: true
 ---
 

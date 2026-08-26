@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-音频输入设备优先级/
+share_link: /s/4Ml9gQ/
+redirect_from:
+  - /s/4Ml9gQ/
 toc: true
 ---
 

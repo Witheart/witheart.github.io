@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android SDK编译指南"
 permalink: /android-sdk编译指南/搭建编译-hw-t3568-安卓固件的环境/
+share_link: /s/8UInKP/
+redirect_from:
+  - /s/8UInKP/
 toc: true
 ---
 

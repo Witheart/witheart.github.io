@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/gitblit-后台删除账户-添加权限/
+share_link: /s/4WDBhR/
+redirect_from:
+  - /s/4WDBhR/
 toc: true
 ---
 

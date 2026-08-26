@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/mpp-gstreamer-rockchip-ffmpeg-rockchip三者的关系/
+share_link: /s/E4FgbK/
+redirect_from:
+  - /s/E4FgbK/
 toc: true
 ---
 

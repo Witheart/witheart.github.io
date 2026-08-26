@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/linux-使用gpt分区表的标签索引指定的分区-by-partlabel/
+share_link: /s/8MIf8N/
+redirect_from:
+  - /s/8MIf8N/
 toc: true
 ---
 

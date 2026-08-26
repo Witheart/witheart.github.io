@@ -7,6 +7,9 @@ categories:
 tags:
   - "blog"
 permalink: /blog/csdn-自动上传-markdown-文章中的本地图片-解决转存失败问题/
+share_link: /s/399cde/
+redirect_from:
+  - /s/399cde/
 toc: true
 ---
 

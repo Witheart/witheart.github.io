@@ -7,6 +7,9 @@ categories:
 tags:
   - "AndroidSDK 使用技巧"
 permalink: /androidsdk-使用技巧/获取产品对应文件夹/
+share_link: /s/D4h5HI/
+redirect_from:
+  - /s/D4h5HI/
 toc: true
 ---
 

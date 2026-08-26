@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/查看-usb-的拓扑结构和速度/
+share_link: /s/AgESMh/
+redirect_from:
+  - /s/AgESMh/
 toc: true
 ---
 

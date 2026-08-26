@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/anlogic-fpga-编译-synlog-解读/
+share_link: /s/E46hFM/
+redirect_from:
+  - /s/E46hFM/
 toc: true
 ---
 

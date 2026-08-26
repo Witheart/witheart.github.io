@@ -7,6 +7,9 @@ categories:
 tags:
   - "PCB layout"
 permalink: /pcb-layout/8gts-及以上高速信号布线/
+share_link: /s/BHXdTm/
+redirect_from:
+  - /s/BHXdTm/
 toc: true
 ---
 

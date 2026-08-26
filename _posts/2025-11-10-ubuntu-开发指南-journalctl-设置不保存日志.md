@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/journalctl-设置不保存日志/
+share_link: /s/E6sZfX/
+redirect_from:
+  - /s/E6sZfX/
 toc: true
 ---
 

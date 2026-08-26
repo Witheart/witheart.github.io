@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 通用编译指南"
 permalink: /linux-通用编译指南/rk-如何更换-ddr-相关-bin-文件-降频-眼图测量/
+share_link: /s/5D5OdP/
+redirect_from:
+  - /s/5D5OdP/
 toc: true
 ---
 

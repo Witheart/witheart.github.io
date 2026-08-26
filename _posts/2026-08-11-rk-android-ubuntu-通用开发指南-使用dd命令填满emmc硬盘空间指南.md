@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/使用dd命令填满emmc硬盘空间指南/
+share_link: /s/E79HV4/
+redirect_from:
+  - /s/E79HV4/
 toc: true
 ---
 

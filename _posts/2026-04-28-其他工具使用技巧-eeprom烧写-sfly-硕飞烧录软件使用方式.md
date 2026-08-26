@@ -7,6 +7,9 @@ categories:
 tags:
   - "其他工具使用技巧"
 permalink: /其他工具使用技巧/eeprom烧写-sfly-硕飞烧录软件使用方式/
+share_link: /s/9wE3Kn/
+redirect_from:
+  - /s/9wE3Kn/
 toc: true
 ---
 

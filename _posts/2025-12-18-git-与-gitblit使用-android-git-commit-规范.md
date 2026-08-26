@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/android-git-commit-规范/
+share_link: /s/D08nFq/
+redirect_from:
+  - /s/D08nFq/
 toc: true
 ---
 

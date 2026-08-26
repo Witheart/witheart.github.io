@@ -7,6 +7,9 @@ categories:
 tags:
   - "服务器"
 permalink: /服务器/cpld-pinmap-引脚映射表制作技巧/
+share_link: /s/Dal6aT/
+redirect_from:
+  - /s/Dal6aT/
 toc: true
 ---
 

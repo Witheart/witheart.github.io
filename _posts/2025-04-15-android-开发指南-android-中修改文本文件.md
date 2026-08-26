@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-中修改文本文件/
+share_link: /s/7yVkIr/
+redirect_from:
+  - /s/7yVkIr/
 toc: true
 ---
 

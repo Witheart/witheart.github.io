@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/gnome-与-xfce-合成链路的区别-cogl加速与glamor加速/
+share_link: /s/H0Zfgp/
+redirect_from:
+  - /s/H0Zfgp/
 toc: true
 ---
 

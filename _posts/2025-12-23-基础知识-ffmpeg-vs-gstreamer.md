@@ -7,6 +7,9 @@ categories:
 tags:
   - "基础知识"
 permalink: /基础知识/ffmpeg-vs-gstreamer/
+share_link: /s/63yge0/
+redirect_from:
+  - /s/63yge0/
 toc: true
 ---
 

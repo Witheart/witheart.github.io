@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/l2tp-ipsec-工作全流程细节/
+share_link: /s/15JJk3/
+redirect_from:
+  - /s/15JJk3/
 toc: true
 ---
 

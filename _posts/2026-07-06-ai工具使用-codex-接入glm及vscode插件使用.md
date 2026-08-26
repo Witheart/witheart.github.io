@@ -7,6 +7,9 @@ categories:
 tags:
   - "AI工具使用"
 permalink: /ai工具使用/codex-接入glm及vscode插件使用/
+share_link: /s/7zCfFK/
+redirect_from:
+  - /s/7zCfFK/
 toc: true
 ---
 

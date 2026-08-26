@@ -7,6 +7,9 @@ categories:
 tags:
   - "JAVA 与 Android apk 基本开发"
 permalink: /java-与-android-apk-基本开发/intent-和-pendingintent/
+share_link: /s/APvEC9/
+redirect_from:
+  - /s/APvEC9/
 toc: true
 ---
 

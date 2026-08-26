@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核设计与实现 —— 笔记"
 permalink: /linux内核设计与实现-笔记/传统unix进程调度机制的问题/
+share_link: /s/4KFFTu/
+redirect_from:
+  - /s/4KFFTu/
 toc: true
 ---
 

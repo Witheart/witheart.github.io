@@ -7,6 +7,9 @@ categories:
 tags:
   - "AI工具使用"
 permalink: /ai工具使用/deepseek-harness-快速部署指南/
+share_link: /s/BnBIyh/
+redirect_from:
+  - /s/BnBIyh/
 toc: true
 ---
 

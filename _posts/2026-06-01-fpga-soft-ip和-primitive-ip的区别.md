@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/soft-ip和-primitive-ip的区别/
+share_link: /s/IqVu4P/
+redirect_from:
+  - /s/IqVu4P/
 toc: true
 ---
 

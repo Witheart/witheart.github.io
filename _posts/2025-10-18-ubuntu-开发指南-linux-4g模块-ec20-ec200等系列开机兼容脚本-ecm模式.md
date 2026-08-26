@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/linux-4g模块-ec20-ec200等系列开机兼容脚本-ecm模式/
+share_link: /s/5R2z5e/
+redirect_from:
+  - /s/5R2z5e/
 toc: true
 ---
 

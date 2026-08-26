@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/安装中断或失败后检查apt-dpkg的基础状态/
+share_link: /s/Bw1ilx/
+redirect_from:
+  - /s/Bw1ilx/
 toc: true
 ---
 

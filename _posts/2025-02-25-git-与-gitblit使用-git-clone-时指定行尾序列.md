@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/git-clone-时指定行尾序列/
+share_link: /s/2wb1th/
+redirect_from:
+  - /s/2wb1th/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/overlayroot-根文件系统移植到普通分区注意事项/
+share_link: /s/EnU6Ts/
+redirect_from:
+  - /s/EnU6Ts/
 toc: true
 ---
 

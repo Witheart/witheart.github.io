@@ -7,6 +7,9 @@ categories:
 tags:
   - "AndroidSDK 使用技巧"
 permalink: /androidsdk-使用技巧/内核配置文件/
+share_link: /s/1NYvsb/
+redirect_from:
+  - /s/1NYvsb/
 toc: true
 ---
 

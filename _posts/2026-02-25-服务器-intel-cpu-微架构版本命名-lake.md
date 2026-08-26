@@ -7,6 +7,9 @@ categories:
 tags:
   - "服务器"
 permalink: /服务器/intel-cpu-微架构版本命名-lake/
+share_link: /s/2g8mak/
+redirect_from:
+  - /s/2g8mak/
 toc: true
 ---
 

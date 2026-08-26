@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/设置极简shell-dumb-提示符-回显等/
+share_link: /s/2T6tWP/
+redirect_from:
+  - /s/2T6tWP/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "AI工具使用"
 permalink: /ai工具使用/本地部署llm模型-独立-gpu-与-risc-v-uma-架构大模型推理对比/
+share_link: /s/5rR5bs/
+redirect_from:
+  - /s/5rR5bs/
 toc: true
 ---
 

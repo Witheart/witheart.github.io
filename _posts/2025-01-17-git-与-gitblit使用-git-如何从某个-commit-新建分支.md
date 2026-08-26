@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/git-如何从某个-commit-新建分支/
+share_link: /s/DPVQrN/
+redirect_from:
+  - /s/DPVQrN/
 toc: true
 ---
 

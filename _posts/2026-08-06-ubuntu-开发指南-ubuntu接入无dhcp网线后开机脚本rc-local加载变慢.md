@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu接入无dhcp网线后开机脚本rc-local加载变慢/
+share_link: /s/B3IbLC/
+redirect_from:
+  - /s/B3IbLC/
 toc: true
 ---
 

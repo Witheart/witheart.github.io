@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk-gpu-显卡-mali-跑分指南/
+share_link: /s/5H2AvU/
+redirect_from:
+  - /s/5H2AvU/
 toc: true
 ---
 

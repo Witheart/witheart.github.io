@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核调试"
 permalink: /linux内核调试/使用sysrq查找打印出处于d状态-不可中断-阻塞-状态的任务/
+share_link: /s/AK4RmK/
+redirect_from:
+  - /s/AK4RmK/
 toc: true
 ---
 

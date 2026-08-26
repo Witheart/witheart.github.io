@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/使用-fake-launcher-设置应用前台开机自启后-如何返回桌面/
+share_link: /s/13tfeF/
+redirect_from:
+  - /s/13tfeF/
 toc: true
 ---
 

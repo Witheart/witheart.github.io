@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-音频框架/
+share_link: /s/9V7MEx/
+redirect_from:
+  - /s/9V7MEx/
 toc: true
 ---
 

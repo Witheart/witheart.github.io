@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/anlogic-fpga-从led常亮学习-编译器及仿真使用/
+share_link: /s/Fn5qRq/
+redirect_from:
+  - /s/Fn5qRq/
 toc: true
 ---
 

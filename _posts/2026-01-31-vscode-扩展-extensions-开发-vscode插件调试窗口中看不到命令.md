@@ -7,6 +7,9 @@ categories:
 tags:
   - "vscode 扩展 Extensions 开发"
 permalink: /vscode-扩展-extensions-开发/vscode插件调试窗口中看不到命令/
+share_link: /s/8ETw6I/
+redirect_from:
+  - /s/8ETw6I/
 toc: true
 ---
 

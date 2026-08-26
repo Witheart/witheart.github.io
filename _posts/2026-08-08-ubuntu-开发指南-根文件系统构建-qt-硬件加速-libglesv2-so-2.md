@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/根文件系统构建-qt-硬件加速-libglesv2-so-2/
+share_link: /s/vMotQW/
+redirect_from:
+  - /s/vMotQW/
 toc: true
 ---
 

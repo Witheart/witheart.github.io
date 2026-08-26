@@ -7,6 +7,9 @@ categories:
 tags:
   - "测试SOP"
 permalink: /测试sop/hw-t3568i-ubuntu-接口测试/
+share_link: /s/BFqL5I/
+redirect_from:
+  - /s/BFqL5I/
 toc: true
 ---
 

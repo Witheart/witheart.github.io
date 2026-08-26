@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/overlayroot-如何使用-mobaxterm-的-sftp-功能修改底层根文件系统或传输文件/
+share_link: /s/J7eVYV/
+redirect_from:
+  - /s/J7eVYV/
 toc: true
 ---
 

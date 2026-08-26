@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk3588-gnome-shell桌面卡死-clutter-input-device-ungrab/
+share_link: /s/GsdbUm/
+redirect_from:
+  - /s/GsdbUm/
 toc: true
 ---
 

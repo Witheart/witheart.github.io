@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/将bash脚本编译为可执行二进制文件/
+share_link: /s/EyDJwa/
+redirect_from:
+  - /s/EyDJwa/
 toc: true
 ---
 

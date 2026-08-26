@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-音频相关命令/
+share_link: /s/8yFvc3/
+redirect_from:
+  - /s/8yFvc3/
 toc: true
 ---
 

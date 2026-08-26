@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 通用编译指南"
 permalink: /linux-通用编译指南/编译时产生的-mod是什么-是否需要-gitignore忽略/
+share_link: /s/EzvCLF/
+redirect_from:
+  - /s/EzvCLF/
 toc: true
 ---
 

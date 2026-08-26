@@ -7,6 +7,9 @@ categories:
 tags:
   - "VSCode使用"
 permalink: /vscode使用/vscode设置整个工作区的默认编码/
+share_link: /s/5b2dFN/
+redirect_from:
+  - /s/5b2dFN/
 toc: true
 ---
 

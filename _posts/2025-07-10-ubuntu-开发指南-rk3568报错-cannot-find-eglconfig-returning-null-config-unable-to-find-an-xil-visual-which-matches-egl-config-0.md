@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk3568报错-cannot-find-eglconfig-returning-null-config-unable-to-find-an-xil-visual-which-matches-egl-config-0/
+share_link: /s/64JNv6/
+redirect_from:
+  - /s/64JNv6/
 toc: true
 ---
 

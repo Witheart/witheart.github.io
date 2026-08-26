@@ -7,6 +7,9 @@ categories:
 tags:
   - "Allegro"
 permalink: /allegro/cadence-原理图搜索/
+share_link: /s/Aj3qMb/
+redirect_from:
+  - /s/Aj3qMb/
 toc: true
 ---
 

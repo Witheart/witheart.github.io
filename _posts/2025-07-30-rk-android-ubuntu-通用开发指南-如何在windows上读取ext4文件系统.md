@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/如何在windows上读取ext4文件系统/
+share_link: /s/90pFOL/
+redirect_from:
+  - /s/90pFOL/
 toc: true
 ---
 

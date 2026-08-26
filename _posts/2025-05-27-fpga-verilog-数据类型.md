@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/verilog-数据类型/
+share_link: /s/7cN2iX/
+redirect_from:
+  - /s/7cN2iX/
 toc: true
 ---
 

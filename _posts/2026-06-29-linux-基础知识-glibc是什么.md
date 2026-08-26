@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/glibc是什么/
+share_link: /s/FoJ5A9/
+redirect_from:
+  - /s/FoJ5A9/
 toc: true
 ---
 

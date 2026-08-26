@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/mali-gpu-驱动简介-闭源驱动-panthor-panfrost-及其他/
+share_link: /s/6OmxfT/
+redirect_from:
+  - /s/6OmxfT/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/记一次由驱动加载顺序导致的bug-eth-mac地址配置/
+share_link: /s/8ssRTx/
+redirect_from:
+  - /s/8ssRTx/
 toc: true
 ---
 

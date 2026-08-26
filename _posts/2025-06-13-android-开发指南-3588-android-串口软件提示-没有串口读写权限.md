@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/3588-android-串口软件提示-没有串口读写权限/
+share_link: /s/50pTjL/
+redirect_from:
+  - /s/50pTjL/
 toc: true
 ---
 

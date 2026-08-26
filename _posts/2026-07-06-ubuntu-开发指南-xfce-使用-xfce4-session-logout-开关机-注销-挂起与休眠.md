@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce-使用-xfce4-session-logout-开关机-注销-挂起与休眠/
+share_link: /s/AMmwwf/
+redirect_from:
+  - /s/AMmwwf/
 toc: true
 ---
 

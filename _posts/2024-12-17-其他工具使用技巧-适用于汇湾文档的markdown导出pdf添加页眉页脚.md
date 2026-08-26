@@ -7,6 +7,9 @@ categories:
 tags:
   - "其他工具使用技巧"
 permalink: /其他工具使用技巧/适用于汇湾文档的markdown导出pdf添加页眉页脚/
+share_link: /s/JwhROf/
+redirect_from:
+  - /s/JwhROf/
 toc: true
 ---
 

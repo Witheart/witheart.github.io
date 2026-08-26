@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/ttysx-与-serial-别名的对应关系/
+share_link: /s/6VUJ6r/
+redirect_from:
+  - /s/6VUJ6r/
 toc: true
 ---
 

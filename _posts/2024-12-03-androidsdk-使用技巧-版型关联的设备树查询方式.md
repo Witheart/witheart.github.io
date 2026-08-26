@@ -7,6 +7,9 @@ categories:
 tags:
   - "AndroidSDK 使用技巧"
 permalink: /androidsdk-使用技巧/版型关联的设备树查询方式/
+share_link: /s/46brii/
+redirect_from:
+  - /s/46brii/
 toc: true
 ---
 

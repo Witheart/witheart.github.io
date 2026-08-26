@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/美格meig-4g模块-slm770a-移植指南-android11/
+share_link: /s/7atrcx/
+redirect_from:
+  - /s/7atrcx/
 toc: true
 ---
 

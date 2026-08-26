@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android SDK编译指南"
 permalink: /android-sdk编译指南/rk-android-ota-usb-upgrade-guide/
+share_link: /s/GZgT1p/
+redirect_from:
+  - /s/GZgT1p/
 toc: true
 ---
 

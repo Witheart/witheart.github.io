@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-usb相机无法使用茄子-cheese-打开的问题-root用户可以打开/
+share_link: /s/I5Enrm/
+redirect_from:
+  - /s/I5Enrm/
 toc: true
 ---
 

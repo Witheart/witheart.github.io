@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/记git-status不显示已追踪文件文件的更改/
+share_link: /s/BXl4hs/
+redirect_from:
+  - /s/BXl4hs/
 toc: true
 ---
 

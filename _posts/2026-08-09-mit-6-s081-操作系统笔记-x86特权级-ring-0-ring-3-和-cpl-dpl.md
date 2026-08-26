@@ -7,6 +7,9 @@ categories:
 tags:
   - "MIT 6.S081 操作系统笔记"
 permalink: /mit-6-s081-操作系统笔记/x86特权级-ring-0-ring-3-和-cpl-dpl/
+share_link: /s/G6cXcT/
+redirect_from:
+  - /s/G6cXcT/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/alsactl-restore-时报错-invalid-argument/
+share_link: /s/Ywvo83/
+redirect_from:
+  - /s/Ywvo83/
 toc: true
 ---
 

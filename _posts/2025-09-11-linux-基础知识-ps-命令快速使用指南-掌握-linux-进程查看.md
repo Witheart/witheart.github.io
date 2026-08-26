@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/ps-命令快速使用指南-掌握-linux-进程查看/
+share_link: /s/GuqsBM/
+redirect_from:
+  - /s/GuqsBM/
 toc: true
 ---
 

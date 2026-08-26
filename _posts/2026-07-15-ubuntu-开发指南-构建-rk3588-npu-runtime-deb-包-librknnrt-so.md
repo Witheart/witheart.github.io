@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/构建-rk3588-npu-runtime-deb-包-librknnrt-so/
+share_link: /s/8TCa3H/
+redirect_from:
+  - /s/8TCa3H/
 toc: true
 ---
 

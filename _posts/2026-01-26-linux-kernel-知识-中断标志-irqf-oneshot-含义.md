@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux Kernel 知识"
 permalink: /linux-kernel-知识/中断标志-irqf-oneshot-含义/
+share_link: /s/6IcZyY/
+redirect_from:
+  - /s/6IcZyY/
 toc: true
 ---
 

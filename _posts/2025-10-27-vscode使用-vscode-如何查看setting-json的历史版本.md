@@ -7,6 +7,9 @@ categories:
 tags:
   - "VSCode使用"
 permalink: /vscode使用/vscode-如何查看setting-json的历史版本/
+share_link: /s/9o0lLd/
+redirect_from:
+  - /s/9o0lLd/
 toc: true
 ---
 

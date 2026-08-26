@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/whisker-开始菜单断电导致菜单恢复默认-以及默认配置文件/
+share_link: /s/9S6L52/
+redirect_from:
+  - /s/9S6L52/
 toc: true
 ---
 

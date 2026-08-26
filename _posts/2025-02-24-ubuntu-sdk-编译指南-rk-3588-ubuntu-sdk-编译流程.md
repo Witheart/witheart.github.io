@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu SDK 编译指南"
 permalink: /ubuntu-sdk-编译指南/rk-3588-ubuntu-sdk-编译流程/
+share_link: /s/8F3YGM/
+redirect_from:
+  - /s/8F3YGM/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/gnome-壁纸配置为用户界面不可删除-解决自定义壁纸有叉x的问题/
+share_link: /s/3HlE1i/
+redirect_from:
+  - /s/3HlE1i/
 toc: true
 ---
 

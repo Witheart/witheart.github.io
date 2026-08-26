@@ -7,6 +7,9 @@ categories:
 tags:
   - "AndroidSDK 使用技巧"
 permalink: /androidsdk-使用技巧/rk3568-hw-mk使用与开发/
+share_link: /s/8v42QF/
+redirect_from:
+  - /s/8v42QF/
 toc: true
 ---
 

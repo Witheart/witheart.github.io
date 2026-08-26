@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/深入理解-git-底层实现原理-好文备份/
+share_link: /s/17k8Sk/
+redirect_from:
+  - /s/17k8Sk/
 toc: true
 ---
 

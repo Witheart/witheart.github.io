@@ -7,6 +7,9 @@ categories:
 tags:
   - "其他工具使用技巧"
 permalink: /其他工具使用技巧/为markdown导出的pdf添加页眉页脚/
+share_link: /s/2KJKHQ/
+redirect_from:
+  - /s/2KJKHQ/
 toc: true
 ---
 

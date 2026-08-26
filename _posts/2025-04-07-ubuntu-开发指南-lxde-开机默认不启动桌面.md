@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/lxde-开机默认不启动桌面/
+share_link: /s/6LeBni/
+redirect_from:
+  - /s/6LeBni/
 toc: true
 ---
 

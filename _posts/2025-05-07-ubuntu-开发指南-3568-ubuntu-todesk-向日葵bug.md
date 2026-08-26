@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/3568-ubuntu-todesk-向日葵bug/
+share_link: /s/PFsnrC/
+redirect_from:
+  - /s/PFsnrC/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/新增目录在vscode-git中不可见但git-status可见的问题/
+share_link: /s/AiUS17/
+redirect_from:
+  - /s/AiUS17/
 toc: true
 ---
 

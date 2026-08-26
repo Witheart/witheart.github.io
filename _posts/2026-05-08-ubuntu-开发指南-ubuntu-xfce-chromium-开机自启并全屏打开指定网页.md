@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-xfce-chromium-开机自启并全屏打开指定网页/
+share_link: /s/9diwNV/
+redirect_from:
+  - /s/9diwNV/
 toc: true
 ---
 

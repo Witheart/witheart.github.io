@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-图标-矢量图-xml-代码获取方式/
+share_link: /s/FuoScg/
+redirect_from:
+  - /s/FuoScg/
 toc: true
 ---
 

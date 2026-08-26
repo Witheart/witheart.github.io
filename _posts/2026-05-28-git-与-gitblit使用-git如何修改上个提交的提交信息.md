@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/git如何修改上个提交的提交信息/
+share_link: /s/D4sRqL/
+redirect_from:
+  - /s/D4sRqL/
 toc: true
 ---
 

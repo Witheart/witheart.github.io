@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/系统下读取emmc品牌供应商/
+share_link: /s/GiPdQj/
+redirect_from:
+  - /s/GiPdQj/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/gnome-wifi-网络上有问号/
+share_link: /s/4r87iJ/
+redirect_from:
+  - /s/4r87iJ/
 toc: true
 ---
 

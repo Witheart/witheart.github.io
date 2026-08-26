@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/3568-3588-显卡-gpu-相关信息命令查看/
+share_link: /s/5nLKdj/
+redirect_from:
+  - /s/5nLKdj/
 toc: true
 ---
 

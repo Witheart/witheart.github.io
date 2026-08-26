@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/强制开启-停用-hw-叠加层-强制-gpu-渲染/
+share_link: /s/Hu4xaF/
+redirect_from:
+  - /s/Hu4xaF/
 toc: true
 ---
 

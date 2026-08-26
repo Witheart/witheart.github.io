@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/adb-出现-emulator-5564-offline-设备导致无法正常调试/
+share_link: /s/1qLHkk/
+redirect_from:
+  - /s/1qLHkk/
 toc: true
 ---
 

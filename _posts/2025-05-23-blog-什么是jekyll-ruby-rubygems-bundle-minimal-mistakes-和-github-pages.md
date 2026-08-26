@@ -7,6 +7,9 @@ categories:
 tags:
   - "blog"
 permalink: /blog/什么是jekyll-ruby-rubygems-bundle-minimal-mistakes-和-github-pages/
+share_link: /s/ql19qh/
+redirect_from:
+  - /s/ql19qh/
 toc: true
 ---
 

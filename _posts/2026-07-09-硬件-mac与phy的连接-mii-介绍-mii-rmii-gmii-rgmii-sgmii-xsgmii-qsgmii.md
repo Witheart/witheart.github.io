@@ -7,6 +7,9 @@ categories:
 tags:
   - "硬件"
 permalink: /硬件/mac与phy的连接-mii-介绍-mii-rmii-gmii-rgmii-sgmii-xsgmii-qsgmii/
+share_link: /s/690q02/
+redirect_from:
+  - /s/690q02/
 toc: true
 ---
 

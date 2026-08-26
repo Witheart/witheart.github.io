@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/git-cherry-pick-出现-nothing-to-commit/
+share_link: /s/H4BqNt/
+redirect_from:
+  - /s/H4BqNt/
 toc: true
 ---
 

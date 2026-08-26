@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk3588-ubuntu-搭建本地rtsp服务器用于拉流测试/
+share_link: /s/2dr2Co/
+redirect_from:
+  - /s/2dr2Co/
 toc: true
 ---
 

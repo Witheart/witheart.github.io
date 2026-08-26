@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android SDK编译指南"
 permalink: /android-sdk编译指南/hw-t3568-安卓固件编译指南/
+share_link: /s/Dq4FKg/
+redirect_from:
+  - /s/Dq4FKg/
 toc: true
 ---
 

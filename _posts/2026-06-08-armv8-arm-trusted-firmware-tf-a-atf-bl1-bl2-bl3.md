@@ -7,6 +7,9 @@ categories:
 tags:
   - "ARMv8"
 permalink: /armv8/arm-trusted-firmware-tf-a-atf-bl1-bl2-bl3/
+share_link: /s/I1kxzK/
+redirect_from:
+  - /s/I1kxzK/
 toc: true
 ---
 

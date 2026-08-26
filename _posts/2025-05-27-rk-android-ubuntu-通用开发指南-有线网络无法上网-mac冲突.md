@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/有线网络无法上网-mac冲突/
+share_link: /s/AspX1Y/
+redirect_from:
+  - /s/AspX1Y/
 toc: true
 ---
 

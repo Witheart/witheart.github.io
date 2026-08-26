@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/3568-android-相机应用崩溃-扫码相机/
+share_link: /s/C0EFUj/
+redirect_from:
+  - /s/C0EFUj/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/apk自启动并保活指南/
+share_link: /s/38xsY2/
+redirect_from:
+  - /s/38xsY2/
 toc: true
 ---
 

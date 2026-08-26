@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 通用编译指南"
 permalink: /linux-通用编译指南/chown-operation-not-permitted-权限问题解决/
+share_link: /s/2NaaNQ/
+redirect_from:
+  - /s/2NaaNQ/
 toc: true
 ---
 

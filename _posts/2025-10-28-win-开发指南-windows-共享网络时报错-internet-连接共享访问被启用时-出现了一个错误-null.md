@@ -7,6 +7,9 @@ categories:
 tags:
   - "win 开发指南"
 permalink: /win-开发指南/windows-共享网络时报错-internet-连接共享访问被启用时-出现了一个错误-null/
+share_link: /s/FJGxpu/
+redirect_from:
+  - /s/FJGxpu/
 toc: true
 ---
 

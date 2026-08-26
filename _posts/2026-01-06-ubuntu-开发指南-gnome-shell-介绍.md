@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/gnome-shell-介绍/
+share_link: /s/7Echfi/
+redirect_from:
+  - /s/7Echfi/
 toc: true
 ---
 

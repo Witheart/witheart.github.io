@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 通用编译指南"
 permalink: /linux-通用编译指南/如何确认-defconfig-中的配置项最终是否生效/
+share_link: /s/DvSyIQ/
+redirect_from:
+  - /s/DvSyIQ/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "对外文档"
 permalink: /对外文档/rk-linux-系统下在线更新内核-boot-img-教程-不使用烧录模式/
+share_link: /s/9DJFUV/
+redirect_from:
+  - /s/9DJFUV/
 toc: true
 ---
 

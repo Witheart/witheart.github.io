@@ -7,6 +7,9 @@ categories:
 tags:
   - "Yocto"
 permalink: /yocto/yocto概述/
+share_link: /s/5fd2uS/
+redirect_from:
+  - /s/5fd2uS/
 toc: true
 ---
 

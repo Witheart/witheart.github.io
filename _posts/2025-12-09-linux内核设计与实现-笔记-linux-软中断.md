@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核设计与实现 —— 笔记"
 permalink: /linux内核设计与实现-笔记/linux-软中断/
+share_link: /s/3X6vMI/
+redirect_from:
+  - /s/3X6vMI/
 toc: true
 ---
 

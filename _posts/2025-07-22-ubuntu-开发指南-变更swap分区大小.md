@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/变更swap分区大小/
+share_link: /s/4iZSrc/
+redirect_from:
+  - /s/4iZSrc/
 toc: true
 ---
 

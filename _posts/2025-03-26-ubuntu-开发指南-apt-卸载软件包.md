@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/apt-卸载软件包/
+share_link: /s/CN3MCR/
+redirect_from:
+  - /s/CN3MCR/
 toc: true
 ---
 

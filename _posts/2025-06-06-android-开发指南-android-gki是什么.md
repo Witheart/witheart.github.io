@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-gki是什么/
+share_link: /s/JFpXm0/
+redirect_from:
+  - /s/JFpXm0/
 toc: true
 ---
 

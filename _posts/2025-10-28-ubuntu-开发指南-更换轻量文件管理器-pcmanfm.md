@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/更换轻量文件管理器-pcmanfm/
+share_link: /s/7uCY10/
+redirect_from:
+  - /s/7uCY10/
 toc: true
 ---
 

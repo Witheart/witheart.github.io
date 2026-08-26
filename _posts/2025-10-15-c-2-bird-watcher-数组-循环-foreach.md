@@ -7,6 +7,9 @@ categories:
 tags:
   - "C#"
 permalink: /c/2-bird-watcher-数组-循环-foreach/
+share_link: /s/2YiuMK/
+redirect_from:
+  - /s/2YiuMK/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/arm-mali-gpu-架构系列介绍及-rk3568-3588-gpu-说明/
+share_link: /s/775ZbF/
+redirect_from:
+  - /s/775ZbF/
 toc: true
 ---
 

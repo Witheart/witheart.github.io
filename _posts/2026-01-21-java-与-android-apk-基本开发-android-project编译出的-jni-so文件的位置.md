@@ -7,6 +7,9 @@ categories:
 tags:
   - "JAVA 与 Android apk 基本开发"
 permalink: /java-与-android-apk-基本开发/android-project编译出的-jni-so文件的位置/
+share_link: /s/48SYiE/
+redirect_from:
+  - /s/48SYiE/
 toc: true
 ---
 

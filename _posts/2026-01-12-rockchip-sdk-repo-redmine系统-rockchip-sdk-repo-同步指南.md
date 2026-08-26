@@ -7,6 +7,9 @@ categories:
 tags:
   - "Rockchip SDK repo、Redmine系统"
 permalink: /rockchip-sdk-repo-redmine系统/rockchip-sdk-repo-同步指南/
+share_link: /s/2AXblI/
+redirect_from:
+  - /s/2AXblI/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "vscode 扩展 Extensions 开发"
 permalink: /vscode-扩展-extensions-开发/zsh-npm-run-watch-error-command-not-found/
+share_link: /s/B7Ali6/
+redirect_from:
+  - /s/B7Ali6/
 toc: true
 ---
 

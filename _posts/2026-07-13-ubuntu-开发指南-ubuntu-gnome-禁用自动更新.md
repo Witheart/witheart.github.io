@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-gnome-禁用自动更新/
+share_link: /s/HMEQkF/
+redirect_from:
+  - /s/HMEQkF/
 toc: true
 ---
 

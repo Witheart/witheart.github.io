@@ -7,6 +7,9 @@ categories:
 tags:
   - "C#"
 permalink: /c/csharp-十六进制字符串转整数int/
+share_link: /s/8S2kNG/
+redirect_from:
+  - /s/8S2kNG/
 toc: true
 ---
 

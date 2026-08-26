@@ -7,6 +7,9 @@ categories:
 tags:
   - "UEFI"
 permalink: /uefi/pk-kek-db安全密钥概念/
+share_link: /s/74QtfZ/
+redirect_from:
+  - /s/74QtfZ/
 toc: true
 ---
 

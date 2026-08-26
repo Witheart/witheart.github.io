@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/linux-桌面应用开机自启/
+share_link: /s/13C2KG/
+redirect_from:
+  - /s/13C2KG/
 toc: true
 ---
 

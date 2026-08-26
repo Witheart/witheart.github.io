@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android SDK编译指南"
 permalink: /android-sdk编译指南/rk-android-ota-u盘升级指南/
+share_link: /s/DlZ3ZK/
+redirect_from:
+  - /s/DlZ3ZK/
 toc: true
 ---
 

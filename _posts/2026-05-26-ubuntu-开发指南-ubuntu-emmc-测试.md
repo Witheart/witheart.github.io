@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-emmc-测试/
+share_link: /s/CiMaNG/
+redirect_from:
+  - /s/CiMaNG/
 toc: true
 ---
 

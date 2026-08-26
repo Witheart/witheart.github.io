@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/rk-android11-wifi模组-aic8800-驱动移植调试记录/
+share_link: /s/96B4fZ/
+redirect_from:
+  - /s/96B4fZ/
 toc: true
 ---
 

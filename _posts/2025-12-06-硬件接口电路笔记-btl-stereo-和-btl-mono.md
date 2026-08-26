@@ -7,6 +7,9 @@ categories:
 tags:
   - "硬件接口电路笔记"
 permalink: /硬件接口电路笔记/btl-stereo-和-btl-mono/
+share_link: /s/6Ij9kk/
+redirect_from:
+  - /s/6Ij9kk/
 toc: true
 mathjax: true
 ---

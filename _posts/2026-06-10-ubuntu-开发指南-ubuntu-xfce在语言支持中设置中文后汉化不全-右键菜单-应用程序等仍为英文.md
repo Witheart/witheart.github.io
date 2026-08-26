@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-xfce在语言支持中设置中文后汉化不全-右键菜单-应用程序等仍为英文/
+share_link: /s/7qQfgn/
+redirect_from:
+  - /s/7qQfgn/
 toc: true
 ---
 

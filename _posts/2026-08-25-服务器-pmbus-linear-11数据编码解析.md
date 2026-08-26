@@ -7,6 +7,9 @@ categories:
 tags:
   - "服务器"
 permalink: /服务器/pmbus-linear-11数据编码解析/
+share_link: /s/2Jp5Ir/
+redirect_from:
+  - /s/2Jp5Ir/
 toc: true
 ---
 

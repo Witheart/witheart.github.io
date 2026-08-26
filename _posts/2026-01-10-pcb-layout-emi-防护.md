@@ -7,6 +7,9 @@ categories:
 tags:
   - "PCB layout"
 permalink: /pcb-layout/emi-防护/
+share_link: /s/7djdXT/
+redirect_from:
+  - /s/7djdXT/
 toc: true
 ---
 

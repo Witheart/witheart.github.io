@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核调试"
 permalink: /linux内核调试/linux-内核-crash-时-oops-kernel-panic-信息解读/
+share_link: /s/FISE3H/
+redirect_from:
+  - /s/FISE3H/
 toc: true
 ---
 

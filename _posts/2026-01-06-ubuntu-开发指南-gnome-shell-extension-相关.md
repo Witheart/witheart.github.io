@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/gnome-shell-extension-相关/
+share_link: /s/Cla78O/
+redirect_from:
+  - /s/Cla78O/
 toc: true
 ---
 

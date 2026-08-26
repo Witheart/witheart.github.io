@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核设计与实现 —— 笔记"
 permalink: /linux内核设计与实现-笔记/linux-文件系统抽象层/
+share_link: /s/DbZVE2/
+redirect_from:
+  - /s/DbZVE2/
 toc: true
 ---
 

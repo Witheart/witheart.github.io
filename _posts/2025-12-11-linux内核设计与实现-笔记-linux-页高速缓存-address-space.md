@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核设计与实现 —— 笔记"
 permalink: /linux内核设计与实现-笔记/linux-页高速缓存-address-space/
+share_link: /s/EvxMSu/
+redirect_from:
+  - /s/EvxMSu/
 toc: true
 ---
 

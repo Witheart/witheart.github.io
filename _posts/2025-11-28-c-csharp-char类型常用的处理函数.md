@@ -7,6 +7,9 @@ categories:
 tags:
   - "C#"
 permalink: /c/csharp-char类型常用的处理函数/
+share_link: /s/Im5GwS/
+redirect_from:
+  - /s/Im5GwS/
 toc: true
 ---
 

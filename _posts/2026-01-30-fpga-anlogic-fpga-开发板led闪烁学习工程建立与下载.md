@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/anlogic-fpga-开发板led闪烁学习工程建立与下载/
+share_link: /s/14jZzS/
+redirect_from:
+  - /s/14jZzS/
 toc: true
 ---
 

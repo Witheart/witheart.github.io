@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 通用编译指南"
 permalink: /linux-通用编译指南/关于-uname-查看的内核版本号的后缀/
+share_link: /s/4gqprC/
+redirect_from:
+  - /s/4gqprC/
 toc: true
 ---
 

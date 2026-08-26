@@ -7,6 +7,9 @@ categories:
 tags:
   - "JAVA 与 Android apk 基本开发"
 permalink: /java-与-android-apk-基本开发/androidmanifest-中声明广播接收器-receive/
+share_link: /s/G1A1I6/
+redirect_from:
+  - /s/G1A1I6/
 toc: true
 ---
 

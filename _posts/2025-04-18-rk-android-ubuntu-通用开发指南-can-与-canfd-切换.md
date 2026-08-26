@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/can-与-canfd-切换/
+share_link: /s/6xTxUF/
+redirect_from:
+  - /s/6xTxUF/
 toc: true
 ---
 

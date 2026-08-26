@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu查看用户所属的组及加入其他组/
+share_link: /s/GP0xqx/
+redirect_from:
+  - /s/GP0xqx/
 toc: true
 ---
 

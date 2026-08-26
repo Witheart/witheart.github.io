@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/git-diff-使用/
+share_link: /s/BGGeDU/
+redirect_from:
+  - /s/BGGeDU/
 toc: true
 ---
 

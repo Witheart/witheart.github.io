@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce中的字体设置与fontconfig-qt默认字体/
+share_link: /s/HbT9T7/
+redirect_from:
+  - /s/HbT9T7/
 toc: true
 ---
 

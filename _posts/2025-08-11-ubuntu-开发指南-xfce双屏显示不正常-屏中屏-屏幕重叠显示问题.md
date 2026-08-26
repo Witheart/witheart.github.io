@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce双屏显示不正常-屏中屏-屏幕重叠显示问题/
+share_link: /s/BZjtYG/
+redirect_from:
+  - /s/BZjtYG/
 toc: true
 ---
 

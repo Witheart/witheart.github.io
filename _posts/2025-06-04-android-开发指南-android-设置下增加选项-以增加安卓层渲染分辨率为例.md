@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-设置下增加选项-以增加安卓层渲染分辨率为例/
+share_link: /s/634JyX/
+redirect_from:
+  - /s/634JyX/
 toc: true
 ---
 

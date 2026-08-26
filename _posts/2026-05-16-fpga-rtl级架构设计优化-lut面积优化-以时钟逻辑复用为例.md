@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/rtl级架构设计优化-lut面积优化-以时钟逻辑复用为例/
+share_link: /s/9Ypx0y/
+redirect_from:
+  - /s/9Ypx0y/
 toc: true
 ---
 

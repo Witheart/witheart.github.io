@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce-网络同步时间报错/
+share_link: /s/2Gu5w6/
+redirect_from:
+  - /s/2Gu5w6/
 toc: true
 ---
 

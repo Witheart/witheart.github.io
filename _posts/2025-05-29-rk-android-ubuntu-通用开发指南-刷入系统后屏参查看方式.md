@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/刷入系统后屏参查看方式/
+share_link: /s/4J26U9/
+redirect_from:
+  - /s/4J26U9/
 toc: true
 ---
 

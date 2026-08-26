@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/git-连续提交生成-patch/
+share_link: /s/5IHSPs/
+redirect_from:
+  - /s/5IHSPs/
 toc: true
 ---
 

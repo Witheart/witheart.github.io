@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/3568-android-禁用板载-rk809-mic-麦克风/
+share_link: /s/BYy8ow/
+redirect_from:
+  - /s/BYy8ow/
 toc: true
 ---
 

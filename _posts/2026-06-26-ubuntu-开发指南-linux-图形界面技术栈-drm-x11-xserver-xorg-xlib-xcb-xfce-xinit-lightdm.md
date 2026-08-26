@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/linux-图形界面技术栈-drm-x11-xserver-xorg-xlib-xcb-xfce-xinit-lightdm/
+share_link: /s/G6arkp/
+redirect_from:
+  - /s/G6arkp/
 toc: true
 ---
 

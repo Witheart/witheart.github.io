@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/设备树查看/
+share_link: /s/F8NCqS/
+redirect_from:
+  - /s/F8NCqS/
 toc: true
 ---
 

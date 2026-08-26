@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/apk-v1-v2-v3-v4-签名/
+share_link: /s/ODW7S8/
+redirect_from:
+  - /s/ODW7S8/
 toc: true
 ---
 

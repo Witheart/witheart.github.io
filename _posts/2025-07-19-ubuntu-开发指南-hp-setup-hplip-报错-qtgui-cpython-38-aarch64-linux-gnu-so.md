@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/hp-setup-hplip-报错-qtgui-cpython-38-aarch64-linux-gnu-so/
+share_link: /s/7wvZlP/
+redirect_from:
+  - /s/7wvZlP/
 toc: true
 ---
 

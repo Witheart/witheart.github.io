@@ -7,6 +7,9 @@ categories:
 tags:
   - "OSTree 使用"
 permalink: /ostree-使用/签出-ostree-某一分支内容并打包/
+share_link: /s/r59Gih/
+redirect_from:
+  - /s/r59Gih/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-开机自动使用ntp同步一次时间-ntpdate/
+share_link: /s/FqPrqg/
+redirect_from:
+  - /s/FqPrqg/
 toc: true
 ---
 

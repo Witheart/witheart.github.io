@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-todesk-无法正常显示中文/
+share_link: /s/4eJfU0/
+redirect_from:
+  - /s/4eJfU0/
 toc: true
 ---
 

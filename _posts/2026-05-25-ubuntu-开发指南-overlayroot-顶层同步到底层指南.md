@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/overlayroot-顶层同步到底层指南/
+share_link: /s/9xVyAb/
+redirect_from:
+  - /s/9xVyAb/
 toc: true
 ---
 

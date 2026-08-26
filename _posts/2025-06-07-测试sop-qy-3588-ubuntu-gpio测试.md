@@ -7,6 +7,9 @@ categories:
 tags:
   - "测试SOP"
 permalink: /测试sop/qy-3588-ubuntu-gpio测试/
+share_link: /s/21svWW/
+redirect_from:
+  - /s/21svWW/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "服务器"
 permalink: /服务器/intel-平台-adr-asynchronous-dram-refresh-机制详解/
+share_link: /s/2nmEJR/
+redirect_from:
+  - /s/2nmEJR/
 toc: true
 ---
 

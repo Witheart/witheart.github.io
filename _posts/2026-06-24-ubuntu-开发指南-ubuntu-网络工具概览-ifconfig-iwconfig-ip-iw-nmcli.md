@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-网络工具概览-ifconfig-iwconfig-ip-iw-nmcli/
+share_link: /s/B7Db9j/
+redirect_from:
+  - /s/B7Db9j/
 toc: true
 ---
 

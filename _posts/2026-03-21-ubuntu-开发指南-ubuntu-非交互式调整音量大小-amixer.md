@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-非交互式调整音量大小-amixer/
+share_link: /s/9rXJOz/
+redirect_from:
+  - /s/9rXJOz/
 toc: true
 ---
 

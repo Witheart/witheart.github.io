@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/gms-认证弹窗问题解决与验证/
+share_link: /s/De0LAL/
+redirect_from:
+  - /s/De0LAL/
 toc: true
 ---
 

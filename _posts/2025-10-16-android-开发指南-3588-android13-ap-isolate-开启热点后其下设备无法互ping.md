@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/3588-android13-ap-isolate-开启热点后其下设备无法互ping/
+share_link: /s/8zgy1d/
+redirect_from:
+  - /s/8zgy1d/
 toc: true
 ---
 

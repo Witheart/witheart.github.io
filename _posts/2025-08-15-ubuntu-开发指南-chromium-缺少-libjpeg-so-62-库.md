@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/chromium-缺少-libjpeg-so-62-库/
+share_link: /s/uSJy4h/
+redirect_from:
+  - /s/uSJy4h/
 toc: true
 ---
 

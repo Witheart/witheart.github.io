@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/git-统一文件换行符确保本地拉取后哈希一致/
+share_link: /s/7bw7nW/
+redirect_from:
+  - /s/7bw7nW/
 toc: true
 ---
 

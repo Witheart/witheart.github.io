@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/gitignore-不生效问题-删除错误追踪的文件/
+share_link: /s/ISNYPQ/
+redirect_from:
+  - /s/ISNYPQ/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-gnome-设置中wifi支持频率不显示5ghz问题/
+share_link: /s/3GNGYE/
+redirect_from:
+  - /s/3GNGYE/
 toc: true
 ---
 

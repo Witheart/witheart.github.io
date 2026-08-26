@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/3588-edp-转-lvds-uboot-logo-正常-kernel-logo-不显示问题-channel-eq-or-cr-not-ok/
+share_link: /s/Dz8q25/
+redirect_from:
+  - /s/Dz8q25/
 toc: true
 ---
 

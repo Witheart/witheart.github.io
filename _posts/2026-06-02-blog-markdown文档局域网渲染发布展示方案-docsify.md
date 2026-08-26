@@ -7,6 +7,9 @@ categories:
 tags:
   - "blog"
 permalink: /blog/markdown文档局域网渲染发布展示方案-docsify/
+share_link: /s/4jcxS6/
+redirect_from:
+  - /s/4jcxS6/
 toc: true
 ---
 

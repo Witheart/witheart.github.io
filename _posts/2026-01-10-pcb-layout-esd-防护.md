@@ -7,6 +7,9 @@ categories:
 tags:
   - "PCB layout"
 permalink: /pcb-layout/esd-防护/
+share_link: /s/9EhbCQ/
+redirect_from:
+  - /s/9EhbCQ/
 toc: true
 ---
 

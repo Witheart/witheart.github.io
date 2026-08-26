@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-触摸支持相关/
+share_link: /s/FoflHs/
+redirect_from:
+  - /s/FoflHs/
 toc: true
 ---
 

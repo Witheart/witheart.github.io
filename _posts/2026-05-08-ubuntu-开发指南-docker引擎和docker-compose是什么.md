@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/docker引擎和docker-compose是什么/
+share_link: /s/8RjUiB/
+redirect_from:
+  - /s/8RjUiB/
 toc: true
 ---
 

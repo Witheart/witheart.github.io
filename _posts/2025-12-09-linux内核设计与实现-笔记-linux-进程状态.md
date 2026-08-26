@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核设计与实现 —— 笔记"
 permalink: /linux内核设计与实现-笔记/linux-进程状态/
+share_link: /s/6jmpdF/
+redirect_from:
+  - /s/6jmpdF/
 toc: true
 ---
 

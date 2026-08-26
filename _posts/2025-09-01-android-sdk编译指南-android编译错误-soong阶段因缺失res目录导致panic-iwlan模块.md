@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android SDK编译指南"
 permalink: /android-sdk编译指南/android编译错误-soong阶段因缺失res目录导致panic-iwlan模块/
+share_link: /s/EAgCaL/
+redirect_from:
+  - /s/EAgCaL/
 toc: true
 ---
 

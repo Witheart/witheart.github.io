@@ -7,6 +7,9 @@ categories:
 tags:
   - "C#"
 permalink: /c/3-lucian-s-luscious-lasagna-类和方法/
+share_link: /s/DKzaC6/
+redirect_from:
+  - /s/DKzaC6/
 toc: true
 ---
 

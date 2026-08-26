@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核调试"
 permalink: /linux内核调试/嵌入式开发调试工具与协议-jtag等/
+share_link: /s/GxccLi/
+redirect_from:
+  - /s/GxccLi/
 toc: true
 ---
 

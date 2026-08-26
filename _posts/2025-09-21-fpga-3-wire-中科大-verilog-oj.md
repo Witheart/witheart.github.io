@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/3-wire-中科大-verilog-oj/
+share_link: /s/HJcjIK/
+redirect_from:
+  - /s/HJcjIK/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/rk-看门狗watchdog部署方式/
+share_link: /s/rJVqrJ/
+redirect_from:
+  - /s/rJVqrJ/
 toc: true
 ---
 

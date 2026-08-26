@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/uuid-partuuid-的区别与-rk-平台启动位置指定/
+share_link: /s/JG6iRa/
+redirect_from:
+  - /s/JG6iRa/
 toc: true
 ---
 

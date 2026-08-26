@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android Studio"
 permalink: /android-studio/gradle-9-3-1-bin-zip-下载很慢-gradle换源方式/
+share_link: /s/6Ku0lR/
+redirect_from:
+  - /s/6Ku0lR/
 toc: true
 ---
 

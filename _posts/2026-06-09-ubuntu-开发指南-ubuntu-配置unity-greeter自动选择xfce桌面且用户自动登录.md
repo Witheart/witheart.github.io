@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-配置unity-greeter自动选择xfce桌面且用户自动登录/
+share_link: /s/DBRzal/
+redirect_from:
+  - /s/DBRzal/
 toc: true
 ---
 

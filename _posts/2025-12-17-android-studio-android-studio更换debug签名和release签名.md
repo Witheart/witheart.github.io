@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android Studio"
 permalink: /android-studio/android-studio更换debug签名和release签名/
+share_link: /s/41s9mn/
+redirect_from:
+  - /s/41s9mn/
 toc: true
 ---
 

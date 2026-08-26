@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/apk预装指南/
+share_link: /s/EnFy7F/
+redirect_from:
+  - /s/EnFy7F/
 toc: true
 ---
 

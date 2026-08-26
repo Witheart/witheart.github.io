@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu SDK 编译指南"
 permalink: /ubuntu-sdk-编译指南/make-menuconfig-使用全流程/
+share_link: /s/GFpopH/
+redirect_from:
+  - /s/GFpopH/
 toc: true
 ---
 

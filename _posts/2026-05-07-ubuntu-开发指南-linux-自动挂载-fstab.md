@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/linux-自动挂载-fstab/
+share_link: /s/DZrAYq/
+redirect_from:
+  - /s/DZrAYq/
 toc: true
 ---
 

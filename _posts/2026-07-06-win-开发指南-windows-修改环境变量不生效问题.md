@@ -7,6 +7,9 @@ categories:
 tags:
   - "win 开发指南"
 permalink: /win-开发指南/windows-修改环境变量不生效问题/
+share_link: /s/4awhby/
+redirect_from:
+  - /s/4awhby/
 toc: true
 ---
 

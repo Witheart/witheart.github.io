@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-限制目录大小方式/
+share_link: /s/EbVsr6/
+redirect_from:
+  - /s/EbVsr6/
 toc: true
 ---
 

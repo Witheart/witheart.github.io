@@ -7,6 +7,9 @@ categories:
 tags:
   - "BMC"
 permalink: /bmc/openbmc-yocto-编译环境配置/
+share_link: /s/G5Ukv3/
+redirect_from:
+  - /s/G5Ukv3/
 toc: true
 ---
 

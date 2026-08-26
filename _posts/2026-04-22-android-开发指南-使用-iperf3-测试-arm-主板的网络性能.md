@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/使用-iperf3-测试-arm-主板的网络性能/
+share_link: /s/3ReeNy/
+redirect_from:
+  - /s/3ReeNy/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/3588-只读根文件系统配置-overlayroot-防掉电损坏/
+share_link: /s/CcqfhX/
+redirect_from:
+  - /s/CcqfhX/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-u盘-tf卡自动挂载权限为root导致无法操作/
+share_link: /s/BfE5hR/
+redirect_from:
+  - /s/BfE5hR/
 toc: true
 ---
 

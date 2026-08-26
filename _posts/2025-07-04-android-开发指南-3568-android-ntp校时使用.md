@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/3568-android-ntp校时使用/
+share_link: /s/82lypz/
+redirect_from:
+  - /s/82lypz/
 toc: true
 ---
 

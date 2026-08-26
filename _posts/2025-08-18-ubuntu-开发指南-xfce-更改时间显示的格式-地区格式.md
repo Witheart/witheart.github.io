@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce-更改时间显示的格式-地区格式/
+share_link: /s/I2akeW/
+redirect_from:
+  - /s/I2akeW/
 toc: true
 ---
 

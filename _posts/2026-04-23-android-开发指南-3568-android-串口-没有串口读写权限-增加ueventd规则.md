@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/3568-android-串口-没有串口读写权限-增加ueventd规则/
+share_link: /s/FzK8CS/
+redirect_from:
+  - /s/FzK8CS/
 toc: true
 ---
 

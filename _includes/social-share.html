@@ -6,6 +6,12 @@
     <i class="fas fa-fw fa-link" aria-hidden="true"></i><span> 复制链接</span>
   </a>
 
+  {% if page.share_link %}
+  <a href="#" id="js-copy-short" class="btn" style="background-color:#2f6f3f;color:#fff" onclick="copyShortLink(event)" title="复制短链接">
+    <i class="fas fa-fw fa-link" aria-hidden="true"></i><span> 复制短链接</span>
+  </a>
+  {% endif %}
+
   <a href="https://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url={{ page.url | absolute_url | url_encode }}&title={{ page.title | url_encode }}" class="btn" style="background-color:#12b7f5;color:#fff" target="_blank" rel="noopener" title="分享到 QQ空间">
     <i class="fab fa-fw fa-qq" aria-hidden="true"></i><span> QQ空间</span>
   </a>
@@ -18,11 +24,13 @@
 <script>
 (function () {
   var pageUrl = {{ page.url | absolute_url | jsonify }};
+  {% if page.share_link %}
+  var shortUrl = {{ page.share_link | absolute_url | jsonify }};
+  {% endif %}
 
-  window.copyPageLink = function (e) {
-    if (e) e.preventDefault();
+  function copyText(text, spanSel, tip) {
     function done() {
-      var span = document.querySelector('#js-copy-link span');
+      var span = document.querySelector(spanSel + ' span');
       if (span) {
         var old = span.textContent;
         span.textContent = ' 已复制';
@@ -31,19 +39,31 @@
     }
     function fallback() {
       var ta = document.createElement('textarea');
-      ta.value = pageUrl;
+      ta.value = text;
       ta.style.position = 'fixed';
       ta.style.opacity = '0';
       document.body.appendChild(ta);
       ta.select();
-      try { document.execCommand('copy'); done(); } catch (err) { window.prompt('复制链接：', pageUrl); }
+      try { document.execCommand('copy'); done(); } catch (err) { window.prompt(tip, text); }
       document.body.removeChild(ta);
     }
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(pageUrl).then(done, fallback);
+      navigator.clipboard.writeText(text).then(done, fallback);
     } else {
       fallback();
     }
+  }
+
+  window.copyPageLink = function (e) {
+    if (e) e.preventDefault();
+    copyText(pageUrl, '#js-copy-link', '复制链接：');
   };
+
+  {% if page.share_link %}
+  window.copyShortLink = function (e) {
+    if (e) e.preventDefault();
+    copyText(shortUrl, '#js-copy-short', '复制短链接：');
+  };
+  {% endif %}
 })();
 </script>

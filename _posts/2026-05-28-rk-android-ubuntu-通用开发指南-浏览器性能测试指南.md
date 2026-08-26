@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/浏览器性能测试指南/
+share_link: /s/88n8IK/
+redirect_from:
+  - /s/88n8IK/
 toc: true
 ---
 

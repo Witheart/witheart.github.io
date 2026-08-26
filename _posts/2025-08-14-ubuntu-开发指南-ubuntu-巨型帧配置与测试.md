@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-巨型帧配置与测试/
+share_link: /s/2FA7zF/
+redirect_from:
+  - /s/2FA7zF/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/overlayroot-镜像烧录注意事项/
+share_link: /s/EX4eKB/
+redirect_from:
+  - /s/EX4eKB/
 toc: true
 ---
 

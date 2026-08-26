@@ -7,6 +7,9 @@ categories:
 tags:
   - "BMC"
 permalink: /bmc/bmc软件实际应用功能-以xfusion-ibmc软件为例/
+share_link: /s/Ain4px/
+redirect_from:
+  - /s/Ain4px/
 toc: true
 ---
 

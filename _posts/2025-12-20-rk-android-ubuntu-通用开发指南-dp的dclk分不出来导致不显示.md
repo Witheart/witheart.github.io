@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/dp的dclk分不出来导致不显示/
+share_link: /s/1NdQxd/
+redirect_from:
+  - /s/1NdQxd/
 toc: true
 ---
 

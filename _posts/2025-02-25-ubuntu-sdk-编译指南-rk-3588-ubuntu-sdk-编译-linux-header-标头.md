@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu SDK 编译指南"
 permalink: /ubuntu-sdk-编译指南/rk-3588-ubuntu-sdk-编译-linux-header-标头/
+share_link: /s/CI8JFS/
+redirect_from:
+  - /s/CI8JFS/
 toc: true
 ---
 

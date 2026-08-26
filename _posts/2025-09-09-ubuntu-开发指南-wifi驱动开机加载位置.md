@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/wifi驱动开机加载位置/
+share_link: /s/7nWaZo/
+redirect_from:
+  - /s/7nWaZo/
 toc: true
 ---
 

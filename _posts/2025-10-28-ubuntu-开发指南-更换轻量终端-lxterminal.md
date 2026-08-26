@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/更换轻量终端-lxterminal/
+share_link: /s/BWuB1q/
+redirect_from:
+  - /s/BWuB1q/
 toc: true
 ---
 

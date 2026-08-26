@@ -7,6 +7,9 @@ categories:
 tags:
   - "C#"
 permalink: /c/csharp-遍历-string-中字符-重新构造/
+share_link: /s/9bxapS/
+redirect_from:
+  - /s/9bxapS/
 toc: true
 ---
 

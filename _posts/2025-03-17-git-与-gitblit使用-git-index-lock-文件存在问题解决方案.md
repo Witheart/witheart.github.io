@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/git-index-lock-文件存在问题解决方案/
+share_link: /s/7y39dV/
+redirect_from:
+  - /s/7y39dV/
 toc: true
 ---
 

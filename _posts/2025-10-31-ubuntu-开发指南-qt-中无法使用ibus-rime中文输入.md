@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/qt-中无法使用ibus-rime中文输入/
+share_link: /s/JITGwD/
+redirect_from:
+  - /s/JITGwD/
 toc: true
 ---
 

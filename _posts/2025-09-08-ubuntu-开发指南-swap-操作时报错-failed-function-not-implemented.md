@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/swap-操作时报错-failed-function-not-implemented/
+share_link: /s/4iEZc8/
+redirect_from:
+  - /s/4iEZc8/
 toc: true
 ---
 

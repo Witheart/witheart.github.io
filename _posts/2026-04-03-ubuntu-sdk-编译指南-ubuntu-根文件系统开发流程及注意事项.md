@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu SDK 编译指南"
 permalink: /ubuntu-sdk-编译指南/ubuntu-根文件系统开发流程及注意事项/
+share_link: /s/JEjotL/
+redirect_from:
+  - /s/JEjotL/
 toc: true
 ---
 

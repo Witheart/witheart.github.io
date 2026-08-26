@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/主板网口直连主机进行调试/
+share_link: /s/476YtY/
+redirect_from:
+  - /s/476YtY/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/gpio-默认电平/
+share_link: /s/5CU6aj/
+redirect_from:
+  - /s/5CU6aj/
 toc: true
 ---
 

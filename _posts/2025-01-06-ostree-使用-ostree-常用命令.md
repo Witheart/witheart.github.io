@@ -7,6 +7,9 @@ categories:
 tags:
   - "OSTree 使用"
 permalink: /ostree-使用/ostree-常用命令/
+share_link: /s/CNbFkq/
+redirect_from:
+  - /s/CNbFkq/
 toc: true
 ---
 

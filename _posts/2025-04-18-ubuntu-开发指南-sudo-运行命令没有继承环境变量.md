@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/sudo-运行命令没有继承环境变量/
+share_link: /s/2BxYPK/
+redirect_from:
+  - /s/2BxYPK/
 toc: true
 ---
 

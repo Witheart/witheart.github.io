@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/qt库-deb包构建指南/
+share_link: /s/5q0ich/
+redirect_from:
+  - /s/5q0ich/
 toc: true
 ---
 

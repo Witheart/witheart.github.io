@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/谷歌tts/
+share_link: /s/2w4crp/
+redirect_from:
+  - /s/2w4crp/
 toc: true
 ---
 

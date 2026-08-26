@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ping-i-指定网络接口-ping-时报错/
+share_link: /s/3EmBb0/
+redirect_from:
+  - /s/3EmBb0/
 toc: true
 ---
 

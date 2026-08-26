@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/hp-setup-报错-error-hp-setup-requires-gui-support-try-running-with-qt3-also-try-using-interactive-i-mode/
+share_link: /s/5qCRlY/
+redirect_from:
+  - /s/5qCRlY/
 toc: true
 ---
 

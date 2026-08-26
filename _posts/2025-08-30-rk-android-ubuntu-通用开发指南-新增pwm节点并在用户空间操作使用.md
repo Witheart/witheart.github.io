@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/新增pwm节点并在用户空间操作使用/
+share_link: /s/1Nc3Bd/
+redirect_from:
+  - /s/1Nc3Bd/
 toc: true
 ---
 

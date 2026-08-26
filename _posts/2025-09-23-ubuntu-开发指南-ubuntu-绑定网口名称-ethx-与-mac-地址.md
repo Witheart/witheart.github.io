@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-绑定网口名称-ethx-与-mac-地址/
+share_link: /s/1DxAGa/
+redirect_from:
+  - /s/1DxAGa/
 toc: true
 ---
 

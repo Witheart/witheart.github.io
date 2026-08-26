@@ -7,6 +7,9 @@ categories:
 tags:
   - "JAVA 与 Android apk 基本开发"
 permalink: /java-与-android-apk-基本开发/绑定界面元素-findviewbyid/
+share_link: /s/3gweEB/
+redirect_from:
+  - /s/3gweEB/
 toc: true
 ---
 

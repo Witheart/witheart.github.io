@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-修改系统刷机后默认语言/
+share_link: /s/DVMblo/
+redirect_from:
+  - /s/DVMblo/
 toc: true
 ---
 

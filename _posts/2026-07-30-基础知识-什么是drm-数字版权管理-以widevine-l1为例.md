@@ -7,6 +7,9 @@ categories:
 tags:
   - "基础知识"
 permalink: /基础知识/什么是drm-数字版权管理-以widevine-l1为例/
+share_link: /s/9ffqIT/
+redirect_from:
+  - /s/9ffqIT/
 toc: true
 ---
 

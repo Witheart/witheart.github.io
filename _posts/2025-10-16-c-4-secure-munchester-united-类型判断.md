@@ -7,6 +7,9 @@ categories:
 tags:
   - "C#"
 permalink: /c/4-secure-munchester-united-类型判断/
+share_link: /s/G9vVwu/
+redirect_from:
+  - /s/G9vVwu/
 toc: true
 ---
 

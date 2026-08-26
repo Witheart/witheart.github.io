@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/通过交互式-rebase-合并部分提交到远程分支的操作步骤/
+share_link: /s/EFRoRr/
+redirect_from:
+  - /s/EFRoRr/
 toc: true
 ---
 

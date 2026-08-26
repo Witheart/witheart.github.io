@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-修改-ssh-端口/
+share_link: /s/FtiIy9/
+redirect_from:
+  - /s/FtiIy9/
 toc: true
 ---
 

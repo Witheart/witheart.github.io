@@ -7,6 +7,9 @@ categories:
 tags:
   - "PCB layout"
 permalink: /pcb-layout/分立dc-dc-layout-注意/
+share_link: /s/JI5ZIJ/
+redirect_from:
+  - /s/JI5ZIJ/
 toc: true
 ---
 

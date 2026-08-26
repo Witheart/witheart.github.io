@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-下使用adb查看内存ram大小/
+share_link: /s/6yIRAy/
+redirect_from:
+  - /s/6yIRAy/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核设计与实现 —— 笔记"
 permalink: /linux内核设计与实现-笔记/linux-完全公平调度器简介-cfs/
+share_link: /s/EvFta1/
+redirect_from:
+  - /s/EvFta1/
 toc: true
 ---
 

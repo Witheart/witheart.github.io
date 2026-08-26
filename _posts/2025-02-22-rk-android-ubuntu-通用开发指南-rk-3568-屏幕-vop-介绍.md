@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/rk-3568-屏幕-vop-介绍/
+share_link: /s/3sEvQ5/
+redirect_from:
+  - /s/3sEvQ5/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/inout引脚特性-三态/
+share_link: /s/HQfV1P/
+redirect_from:
+  - /s/HQfV1P/
 toc: true
 ---
 

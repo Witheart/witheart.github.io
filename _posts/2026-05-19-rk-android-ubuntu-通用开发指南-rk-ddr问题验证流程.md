@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/rk-ddr问题验证流程/
+share_link: /s/2nhWuE/
+redirect_from:
+  - /s/2nhWuE/
 toc: true
 ---
 

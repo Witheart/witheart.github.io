@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce-开机后一直自动打开软件或者目录的问题-自动保存会话/
+share_link: /s/6wCJye/
+redirect_from:
+  - /s/6wCJye/
 toc: true
 ---
 

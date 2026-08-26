@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/firefly-根文件系统蓝牙自动加载分析/
+share_link: /s/2A0Ij0/
+redirect_from:
+  - /s/2A0Ij0/
 toc: true
 ---
 

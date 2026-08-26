@@ -7,6 +7,9 @@ categories:
 tags:
   - "JAVA 与 Android apk 基本开发"
 permalink: /java-与-android-apk-基本开发/应用关闭时接收广播-alarmmanager-显式-pendingintent-静态-receiver/
+share_link: /s/EvOBF3/
+redirect_from:
+  - /s/EvOBF3/
 toc: true
 ---
 

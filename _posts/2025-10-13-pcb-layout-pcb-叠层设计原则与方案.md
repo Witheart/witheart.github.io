@@ -7,6 +7,9 @@ categories:
 tags:
   - "PCB layout"
 permalink: /pcb-layout/pcb-叠层设计原则与方案/
+share_link: /s/JCEjA5/
+redirect_from:
+  - /s/JCEjA5/
 toc: true
 ---
 

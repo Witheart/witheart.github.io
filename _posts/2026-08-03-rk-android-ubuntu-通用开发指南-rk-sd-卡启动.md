@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/rk-sd-卡启动/
+share_link: /s/Ft2msA/
+redirect_from:
+  - /s/Ft2msA/
 toc: true
 ---
 

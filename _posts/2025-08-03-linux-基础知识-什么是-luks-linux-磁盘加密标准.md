@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/什么是-luks-linux-磁盘加密标准/
+share_link: /s/L5WOMZ/
+redirect_from:
+  - /s/L5WOMZ/
 toc: true
 ---
 

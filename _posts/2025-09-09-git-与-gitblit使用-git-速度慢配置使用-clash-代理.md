@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/git-速度慢配置使用-clash-代理/
+share_link: /s/CXfC42/
+redirect_from:
+  - /s/CXfC42/
 toc: true
 ---
 

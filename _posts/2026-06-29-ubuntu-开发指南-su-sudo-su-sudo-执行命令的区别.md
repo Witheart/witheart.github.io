@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/su-sudo-su-sudo-执行命令的区别/
+share_link: /s/FrX6Mg/
+redirect_from:
+  - /s/FrX6Mg/
 toc: true
 ---
 

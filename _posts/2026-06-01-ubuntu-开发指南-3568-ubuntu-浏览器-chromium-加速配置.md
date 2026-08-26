@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/3568-ubuntu-浏览器-chromium-加速配置/
+share_link: /s/3saeiC/
+redirect_from:
+  - /s/3saeiC/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu SDK 编译指南"
 permalink: /ubuntu-sdk-编译指南/编译记录/
+share_link: /s/4WZGga/
+redirect_from:
+  - /s/4WZGga/
 toc: true
 ---
 

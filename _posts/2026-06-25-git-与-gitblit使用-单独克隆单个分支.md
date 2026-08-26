@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/单独克隆单个分支/
+share_link: /s/32spT8/
+redirect_from:
+  - /s/32spT8/
 toc: true
 ---
 

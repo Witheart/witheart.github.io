@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/命令行自动纠错工具-the-fuck-安装/
+share_link: /s/DvU1qL/
+redirect_from:
+  - /s/DvU1qL/
 toc: true
 ---
 

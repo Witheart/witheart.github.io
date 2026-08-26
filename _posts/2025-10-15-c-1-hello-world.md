@@ -7,6 +7,9 @@ categories:
 tags:
   - "C#"
 permalink: /c/1-hello-world/
+share_link: /s/JHQQpv/
+redirect_from:
+  - /s/JHQQpv/
 toc: true
 ---
 

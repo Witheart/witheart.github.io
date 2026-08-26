@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/chromium-不显示地址栏-信息亭模式/
+share_link: /s/GkaZhT/
+redirect_from:
+  - /s/GkaZhT/
 toc: true
 ---
 

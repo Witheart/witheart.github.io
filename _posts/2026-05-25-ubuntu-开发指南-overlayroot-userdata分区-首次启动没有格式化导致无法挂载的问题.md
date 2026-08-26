@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/overlayroot-userdata分区-首次启动没有格式化导致无法挂载的问题/
+share_link: /s/HodvDi/
+redirect_from:
+  - /s/HodvDi/
 toc: true
 ---
 

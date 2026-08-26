@@ -7,6 +7,9 @@ categories:
 tags:
   - "C#"
 permalink: /c/c-checkbox-ui-复选框的状态和布尔变量-双向同步/
+share_link: /s/OJKnX6/
+redirect_from:
+  - /s/OJKnX6/
 toc: true
 ---
 

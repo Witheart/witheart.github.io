@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/linux-命令行下串口测试/
+share_link: /s/uZRcIJ/
+redirect_from:
+  - /s/uZRcIJ/
 toc: true
 ---
 

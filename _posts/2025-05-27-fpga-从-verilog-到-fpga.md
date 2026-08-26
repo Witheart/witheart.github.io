@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/从-verilog-到-fpga/
+share_link: /s/2lWTFB/
+redirect_from:
+  - /s/2lWTFB/
 toc: true
 ---
 

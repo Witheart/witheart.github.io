@@ -7,6 +7,9 @@ categories:
 tags:
   - "JAVA 与 Android apk 基本开发"
 permalink: /java-与-android-apk-基本开发/android11-系统闹钟-alarmmanager/
+share_link: /s/8E2fvw/
+redirect_from:
+  - /s/8E2fvw/
 toc: true
 ---
 

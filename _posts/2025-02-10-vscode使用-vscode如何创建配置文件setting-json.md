@@ -7,6 +7,9 @@ categories:
 tags:
   - "VSCode使用"
 permalink: /vscode使用/vscode如何创建配置文件setting-json/
+share_link: /s/ApuDef/
+redirect_from:
+  - /s/ApuDef/
 toc: true
 ---
 

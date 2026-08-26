@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/预装apk签名导致apk闪退/
+share_link: /s/7D5Dp8/
+redirect_from:
+  - /s/7D5Dp8/
 toc: true
 ---
 

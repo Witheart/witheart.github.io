@@ -7,6 +7,9 @@ categories:
 tags:
   - "blog"
 permalink: /blog/githubio-博客同步脚本使用指南/
+share_link: /s/2qFzXy/
+redirect_from:
+  - /s/2qFzXy/
 toc: true
 mathjax: true
 ---

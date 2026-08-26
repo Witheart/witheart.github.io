@@ -7,6 +7,9 @@ categories:
 tags:
   - "OSTree 使用"
 permalink: /ostree-使用/使用-ostree进行文件系统-commit-指南/
+share_link: /s/CTJCk2/
+redirect_from:
+  - /s/CTJCk2/
 toc: true
 ---
 

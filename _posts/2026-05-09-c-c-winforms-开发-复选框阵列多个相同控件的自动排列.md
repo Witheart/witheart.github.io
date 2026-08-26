@@ -7,6 +7,9 @@ categories:
 tags:
   - "C#"
 permalink: /c/c-winforms-开发-复选框阵列多个相同控件的自动排列/
+share_link: /s/GBLk2X/
+redirect_from:
+  - /s/GBLk2X/
 toc: true
 ---
 

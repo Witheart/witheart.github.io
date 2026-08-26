@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/hdmi-增加特殊分辨率/
+share_link: /s/65iVeb/
+redirect_from:
+  - /s/65iVeb/
 toc: true
 ---
 

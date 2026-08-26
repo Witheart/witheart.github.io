@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/配置debug-fiq-串口自动登录到root/
+share_link: /s/IR9NHh/
+redirect_from:
+  - /s/IR9NHh/
 toc: true
 ---
 

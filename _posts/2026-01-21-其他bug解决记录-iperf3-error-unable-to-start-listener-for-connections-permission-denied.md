@@ -7,6 +7,9 @@ categories:
 tags:
   - "其他bug解决记录"
 permalink: /其他bug解决记录/iperf3-error-unable-to-start-listener-for-connections-permission-denied/
+share_link: /s/7eweJD/
+redirect_from:
+  - /s/7eweJD/
 toc: true
 ---
 

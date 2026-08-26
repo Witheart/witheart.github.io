@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android SDK编译指南"
 permalink: /android-sdk编译指南/rk3588-android15-gitignore/
+share_link: /s/HdcPC7/
+redirect_from:
+  - /s/HdcPC7/
 toc: true
 ---
 

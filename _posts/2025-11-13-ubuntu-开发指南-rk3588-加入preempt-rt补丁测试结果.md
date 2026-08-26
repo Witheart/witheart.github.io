@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk3588-加入preempt-rt补丁测试结果/
+share_link: /s/1iO3oZ/
+redirect_from:
+  - /s/1iO3oZ/
 toc: true
 ---
 

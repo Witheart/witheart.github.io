@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 调试"
 permalink: /ubuntu-调试/linux-程序卡死问题排查思路/
+share_link: /s/CxBtNk/
+redirect_from:
+  - /s/CxBtNk/
 toc: true
 ---
 

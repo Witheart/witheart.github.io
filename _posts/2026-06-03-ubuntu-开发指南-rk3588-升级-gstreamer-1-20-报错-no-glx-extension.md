@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk3588-升级-gstreamer-1-20-报错-no-glx-extension/
+share_link: /s/Dcw3u4/
+redirect_from:
+  - /s/Dcw3u4/
 toc: true
 ---
 

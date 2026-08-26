@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/git-某个分支恢复到某个特定的-commit-状态/
+share_link: /s/B9eZ3L/
+redirect_from:
+  - /s/B9eZ3L/
 toc: true
 ---
 

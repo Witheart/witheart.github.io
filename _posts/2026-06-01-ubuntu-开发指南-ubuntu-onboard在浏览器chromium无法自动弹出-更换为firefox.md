@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-onboard在浏览器chromium无法自动弹出-更换为firefox/
+share_link: /s/7w0B20/
+redirect_from:
+  - /s/7w0B20/
 toc: true
 ---
 

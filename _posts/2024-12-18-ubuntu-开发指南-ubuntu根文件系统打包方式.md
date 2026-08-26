@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu根文件系统打包方式/
+share_link: /s/9BTOXJ/
+redirect_from:
+  - /s/9BTOXJ/
 toc: true
 ---
 

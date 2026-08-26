@@ -7,6 +7,9 @@ categories:
 tags:
   - "MIT 6.S081 操作系统笔记"
 permalink: /mit-6-s081-操作系统笔记/shell-启动程序流程-fork-exec-模型/
+share_link: /s/Giyu2T/
+redirect_from:
+  - /s/Giyu2T/
 toc: true
 ---
 

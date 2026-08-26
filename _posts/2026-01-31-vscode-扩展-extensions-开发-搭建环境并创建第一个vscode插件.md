@@ -7,6 +7,9 @@ categories:
 tags:
   - "vscode 扩展 Extensions 开发"
 permalink: /vscode-扩展-extensions-开发/搭建环境并创建第一个vscode插件/
+share_link: /s/2pTFqe/
+redirect_from:
+  - /s/2pTFqe/
 toc: true
 ---
 

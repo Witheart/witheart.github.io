@@ -7,6 +7,9 @@ categories:
 tags:
   - "硬件接口电路笔记"
 permalink: /硬件接口电路笔记/m-2-bkey-pcie-与-usb-复用设计/
+share_link: /s/DeOuOT/
+redirect_from:
+  - /s/DeOuOT/
 toc: true
 ---
 

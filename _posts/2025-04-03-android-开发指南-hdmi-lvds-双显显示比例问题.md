@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/hdmi-lvds-双显显示比例问题/
+share_link: /s/FICt1Q/
+redirect_from:
+  - /s/FICt1Q/
 toc: true
 ---
 

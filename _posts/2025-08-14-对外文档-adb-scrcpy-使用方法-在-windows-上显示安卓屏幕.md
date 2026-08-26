@@ -7,6 +7,9 @@ categories:
 tags:
   - "对外文档"
 permalink: /对外文档/adb-scrcpy-使用方法-在-windows-上显示安卓屏幕/
+share_link: /s/DtKBx5/
+redirect_from:
+  - /s/DtKBx5/
 toc: true
 ---
 

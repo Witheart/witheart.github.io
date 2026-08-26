@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-22-xfce-时间时区设置/
+share_link: /s/3AAvP5/
+redirect_from:
+  - /s/3AAvP5/
 toc: true
 ---
 

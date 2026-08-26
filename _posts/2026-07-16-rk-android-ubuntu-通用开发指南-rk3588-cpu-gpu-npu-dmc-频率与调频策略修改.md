@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/rk3588-cpu-gpu-npu-dmc-频率与调频策略修改/
+share_link: /s/CMNnZ0/
+redirect_from:
+  - /s/CMNnZ0/
 toc: true
 ---
 

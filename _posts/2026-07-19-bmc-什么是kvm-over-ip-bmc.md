@@ -7,6 +7,9 @@ categories:
 tags:
   - "BMC"
 permalink: /bmc/什么是kvm-over-ip-bmc/
+share_link: /s/6DVK4n/
+redirect_from:
+  - /s/6DVK4n/
 toc: true
 ---
 

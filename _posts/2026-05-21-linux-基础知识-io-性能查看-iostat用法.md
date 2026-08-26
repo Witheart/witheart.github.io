@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/io-性能查看-iostat用法/
+share_link: /s/AYRW0k/
+redirect_from:
+  - /s/AYRW0k/
 toc: true
 ---
 

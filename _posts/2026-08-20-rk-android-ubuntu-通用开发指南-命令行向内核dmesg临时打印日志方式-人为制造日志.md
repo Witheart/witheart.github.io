@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/命令行向内核dmesg临时打印日志方式-人为制造日志/
+share_link: /s/G2yNC5/
+redirect_from:
+  - /s/G2yNC5/
 toc: true
 ---
 

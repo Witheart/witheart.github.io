@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/linux-使用-sysrq-trigger-手动重启-好文转载/
+share_link: /s/2Z2DYU/
+redirect_from:
+  - /s/2Z2DYU/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/接入linux的u盘-ntfs-fat格式-的权限-挂载与补全探讨/
+share_link: /s/7ggvWa/
+redirect_from:
+  - /s/7ggvWa/
 toc: true
 ---
 

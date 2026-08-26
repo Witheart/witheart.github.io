@@ -7,6 +7,9 @@ categories:
 tags:
   - "VSCode使用"
 permalink: /vscode使用/vscode-如何忽略某些设置的同步-setting-json/
+share_link: /s/88BWSM/
+redirect_from:
+  - /s/88BWSM/
 toc: true
 ---
 

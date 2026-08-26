@@ -7,6 +7,9 @@ categories:
 tags:
   - "hailo 加速卡驱动安装及使用"
 permalink: /hailo-加速卡驱动安装及使用/rk-3588-hailo-ai-加速卡-rt-安装指南/
+share_link: /s/J2IUBT/
+redirect_from:
+  - /s/J2IUBT/
 toc: true
 ---
 

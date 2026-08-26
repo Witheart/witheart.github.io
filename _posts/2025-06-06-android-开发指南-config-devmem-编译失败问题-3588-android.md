@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/config-devmem-编译失败问题-3588-android/
+share_link: /s/1nXi9y/
+redirect_from:
+  - /s/1nXi9y/
 toc: true
 ---
 

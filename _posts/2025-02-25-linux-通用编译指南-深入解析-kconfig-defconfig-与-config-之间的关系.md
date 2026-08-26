@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 通用编译指南"
 permalink: /linux-通用编译指南/深入解析-kconfig-defconfig-与-config-之间的关系/
+share_link: /s/L4nYy9/
+redirect_from:
+  - /s/L4nYy9/
 toc: true
 ---
 

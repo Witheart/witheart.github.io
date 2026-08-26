@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-屏幕最小宽度与-dpi-设定/
+share_link: /s/7s3bMR/
+redirect_from:
+  - /s/7s3bMR/
 toc: true
 ---
 

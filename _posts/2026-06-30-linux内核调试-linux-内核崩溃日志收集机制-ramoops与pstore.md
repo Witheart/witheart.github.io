@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核调试"
 permalink: /linux内核调试/linux-内核崩溃日志收集机制-ramoops与pstore/
+share_link: /s/CXUJYB/
+redirect_from:
+  - /s/CXUJYB/
 toc: true
 ---
 

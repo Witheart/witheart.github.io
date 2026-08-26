@@ -7,6 +7,9 @@ categories:
 tags:
   - "JAVA 与 Android apk 基本开发"
 permalink: /java-与-android-apk-基本开发/少量数据存储-sharedpreferences/
+share_link: /s/957hP8/
+redirect_from:
+  - /s/957hP8/
 toc: true
 ---
 

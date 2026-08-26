@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/xserver-xephyr是什么/
+share_link: /s/J7lWPj/
+redirect_from:
+  - /s/J7lWPj/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/hw-t3568i-android-开机脚本位置/
+share_link: /s/3lZSTQ/
+redirect_from:
+  - /s/3lZSTQ/
 toc: true
 ---
 

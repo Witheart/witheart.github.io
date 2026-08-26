@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/如何使用-adb-共享电脑网络给-android-设备-反向网络共享-reverse-tethering/
+share_link: /s/GUYJg4/
+redirect_from:
+  - /s/GUYJg4/
 toc: true
 ---
 

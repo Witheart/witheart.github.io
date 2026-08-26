@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/rk-android-设置系统默认-webview-以及不同的安装位置/
+share_link: /s/Dj8PR3/
+redirect_from:
+  - /s/Dj8PR3/
 toc: true
 ---
 

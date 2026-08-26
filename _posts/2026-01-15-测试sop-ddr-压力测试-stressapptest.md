@@ -7,6 +7,9 @@ categories:
 tags:
   - "测试SOP"
 permalink: /测试sop/ddr-压力测试-stressapptest/
+share_link: /s/n2ptk5/
+redirect_from:
+  - /s/n2ptk5/
 toc: true
 ---
 

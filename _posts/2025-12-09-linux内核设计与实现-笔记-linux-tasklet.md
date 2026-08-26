@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核设计与实现 —— 笔记"
 permalink: /linux内核设计与实现-笔记/linux-tasklet/
+share_link: /s/1axIQK/
+redirect_from:
+  - /s/1axIQK/
 toc: true
 ---
 

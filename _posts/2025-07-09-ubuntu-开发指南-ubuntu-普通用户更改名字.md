@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-普通用户更改名字/
+share_link: /s/BB7JXF/
+redirect_from:
+  - /s/BB7JXF/
 toc: true
 ---
 

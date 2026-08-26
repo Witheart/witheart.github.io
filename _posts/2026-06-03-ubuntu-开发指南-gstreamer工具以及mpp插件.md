@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/gstreamer工具以及mpp插件/
+share_link: /s/HAwYtR/
+redirect_from:
+  - /s/HAwYtR/
 toc: true
 ---
 

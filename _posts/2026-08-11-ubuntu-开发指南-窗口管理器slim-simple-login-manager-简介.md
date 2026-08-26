@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/窗口管理器slim-simple-login-manager-简介/
+share_link: /s/8Tmwm5/
+redirect_from:
+  - /s/8Tmwm5/
 toc: true
 ---
 

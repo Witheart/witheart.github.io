@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/linux下交叉编译c程序到android上运行/
+share_link: /s/8sF4uf/
+redirect_from:
+  - /s/8sF4uf/
 toc: true
 ---
 

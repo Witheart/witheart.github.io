@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu下查看cpu频率/
+share_link: /s/Ff6abW/
+redirect_from:
+  - /s/Ff6abW/
 toc: true
 ---
 

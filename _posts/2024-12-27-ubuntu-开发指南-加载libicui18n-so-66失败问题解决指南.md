@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/加载libicui18n-so-66失败问题解决指南/
+share_link: /s/2yNoih/
+redirect_from:
+  - /s/2yNoih/
 toc: true
 ---
 

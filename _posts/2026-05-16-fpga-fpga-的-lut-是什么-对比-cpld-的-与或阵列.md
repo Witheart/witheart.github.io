@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/fpga-的-lut-是什么-对比-cpld-的-与或阵列/
+share_link: /s/4fyQvR/
+redirect_from:
+  - /s/4fyQvR/
 toc: true
 ---
 

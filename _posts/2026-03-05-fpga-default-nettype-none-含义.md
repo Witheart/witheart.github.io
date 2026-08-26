@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/default-nettype-none-含义/
+share_link: /s/EFlINe/
+redirect_from:
+  - /s/EFlINe/
 toc: true
 ---
 

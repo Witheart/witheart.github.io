@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/3588通过io命令操作dev-mem直接软复位系统-无日志/
+share_link: /s/4x0lCU/
+redirect_from:
+  - /s/4x0lCU/
 toc: true
 ---
 

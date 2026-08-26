@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/alsamixer-音量保存/
+share_link: /s/GYLBOF/
+redirect_from:
+  - /s/GYLBOF/
 toc: true
 ---
 

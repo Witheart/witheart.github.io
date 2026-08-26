@@ -7,6 +7,9 @@ categories:
 tags:
   - "规则"
 permalink: /规则/rk-android-仓库-git-分支命名规则/
+share_link: /s/DnHpep/
+redirect_from:
+  - /s/DnHpep/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "UEFI"
 permalink: /uefi/uefi-与-acpi-简介/
+share_link: /s/ADYqca/
+redirect_from:
+  - /s/ADYqca/
 toc: true
 ---
 

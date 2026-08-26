@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核调试"
 permalink: /linux内核调试/sysrq命令大全/
+share_link: /s/DSPHQe/
+redirect_from:
+  - /s/DSPHQe/
 toc: true
 ---
 

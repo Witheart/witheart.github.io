@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk3588-移除-mesa-glx-egl-后端-libgl-dummy/
+share_link: /s/4OexVA/
+redirect_from:
+  - /s/4OexVA/
 toc: true
 ---
 

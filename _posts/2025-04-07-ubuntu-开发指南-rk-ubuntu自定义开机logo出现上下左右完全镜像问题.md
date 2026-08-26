@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk-ubuntu自定义开机logo出现上下左右完全镜像问题/
+share_link: /s/3n3QjT/
+redirect_from:
+  - /s/3n3QjT/
 toc: true
 ---
 

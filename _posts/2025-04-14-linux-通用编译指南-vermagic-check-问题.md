@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 通用编译指南"
 permalink: /linux-通用编译指南/vermagic-check-问题/
+share_link: /s/1MgHLo/
+redirect_from:
+  - /s/1MgHLo/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/使用-mkmultidtb-py-打包多个设备树/
+share_link: /s/Eld6a8/
+redirect_from:
+  - /s/Eld6a8/
 toc: true
 ---
 

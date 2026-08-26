@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/启动时-logo-自定义功能/
+share_link: /s/5vIB9q/
+redirect_from:
+  - /s/5vIB9q/
 toc: true
 ---
 

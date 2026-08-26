@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/关于rgmii转fiber-光口电口切换-rtl8211fs/
+share_link: /s/9XuYNq/
+redirect_from:
+  - /s/9XuYNq/
 toc: true
 ---
 

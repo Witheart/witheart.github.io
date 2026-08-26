@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-中的路由详解/
+share_link: /s/ExG7cN/
+redirect_from:
+  - /s/ExG7cN/
 toc: true
 ---
 

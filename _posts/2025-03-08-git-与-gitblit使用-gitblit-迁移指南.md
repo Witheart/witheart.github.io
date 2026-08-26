@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/gitblit-迁移指南/
+share_link: /s/3CpHGE/
+redirect_from:
+  - /s/3CpHGE/
 toc: true
 ---
 

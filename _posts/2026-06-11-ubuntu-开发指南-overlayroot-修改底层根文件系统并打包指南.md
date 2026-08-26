@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/overlayroot-修改底层根文件系统并打包指南/
+share_link: /s/33VOj4/
+redirect_from:
+  - /s/33VOj4/
 toc: true
 ---
 

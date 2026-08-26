@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-中配置网络优先级-修改跃点-metric/
+share_link: /s/IQVwwk/
+redirect_from:
+  - /s/IQVwwk/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 调试"
 permalink: /ubuntu-调试/ubuntu-debug-系统信息及日志捕捉脚本使用方式/
+share_link: /s/bGBt9P/
+redirect_from:
+  - /s/bGBt9P/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/设备树-edp-背光-en-gpio-延时-解决由于-7511-5211-转换信号比背光晚导致的闪烁问题/
+share_link: /s/APkdx5/
+redirect_from:
+  - /s/APkdx5/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-日志系统简介/
+share_link: /s/6cG4uI/
+redirect_from:
+  - /s/6cG4uI/
 toc: true
 ---
 

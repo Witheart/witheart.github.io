@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 通用编译指南"
 permalink: /linux-通用编译指南/defconfig-配置项不生效问题/
+share_link: /s/8prCNT/
+redirect_from:
+  - /s/8prCNT/
 toc: true
 ---
 

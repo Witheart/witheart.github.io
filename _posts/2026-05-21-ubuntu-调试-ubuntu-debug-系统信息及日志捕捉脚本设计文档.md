@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 调试"
 permalink: /ubuntu-调试/ubuntu-debug-系统信息及日志捕捉脚本设计文档/
+share_link: /s/263Axv/
+redirect_from:
+  - /s/263Axv/
 toc: true
 ---
 

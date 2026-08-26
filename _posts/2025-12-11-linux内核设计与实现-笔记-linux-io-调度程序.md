@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核设计与实现 —— 笔记"
 permalink: /linux内核设计与实现-笔记/linux-io-调度程序/
+share_link: /s/4ckRFy/
+redirect_from:
+  - /s/4ckRFy/
 toc: true
 ---
 

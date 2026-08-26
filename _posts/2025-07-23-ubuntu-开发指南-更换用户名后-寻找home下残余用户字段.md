@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/更换用户名后-寻找home下残余用户字段/
+share_link: /s/6tkDAb/
+redirect_from:
+  - /s/6tkDAb/
 toc: true
 ---
 

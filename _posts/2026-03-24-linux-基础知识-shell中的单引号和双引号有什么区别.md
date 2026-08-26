@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/shell中的单引号和双引号有什么区别/
+share_link: /s/4gsH5P/
+redirect_from:
+  - /s/4gsH5P/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/驱动调试打印日志技巧/
+share_link: /s/2mjiUH/
+redirect_from:
+  - /s/2mjiUH/
 toc: true
 ---
 

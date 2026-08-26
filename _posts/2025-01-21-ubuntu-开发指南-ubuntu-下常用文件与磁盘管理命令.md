@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-下常用文件与磁盘管理命令/
+share_link: /s/6Jff91/
+redirect_from:
+  - /s/6Jff91/
 toc: true
 ---
 

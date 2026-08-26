@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-wifi认证时软键盘无法输入密码/
+share_link: /s/Hm3g8x/
+redirect_from:
+  - /s/Hm3g8x/
 toc: true
 ---
 

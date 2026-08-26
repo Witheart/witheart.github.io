@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/gnome-session-libgl-error-failed-to-create-dri-screen/
+share_link: /s/JA2AEu/
+redirect_from:
+  - /s/JA2AEu/
 toc: true
 ---
 

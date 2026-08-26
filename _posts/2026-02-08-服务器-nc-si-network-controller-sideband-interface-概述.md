@@ -7,6 +7,9 @@ categories:
 tags:
   - "服务器"
 permalink: /服务器/nc-si-network-controller-sideband-interface-概述/
+share_link: /s/8amAiN/
+redirect_from:
+  - /s/8amAiN/
 toc: true
 ---
 

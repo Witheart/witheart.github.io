@@ -7,6 +7,9 @@ categories:
 tags:
   - "其他工具使用技巧"
 permalink: /其他工具使用技巧/csdn-上传markdown-md-格式文档-图片转存失败问题/
+share_link: /s/8gyK1X/
+redirect_from:
+  - /s/8gyK1X/
 toc: true
 ---
 

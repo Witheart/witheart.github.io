@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/usb读卡器设备插入会导致xhci挂死-无法使用/
+share_link: /s/gs1aGK/
+redirect_from:
+  - /s/gs1aGK/
 toc: true
 ---
 

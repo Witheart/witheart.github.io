@@ -7,6 +7,9 @@ categories:
 tags:
   - "PCB layout"
 permalink: /pcb-layout/表贴器件下方挖去一层参考层/
+share_link: /s/4HtlRW/
+redirect_from:
+  - /s/4HtlRW/
 toc: true
 ---
 

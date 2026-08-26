@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk-npu-软硬件生态栈简介-rknpu-rknn-toolkit-librknnrt-rknpu-driver/
+share_link: /s/6w8rha/
+redirect_from:
+  - /s/6w8rha/
 toc: true
 ---
 

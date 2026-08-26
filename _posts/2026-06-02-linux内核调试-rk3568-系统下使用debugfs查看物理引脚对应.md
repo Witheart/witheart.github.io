@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核调试"
 permalink: /linux内核调试/rk3568-系统下使用debugfs查看物理引脚对应/
+share_link: /s/AhWP4a/
+redirect_from:
+  - /s/AhWP4a/
 toc: true
 ---
 

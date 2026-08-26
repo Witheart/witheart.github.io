@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/v4l2是什么/
+share_link: /s/AkPNm5/
+redirect_from:
+  - /s/AkPNm5/
 toc: true
 ---
 

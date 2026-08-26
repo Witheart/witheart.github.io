@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-20-04-l2tp-ipsec-debug-问题排查方式/
+share_link: /s/4JjOGr/
+redirect_from:
+  - /s/4JjOGr/
 toc: true
 ---
 

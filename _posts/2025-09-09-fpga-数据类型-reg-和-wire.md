@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/数据类型-reg-和-wire/
+share_link: /s/DS74FH/
+redirect_from:
+  - /s/DS74FH/
 toc: true
 ---
 

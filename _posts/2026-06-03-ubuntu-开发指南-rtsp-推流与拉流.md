@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rtsp-推流与拉流/
+share_link: /s/GQBQ1Y/
+redirect_from:
+  - /s/GQBQ1Y/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/指南-如何撤销某个特定-commit-的更改/
+share_link: /s/53YSEE/
+redirect_from:
+  - /s/53YSEE/
 toc: true
 ---
 

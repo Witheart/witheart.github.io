@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/linux-中的软链接和硬链接/
+share_link: /s/6MjbcN/
+redirect_from:
+  - /s/6MjbcN/
 toc: true
 ---
 

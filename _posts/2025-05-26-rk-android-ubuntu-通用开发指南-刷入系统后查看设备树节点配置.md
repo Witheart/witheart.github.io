@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/刷入系统后查看设备树节点配置/
+share_link: /s/1DMo0B/
+redirect_from:
+  - /s/1DMo0B/
 toc: true
 ---
 

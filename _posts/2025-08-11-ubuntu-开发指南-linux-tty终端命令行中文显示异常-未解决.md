@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/linux-tty终端命令行中文显示异常-未解决/
+share_link: /s/Ec5r7U/
+redirect_from:
+  - /s/Ec5r7U/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "VSCode使用"
 permalink: /vscode使用/vscode-集成终端打开-wsl-报错-wsl-终端进程已终止-退出代码-2-的解决方法/
+share_link: /s/4yBS2A/
+redirect_from:
+  - /s/4yBS2A/
 toc: true
 ---
 

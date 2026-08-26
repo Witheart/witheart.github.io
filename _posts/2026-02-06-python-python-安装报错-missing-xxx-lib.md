@@ -7,6 +7,9 @@ categories:
 tags:
   - "Python"
 permalink: /python/python-安装报错-missing-xxx-lib/
+share_link: /s/AjJZai/
+redirect_from:
+  - /s/AjJZai/
 toc: true
 ---
 

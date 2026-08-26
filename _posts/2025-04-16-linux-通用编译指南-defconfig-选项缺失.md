@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 通用编译指南"
 permalink: /linux-通用编译指南/defconfig-选项缺失/
+share_link: /s/19cZVp/
+redirect_from:
+  - /s/19cZVp/
 toc: true
 ---
 

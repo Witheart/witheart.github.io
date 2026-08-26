@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/rk3588-图层plane-介绍/
+share_link: /s/EkEuPm/
+redirect_from:
+  - /s/EkEuPm/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-安装或卸载软件时报错-init-predepends-systemd-sysv-but-it-is-not-going-to-be-installed/
+share_link: /s/5alXvH/
+redirect_from:
+  - /s/5alXvH/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/混成器compositor-picom介绍/
+share_link: /s/AsdHLj/
+redirect_from:
+  - /s/AsdHLj/
 toc: true
 ---
 

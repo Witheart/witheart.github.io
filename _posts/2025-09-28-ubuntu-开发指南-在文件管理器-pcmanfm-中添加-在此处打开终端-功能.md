@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/在文件管理器-pcmanfm-中添加-在此处打开终端-功能/
+share_link: /s/GOr1K0/
+redirect_from:
+  - /s/GOr1K0/
 toc: true
 ---
 

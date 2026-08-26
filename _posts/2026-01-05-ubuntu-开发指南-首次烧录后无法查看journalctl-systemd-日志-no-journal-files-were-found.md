@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/首次烧录后无法查看journalctl-systemd-日志-no-journal-files-were-found/
+share_link: /s/CR2DAU/
+redirect_from:
+  - /s/CR2DAU/
 toc: true
 ---
 

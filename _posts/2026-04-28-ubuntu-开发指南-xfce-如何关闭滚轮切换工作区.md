@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce-如何关闭滚轮切换工作区/
+share_link: /s/ES5CDX/
+redirect_from:
+  - /s/ES5CDX/
 toc: true
 ---
 

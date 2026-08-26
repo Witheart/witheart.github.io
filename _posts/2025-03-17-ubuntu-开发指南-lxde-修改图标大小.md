@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/lxde-修改图标大小/
+share_link: /s/9RvvKZ/
+redirect_from:
+  - /s/9RvvKZ/
 toc: true
 ---
 

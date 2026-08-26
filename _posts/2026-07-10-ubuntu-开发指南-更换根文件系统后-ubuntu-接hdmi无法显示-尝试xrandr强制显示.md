@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/更换根文件系统后-ubuntu-接hdmi无法显示-尝试xrandr强制显示/
+share_link: /s/HF4mns/
+redirect_from:
+  - /s/HF4mns/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/清理fcitx输入法框架/
+share_link: /s/FXHW1R/
+redirect_from:
+  - /s/FXHW1R/
 toc: true
 ---
 

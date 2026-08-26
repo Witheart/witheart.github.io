@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-gnome-手动设置dns并验证是否生效/
+share_link: /s/Gsgt0u/
+redirect_from:
+  - /s/Gsgt0u/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/自定义设备树属性并解析-以edp背光属性为例rk3588/
+share_link: /s/5kpgT2/
+redirect_from:
+  - /s/5kpgT2/
 toc: true
 ---
 

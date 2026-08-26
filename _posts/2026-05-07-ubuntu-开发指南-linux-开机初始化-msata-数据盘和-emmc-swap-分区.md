@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/linux-开机初始化-msata-数据盘和-emmc-swap-分区/
+share_link: /s/B2xVLa/
+redirect_from:
+  - /s/B2xVLa/
 toc: true
 ---
 

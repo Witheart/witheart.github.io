@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-todesk-识别码重置/
+share_link: /s/BKXSom/
+redirect_from:
+  - /s/BKXSom/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/vmware安装ubuntu-图形界面不显示/
+share_link: /s/8tZa50/
+redirect_from:
+  - /s/8tZa50/
 toc: true
 ---
 

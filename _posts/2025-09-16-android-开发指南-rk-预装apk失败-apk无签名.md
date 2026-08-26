@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/rk-预装apk失败-apk无签名/
+share_link: /s/XCdjto/
+redirect_from:
+  - /s/XCdjto/
 toc: true
 ---
 

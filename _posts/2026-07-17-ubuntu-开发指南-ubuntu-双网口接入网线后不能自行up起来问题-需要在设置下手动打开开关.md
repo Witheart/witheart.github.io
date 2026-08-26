@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-双网口接入网线后不能自行up起来问题-需要在设置下手动打开开关/
+share_link: /s/f8Odr1/
+redirect_from:
+  - /s/f8Odr1/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/bash-测试运算符/
+share_link: /s/Blc7xd/
+redirect_from:
+  - /s/Blc7xd/
 toc: true
 ---
 

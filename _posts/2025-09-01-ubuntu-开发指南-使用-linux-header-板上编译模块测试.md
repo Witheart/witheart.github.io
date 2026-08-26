@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/使用-linux-header-板上编译模块测试/
+share_link: /s/1qhl8j/
+redirect_from:
+  - /s/1qhl8j/
 toc: true
 ---
 

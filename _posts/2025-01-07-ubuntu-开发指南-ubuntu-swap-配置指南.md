@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-swap-配置指南/
+share_link: /s/35CfPx/
+redirect_from:
+  - /s/35CfPx/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-下硬盘分区-格式化-挂载/
+share_link: /s/8ef6qO/
+redirect_from:
+  - /s/8ef6qO/
 toc: true
 ---
 

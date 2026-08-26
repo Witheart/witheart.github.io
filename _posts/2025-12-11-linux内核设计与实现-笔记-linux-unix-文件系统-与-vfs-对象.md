@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核设计与实现 —— 笔记"
 permalink: /linux内核设计与实现-笔记/linux-unix-文件系统-与-vfs-对象/
+share_link: /s/5y1ful/
+redirect_from:
+  - /s/5y1ful/
 toc: true
 ---
 

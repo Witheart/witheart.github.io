@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/使用overlayroot时root-ro被挂载为rw的bug/
+share_link: /s/7igj5s/
+redirect_from:
+  - /s/7igj5s/
 toc: true
 ---
 

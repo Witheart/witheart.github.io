@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/多设备树-build-sh修改-与打包解析/
+share_link: /s/6txUpQ/
+redirect_from:
+  - /s/6txUpQ/
 toc: true
 ---
 

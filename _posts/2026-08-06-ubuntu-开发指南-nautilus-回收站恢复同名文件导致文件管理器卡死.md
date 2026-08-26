@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/nautilus-回收站恢复同名文件导致文件管理器卡死/
+share_link: /s/2IoGPG/
+redirect_from:
+  - /s/2IoGPG/
 toc: true
 ---
 

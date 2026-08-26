@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/onboard-中gtk和xinput两种输入的区别/
+share_link: /s/7SM9dg/
+redirect_from:
+  - /s/7SM9dg/
 toc: true
 ---
 

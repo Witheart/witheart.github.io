@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/3568-android-设置首次烧录后-usb-otg-口模式/
+share_link: /s/AgUOUC/
+redirect_from:
+  - /s/AgUOUC/
 toc: true
 ---
 

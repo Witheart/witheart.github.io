@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux Kernel 知识"
 permalink: /linux-kernel-知识/dwarf-pahole-btf-ebpf-之间的关系/
+share_link: /s/dxophd/
+redirect_from:
+  - /s/dxophd/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/查看-ubuntu-系统的桌面环境和显示管理器/
+share_link: /s/HJXSYX/
+redirect_from:
+  - /s/HJXSYX/
 toc: true
 ---
 

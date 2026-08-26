@@ -7,6 +7,9 @@ categories:
 tags:
   - "BMC"
 permalink: /bmc/什么是edgebmc-ebmc/
+share_link: /s/2aK8lh/
+redirect_from:
+  - /s/2aK8lh/
 toc: true
 ---
 

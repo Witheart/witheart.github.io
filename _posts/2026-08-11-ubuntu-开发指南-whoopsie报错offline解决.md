@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/whoopsie报错offline解决/
+share_link: /s/4GjfFT/
+redirect_from:
+  - /s/4GjfFT/
 toc: true
 ---
 

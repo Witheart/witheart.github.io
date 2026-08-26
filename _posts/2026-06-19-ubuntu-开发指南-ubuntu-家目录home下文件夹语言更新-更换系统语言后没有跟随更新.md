@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-家目录home下文件夹语言更新-更换系统语言后没有跟随更新/
+share_link: /s/5KHaeJ/
+redirect_from:
+  - /s/5KHaeJ/
 toc: true
 ---
 

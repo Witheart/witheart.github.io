@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/什么是kms-内核模式设置/
+share_link: /s/2s9RkZ/
+redirect_from:
+  - /s/2s9RkZ/
 toc: true
 ---
 

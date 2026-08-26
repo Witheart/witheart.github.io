@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/git-如何修改已有的分支名称/
+share_link: /s/B5bdOc/
+redirect_from:
+  - /s/B5bdOc/
 toc: true
 ---
 

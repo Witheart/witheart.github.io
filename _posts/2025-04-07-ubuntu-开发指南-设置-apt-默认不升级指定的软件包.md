@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/设置-apt-默认不升级指定的软件包/
+share_link: /s/3tQTou/
+redirect_from:
+  - /s/3tQTou/
 toc: true
 ---
 

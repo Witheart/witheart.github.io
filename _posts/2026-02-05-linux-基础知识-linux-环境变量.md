@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/linux-环境变量/
+share_link: /s/D97CLB/
+redirect_from:
+  - /s/D97CLB/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu中修改某个账户的密码/
+share_link: /s/IuG6z3/
+redirect_from:
+  - /s/IuG6z3/
 toc: true
 ---
 

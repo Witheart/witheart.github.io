@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/什么是mdm/
+share_link: /s/As0iXG/
+redirect_from:
+  - /s/As0iXG/
 toc: true
 ---
 

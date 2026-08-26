@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/alsamixer-调整声音后保存的-asound-state-文件解读/
+share_link: /s/FzxX3e/
+redirect_from:
+  - /s/FzxX3e/
 toc: true
 ---
 

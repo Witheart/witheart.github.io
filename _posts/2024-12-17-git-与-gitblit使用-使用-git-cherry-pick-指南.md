@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/使用-git-cherry-pick-指南/
+share_link: /s/67im13/
+redirect_from:
+  - /s/67im13/
 toc: true
 ---
 

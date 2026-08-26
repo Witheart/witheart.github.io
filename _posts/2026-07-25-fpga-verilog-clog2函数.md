@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/verilog-clog2函数/
+share_link: /s/4VgqmQ/
+redirect_from:
+  - /s/4VgqmQ/
 toc: true
 ---
 

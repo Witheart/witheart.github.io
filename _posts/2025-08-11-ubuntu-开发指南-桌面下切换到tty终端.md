@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/桌面下切换到tty终端/
+share_link: /s/DDMgDt/
+redirect_from:
+  - /s/DDMgDt/
 toc: true
 ---
 

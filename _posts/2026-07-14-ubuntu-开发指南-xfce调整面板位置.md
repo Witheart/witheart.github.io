@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce调整面板位置/
+share_link: /s/EALxKt/
+redirect_from:
+  - /s/EALxKt/
 toc: true
 ---
 

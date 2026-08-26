@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/3568-安装dbeaver数据库可视化软件/
+share_link: /s/BTMJ9a/
+redirect_from:
+  - /s/BTMJ9a/
 toc: true
 ---
 

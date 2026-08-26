@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/cs5211-屏参设置注意事项/
+share_link: /s/Ak0apr/
+redirect_from:
+  - /s/Ak0apr/
 toc: true
 ---
 

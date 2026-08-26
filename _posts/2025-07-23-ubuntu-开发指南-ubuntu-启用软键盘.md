@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-启用软键盘/
+share_link: /s/60cPc2/
+redirect_from:
+  - /s/60cPc2/
 toc: true
 ---
 

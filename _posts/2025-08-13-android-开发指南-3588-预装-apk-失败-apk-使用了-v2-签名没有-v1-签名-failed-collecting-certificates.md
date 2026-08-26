@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/3588-预装-apk-失败-apk-使用了-v2-签名没有-v1-签名-failed-collecting-certificates/
+share_link: /s/BoCtKN/
+redirect_from:
+  - /s/BoCtKN/
 toc: true
 ---
 

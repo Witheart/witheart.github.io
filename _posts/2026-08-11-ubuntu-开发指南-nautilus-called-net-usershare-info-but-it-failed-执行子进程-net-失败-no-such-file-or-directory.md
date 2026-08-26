@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/nautilus-called-net-usershare-info-but-it-failed-执行子进程-net-失败-no-such-file-or-directory/
+share_link: /s/GZ1HNj/
+redirect_from:
+  - /s/GZ1HNj/
 toc: true
 ---
 

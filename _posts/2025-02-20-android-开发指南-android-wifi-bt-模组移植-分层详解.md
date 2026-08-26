@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-wifi-bt-模组移植-分层详解/
+share_link: /s/FaLxHk/
+redirect_from:
+  - /s/FaLxHk/
 toc: true
 ---
 

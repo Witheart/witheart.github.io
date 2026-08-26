@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/qt-creator-中交叉编译-qt-程序/
+share_link: /s/8o5HIb/
+redirect_from:
+  - /s/8o5HIb/
 toc: true
 ---
 

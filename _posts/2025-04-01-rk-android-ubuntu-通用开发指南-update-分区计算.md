@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/update-分区计算/
+share_link: /s/8sOXRB/
+redirect_from:
+  - /s/8sOXRB/
 toc: true
 ---
 

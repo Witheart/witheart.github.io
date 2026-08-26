@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/debian-ubuntu-deb软件包状态标志详解/
+share_link: /s/93Oel4/
+redirect_from:
+  - /s/93Oel4/
 toc: true
 ---
 

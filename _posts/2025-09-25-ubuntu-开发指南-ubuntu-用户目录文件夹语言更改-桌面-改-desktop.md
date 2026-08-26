@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-用户目录文件夹语言更改-桌面-改-desktop/
+share_link: /s/5ll0JG/
+redirect_from:
+  - /s/5ll0JG/
 toc: true
 ---
 

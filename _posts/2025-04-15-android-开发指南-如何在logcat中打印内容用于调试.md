@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/如何在logcat中打印内容用于调试/
+share_link: /s/JLAkfN/
+redirect_from:
+  - /s/JLAkfN/
 toc: true
 ---
 

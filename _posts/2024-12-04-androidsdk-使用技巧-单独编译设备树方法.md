@@ -7,6 +7,9 @@ categories:
 tags:
   - "AndroidSDK 使用技巧"
 permalink: /androidsdk-使用技巧/单独编译设备树方法/
+share_link: /s/IyuoIb/
+redirect_from:
+  - /s/IyuoIb/
 toc: true
 ---
 

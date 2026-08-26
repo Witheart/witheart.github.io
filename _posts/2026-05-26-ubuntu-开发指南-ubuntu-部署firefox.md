@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-部署firefox/
+share_link: /s/EKAMZ1/
+redirect_from:
+  - /s/EKAMZ1/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "模块使用"
 permalink: /模块使用/使用intel的smbus控制器与iic器件通信/
+share_link: /s/HMsrhT/
+redirect_from:
+  - /s/HMsrhT/
 toc: true
 ---
 

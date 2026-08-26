@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/什么是soname-so库文件的别名/
+share_link: /s/7ppSiT/
+redirect_from:
+  - /s/7ppSiT/
 toc: true
 ---
 

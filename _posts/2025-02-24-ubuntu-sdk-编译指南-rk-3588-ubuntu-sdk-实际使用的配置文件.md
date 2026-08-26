@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu SDK 编译指南"
 permalink: /ubuntu-sdk-编译指南/rk-3588-ubuntu-sdk-实际使用的配置文件/
+share_link: /s/BOVegT/
+redirect_from:
+  - /s/BOVegT/
 toc: true
 ---
 

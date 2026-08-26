@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce-开始菜单-whisker-用户头像和用户名显示修改/
+share_link: /s/9EakD3/
+redirect_from:
+  - /s/9EakD3/
 toc: true
 ---
 

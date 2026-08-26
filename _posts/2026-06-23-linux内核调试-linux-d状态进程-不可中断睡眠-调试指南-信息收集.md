@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核调试"
 permalink: /linux内核调试/linux-d状态进程-不可中断睡眠-调试指南-信息收集/
+share_link: /s/CkIgk0/
+redirect_from:
+  - /s/CkIgk0/
 toc: true
 ---
 

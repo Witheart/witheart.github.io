@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/梳理-nm372-和-cm256-wifi-谈谈芯片公司的互相收购/
+share_link: /s/5U1eZV/
+redirect_from:
+  - /s/5U1eZV/
 toc: true
 ---
 

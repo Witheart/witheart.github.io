@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/3568-pcie2can模块-f81601a-pcie-can-适配指南/
+share_link: /s/JAlAiV/
+redirect_from:
+  - /s/JAlAiV/
 toc: true
 ---
 

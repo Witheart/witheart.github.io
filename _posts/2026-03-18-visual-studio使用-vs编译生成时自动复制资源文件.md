@@ -7,6 +7,9 @@ categories:
 tags:
   - "visual studio使用"
 permalink: /visual-studio使用/vs编译生成时自动复制资源文件/
+share_link: /s/2pbmTg/
+redirect_from:
+  - /s/2pbmTg/
 toc: true
 ---
 

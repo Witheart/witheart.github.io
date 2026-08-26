@@ -7,6 +7,9 @@ categories:
 tags:
   - "AI工具使用"
 permalink: /ai工具使用/ai-api-协议介绍-chat-completions-messages-generatecontent/
+share_link: /s/E0orqp/
+redirect_from:
+  - /s/E0orqp/
 toc: true
 ---
 

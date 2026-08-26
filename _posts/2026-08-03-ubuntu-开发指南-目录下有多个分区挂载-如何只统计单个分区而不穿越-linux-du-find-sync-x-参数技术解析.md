@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/目录下有多个分区挂载-如何只统计单个分区而不穿越-linux-du-find-sync-x-参数技术解析/
+share_link: /s/JCbSCB/
+redirect_from:
+  - /s/JCbSCB/
 toc: true
 ---
 

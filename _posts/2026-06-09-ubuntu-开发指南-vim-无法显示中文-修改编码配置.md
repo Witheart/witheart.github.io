@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/vim-无法显示中文-修改编码配置/
+share_link: /s/AzerdJ/
+redirect_from:
+  - /s/AzerdJ/
 toc: true
 ---
 

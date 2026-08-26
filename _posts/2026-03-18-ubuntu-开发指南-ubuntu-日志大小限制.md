@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-日志大小限制/
+share_link: /s/7T0G1V/
+redirect_from:
+  - /s/7T0G1V/
 toc: true
 ---
 

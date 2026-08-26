@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/can-相关命令/
+share_link: /s/2qjPrS/
+redirect_from:
+  - /s/2qjPrS/
 toc: true
 ---
 

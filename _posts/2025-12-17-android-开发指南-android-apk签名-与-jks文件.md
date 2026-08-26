@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-apk签名-与-jks文件/
+share_link: /s/DJr5m2/
+redirect_from:
+  - /s/DJr5m2/
 toc: true
 ---
 

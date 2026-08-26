@@ -7,6 +7,9 @@ categories:
 tags:
   - "硬件接口电路笔记"
 permalink: /硬件接口电路笔记/lan-layout/
+share_link: /s/AhiT4L/
+redirect_from:
+  - /s/AhiT4L/
 toc: true
 ---
 

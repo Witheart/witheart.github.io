@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核设计与实现 —— 笔记"
 permalink: /linux内核设计与实现-笔记/linux-工作队列/
+share_link: /s/IwLKK21/
+redirect_from:
+  - /s/IwLKK21/
 toc: true
 ---
 

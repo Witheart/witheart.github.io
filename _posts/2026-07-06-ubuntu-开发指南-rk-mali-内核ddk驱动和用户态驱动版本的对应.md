@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk-mali-内核ddk驱动和用户态驱动版本的对应/
+share_link: /s/C6SoTS/
+redirect_from:
+  - /s/C6SoTS/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rc-local-开机脚本sleep会阻塞系统启动/
+share_link: /s/GHCT4n/
+redirect_from:
+  - /s/GHCT4n/
 toc: true
 ---
 

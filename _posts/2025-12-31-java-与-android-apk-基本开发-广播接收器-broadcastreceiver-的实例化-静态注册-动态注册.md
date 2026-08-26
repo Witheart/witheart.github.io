@@ -7,6 +7,9 @@ categories:
 tags:
   - "JAVA 与 Android apk 基本开发"
 permalink: /java-与-android-apk-基本开发/广播接收器-broadcastreceiver-的实例化-静态注册-动态注册/
+share_link: /s/EH0qJF/
+redirect_from:
+  - /s/EH0qJF/
 toc: true
 ---
 

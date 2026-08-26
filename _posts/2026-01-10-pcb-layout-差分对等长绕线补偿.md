@@ -7,6 +7,9 @@ categories:
 tags:
   - "PCB layout"
 permalink: /pcb-layout/差分对等长绕线补偿/
+share_link: /s/FC0Kfx/
+redirect_from:
+  - /s/FC0Kfx/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-如何不编译-查看哪个product-packages生效了/
+share_link: /s/4Q8Qpg/
+redirect_from:
+  - /s/4Q8Qpg/
 toc: true
 ---
 

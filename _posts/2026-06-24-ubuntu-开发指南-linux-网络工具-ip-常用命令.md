@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/linux-网络工具-ip-常用命令/
+share_link: /s/CNodDX/
+redirect_from:
+  - /s/CNodDX/
 toc: true
 ---
 

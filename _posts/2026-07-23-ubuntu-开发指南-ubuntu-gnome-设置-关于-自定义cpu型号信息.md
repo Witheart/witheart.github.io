@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-gnome-设置-关于-自定义cpu型号信息/
+share_link: /s/1jMZaJ/
+redirect_from:
+  - /s/1jMZaJ/
 toc: true
 ---
 

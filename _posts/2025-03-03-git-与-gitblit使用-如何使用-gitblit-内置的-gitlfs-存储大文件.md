@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/如何使用-gitblit-内置的-gitlfs-存储大文件/
+share_link: /s/IaYrXK/
+redirect_from:
+  - /s/IaYrXK/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/根文件系统扩展-使用systemd代替rc-local在早期扩展-解决扩展过慢带来的首次启动自动登录失效的问题/
+share_link: /s/7qA94p/
+redirect_from:
+  - /s/7qA94p/
 toc: true
 ---
 

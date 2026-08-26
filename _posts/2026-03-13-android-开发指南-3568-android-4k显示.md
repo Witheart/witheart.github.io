@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/3568-android-4k显示/
+share_link: /s/5JAD9h/
+redirect_from:
+  - /s/5JAD9h/
 toc: true
 ---
 

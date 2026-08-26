@@ -7,6 +7,9 @@ categories:
 tags:
   - "JAVA 与 Android apk 基本开发"
 permalink: /java-与-android-apk-基本开发/appcompatactivity/
+share_link: /s/Emtqx7/
+redirect_from:
+  - /s/Emtqx7/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 调试"
 permalink: /ubuntu-调试/iwconfig-输出解析/
+share_link: /s/B7ofqC/
+redirect_from:
+  - /s/B7ofqC/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-麦克风录音无声/
+share_link: /s/ECMMXd/
+redirect_from:
+  - /s/ECMMXd/
 toc: true
 ---
 

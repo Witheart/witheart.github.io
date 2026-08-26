@@ -7,6 +7,9 @@ categories:
 tags:
   - "对外文档"
 permalink: /对外文档/rk-如何进行完整固件-update-img-烧录/
+share_link: /s/7BQwDN/
+redirect_from:
+  - /s/7BQwDN/
 toc: true
 ---
 

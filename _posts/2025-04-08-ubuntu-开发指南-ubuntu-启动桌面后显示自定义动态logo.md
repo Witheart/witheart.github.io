@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-启动桌面后显示自定义动态logo/
+share_link: /s/HwIGeR/
+redirect_from:
+  - /s/HwIGeR/
 toc: true
 ---
 

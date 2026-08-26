@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-蓝牙能接收无法发送问题/
+share_link: /s/1ctRYd/
+redirect_from:
+  - /s/1ctRYd/
 toc: true
 ---
 

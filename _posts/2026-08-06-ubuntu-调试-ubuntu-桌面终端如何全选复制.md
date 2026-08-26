@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 调试"
 permalink: /ubuntu-调试/ubuntu-桌面终端如何全选复制/
+share_link: /s/FqL1BM/
+redirect_from:
+  - /s/FqL1BM/
 toc: true
 ---
 

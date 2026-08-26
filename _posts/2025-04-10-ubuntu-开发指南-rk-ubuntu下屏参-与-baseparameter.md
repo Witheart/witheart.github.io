@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk-ubuntu下屏参-与-baseparameter/
+share_link: /s/FPleck/
+redirect_from:
+  - /s/FPleck/
 toc: true
 ---
 

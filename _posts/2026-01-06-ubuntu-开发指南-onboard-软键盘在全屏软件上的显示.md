@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/onboard-软键盘在全屏软件上的显示/
+share_link: /s/4Uj3K1/
+redirect_from:
+  - /s/4Uj3K1/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/根文件系统构建-qt版本更新为-libqt5gui5-gles-libgl-error-以cutecom为例/
+share_link: /s/13Z7xf/
+redirect_from:
+  - /s/13Z7xf/
 toc: true
 ---
 

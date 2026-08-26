@@ -7,6 +7,9 @@ categories:
 tags:
   - "其他bug解决记录"
 permalink: /其他bug解决记录/vscode-ssh-卡住-正在下载ssh服务器/
+share_link: /s/D83TgY/
+redirect_from:
+  - /s/D83TgY/
 toc: true
 ---
 

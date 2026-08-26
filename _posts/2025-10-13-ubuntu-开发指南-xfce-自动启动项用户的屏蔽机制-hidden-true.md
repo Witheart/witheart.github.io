@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce-自动启动项用户的屏蔽机制-hidden-true/
+share_link: /s/2ozVTZ/
+redirect_from:
+  - /s/2ozVTZ/
 toc: true
 ---
 

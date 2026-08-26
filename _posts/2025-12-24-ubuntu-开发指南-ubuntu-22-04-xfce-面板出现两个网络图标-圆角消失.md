@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-22-04-xfce-面板出现两个网络图标-圆角消失/
+share_link: /s/EY2x1A/
+redirect_from:
+  - /s/EY2x1A/
 toc: true
 ---
 

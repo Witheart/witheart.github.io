@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/如何验证-apk-签名状态/
+share_link: /s/J1QBgp/
+redirect_from:
+  - /s/J1QBgp/
 toc: true
 ---
 

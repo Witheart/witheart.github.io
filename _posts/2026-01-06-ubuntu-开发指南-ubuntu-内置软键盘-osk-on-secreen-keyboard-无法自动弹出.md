@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-内置软键盘-osk-on-secreen-keyboard-无法自动弹出/
+share_link: /s/H7TIWG/
+redirect_from:
+  - /s/H7TIWG/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "硬件接口电路笔记"
 permalink: /硬件接口电路笔记/hdmi-layout-注意事项/
+share_link: /s/BlwWdR/
+redirect_from:
+  - /s/BlwWdR/
 toc: true
 ---
 

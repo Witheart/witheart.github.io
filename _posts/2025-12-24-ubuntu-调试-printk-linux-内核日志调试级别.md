@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 调试"
 permalink: /ubuntu-调试/printk-linux-内核日志调试级别/
+share_link: /s/FObOP4/
+redirect_from:
+  - /s/FObOP4/
 toc: true
 ---
 

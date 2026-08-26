@@ -7,6 +7,9 @@ categories:
 tags:
   - "C#"
 permalink: /c/c-firstordefault-方法-从集合中提取元素/
+share_link: /s/FlCQNZ/
+redirect_from:
+  - /s/FlCQNZ/
 toc: true
 ---
 

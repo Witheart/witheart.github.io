@@ -7,6 +7,9 @@ categories:
 tags:
   - "BMC"
 permalink: /bmc/linux-搭建arm架构-bmc-仿真环境/
+share_link: /s/9Su54a/
+redirect_from:
+  - /s/9Su54a/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-的-activity-是什么/
+share_link: /s/5SzUpb/
+redirect_from:
+  - /s/5SzUpb/
 toc: true
 ---
 

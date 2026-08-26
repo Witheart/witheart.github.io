@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/关于系统触发can-日志-rockchip-canfd-fea70000-can-can0-rockchip-canfd-get-berr-counter的方式/
+share_link: /s/5nzZiw/
+redirect_from:
+  - /s/5nzZiw/
 toc: true
 ---
 

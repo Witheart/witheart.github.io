@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/bash-shell-加载的文件-bashrc-profile-bash-profile/
+share_link: /s/9MkPpN/
+redirect_from:
+  - /s/9MkPpN/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/overlayroot-直接修改底层文件指南-仅限命令行/
+share_link: /s/4dvtm5/
+redirect_from:
+  - /s/4dvtm5/
 toc: true
 ---
 

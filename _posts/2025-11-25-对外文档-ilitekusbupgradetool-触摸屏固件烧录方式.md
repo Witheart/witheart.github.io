@@ -7,6 +7,9 @@ categories:
 tags:
   - "对外文档"
 permalink: /对外文档/ilitekusbupgradetool-触摸屏固件烧录方式/
+share_link: /s/IIefeJ/
+redirect_from:
+  - /s/IIefeJ/
 toc: true
 ---
 

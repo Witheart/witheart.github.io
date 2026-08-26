@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/hw-t3568-gpio-上下拉电阻修改指南/
+share_link: /s/3FvG9w/
+redirect_from:
+  - /s/3FvG9w/
 toc: true
 ---
 

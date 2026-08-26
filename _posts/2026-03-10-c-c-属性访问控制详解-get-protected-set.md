@@ -7,6 +7,9 @@ categories:
 tags:
   - "C#"
 permalink: /c/c-属性访问控制详解-get-protected-set/
+share_link: /s/BE7mt4/
+redirect_from:
+  - /s/BE7mt4/
 toc: true
 ---
 

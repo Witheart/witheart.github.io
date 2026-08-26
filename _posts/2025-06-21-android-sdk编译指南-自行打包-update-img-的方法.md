@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android SDK编译指南"
 permalink: /android-sdk编译指南/自行打包-update-img-的方法/
+share_link: /s/9OJSfB/
+redirect_from:
+  - /s/9OJSfB/
 toc: true
 ---
 

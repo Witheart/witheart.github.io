@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/什么是drm-直接渲染管理器/
+share_link: /s/493cU7/
+redirect_from:
+  - /s/493cU7/
 toc: true
 ---
 

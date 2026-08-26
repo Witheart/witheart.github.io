@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/linux-基本错误码返回/
+share_link: /s/GZfL5e/
+redirect_from:
+  - /s/GZfL5e/
 toc: true
 ---
 

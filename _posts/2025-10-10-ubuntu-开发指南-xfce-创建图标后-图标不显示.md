@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce-创建图标后-图标不显示/
+share_link: /s/avgV9j/
+redirect_from:
+  - /s/avgV9j/
 toc: true
 ---
 

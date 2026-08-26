@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/shareduserid-和-android-uid-system/
+share_link: /s/6Ru4Q2/
+redirect_from:
+  - /s/6Ru4Q2/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-20-04-局域网内-vpn-l2tp-ipsec-服务器搭建/
+share_link: /s/CTDLAk/
+redirect_from:
+  - /s/CTDLAk/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu开机脚本rc-local没有生效/
+share_link: /s/GgkDVQ/
+redirect_from:
+  - /s/GgkDVQ/
 toc: true
 ---
 

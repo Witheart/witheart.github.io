@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/o-direct-功能验证使用/
+share_link: /s/CyGSpF/
+redirect_from:
+  - /s/CyGSpF/
 toc: true
 ---
 

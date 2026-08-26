@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/3588-linux-hdmi增加特殊分辨率/
+share_link: /s/BJ93N3/
+redirect_from:
+  - /s/BJ93N3/
 toc: true
 ---
 

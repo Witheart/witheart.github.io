@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce设置默认壁纸-解决新插入显示器壁纸被替换的问题/
+share_link: /s/4AmvvK/
+redirect_from:
+  - /s/4AmvvK/
 toc: true
 ---
 

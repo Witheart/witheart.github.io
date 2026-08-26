@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/drm-图层查看-modetest/
+share_link: /s/3BRSgh/
+redirect_from:
+  - /s/3BRSgh/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/anlogic-差分信号代码的编写/
+share_link: /s/1qOlra/
+redirect_from:
+  - /s/1qOlra/
 toc: true
 ---
 

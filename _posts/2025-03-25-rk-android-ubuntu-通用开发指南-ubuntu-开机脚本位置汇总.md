@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/ubuntu-开机脚本位置汇总/
+share_link: /s/2oJuZL/
+redirect_from:
+  - /s/2oJuZL/
 toc: true
 ---
 

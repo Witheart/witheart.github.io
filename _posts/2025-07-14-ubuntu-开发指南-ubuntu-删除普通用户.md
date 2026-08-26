@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-删除普通用户/
+share_link: /s/BCxBUJ/
+redirect_from:
+  - /s/BCxBUJ/
 toc: true
 ---
 

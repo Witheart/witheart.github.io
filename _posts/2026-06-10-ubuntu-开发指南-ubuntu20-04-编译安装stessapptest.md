@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu20-04-编译安装stessapptest/
+share_link: /s/6tmT3k/
+redirect_from:
+  - /s/6tmT3k/
 toc: true
 ---
 

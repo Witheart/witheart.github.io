@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu20-04-chromium安装-rk-sdk-debian11版本/
+share_link: /s/EgXxk4/
+redirect_from:
+  - /s/EgXxk4/
 toc: true
 ---
 

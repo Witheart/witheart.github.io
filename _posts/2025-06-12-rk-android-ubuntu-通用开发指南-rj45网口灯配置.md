@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/rj45网口灯配置/
+share_link: /s/EIP898/
+redirect_from:
+  - /s/EIP898/
 toc: true
 ---
 

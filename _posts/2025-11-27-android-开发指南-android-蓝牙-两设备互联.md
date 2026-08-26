@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/android-蓝牙-两设备互联/
+share_link: /s/6jHDhB/
+redirect_from:
+  - /s/6jHDhB/
 toc: true
 ---
 

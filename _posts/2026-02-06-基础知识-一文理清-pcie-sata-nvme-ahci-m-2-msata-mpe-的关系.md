@@ -7,6 +7,9 @@ categories:
 tags:
   - "基础知识"
 permalink: /基础知识/一文理清-pcie-sata-nvme-ahci-m-2-msata-mpe-的关系/
+share_link: /s/AYX49k/
+redirect_from:
+  - /s/AYX49k/
 toc: true
 ---
 

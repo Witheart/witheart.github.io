@@ -7,6 +7,9 @@ categories:
 tags:
   - "wsl"
 permalink: /wsl/已安装ubuntu的wsl1升级到wsl2/
+share_link: /s/EuRha8/
+redirect_from:
+  - /s/EuRha8/
 toc: true
 ---
 

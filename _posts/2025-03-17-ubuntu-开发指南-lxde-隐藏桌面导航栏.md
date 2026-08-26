@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/lxde-隐藏桌面导航栏/
+share_link: /s/HFomKD/
+redirect_from:
+  - /s/HFomKD/
 toc: true
 ---
 

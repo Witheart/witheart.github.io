@@ -7,6 +7,9 @@ categories:
 tags:
   - "Makefile 基础知识"
 permalink: /makefile-基础知识/makefile-中不同等号的区别/
+share_link: /s/DlEPR4/
+redirect_from:
+  - /s/DlEPR4/
 toc: true
 ---
 

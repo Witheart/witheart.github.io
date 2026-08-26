@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/设置qmake使用的路径-编译时硬编码问题解决/
+share_link: /s/DuO5Zz/
+redirect_from:
+  - /s/DuO5Zz/
 toc: true
 ---
 

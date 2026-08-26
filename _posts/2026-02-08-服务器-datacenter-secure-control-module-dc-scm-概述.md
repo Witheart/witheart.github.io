@@ -7,6 +7,9 @@ categories:
 tags:
   - "服务器"
 permalink: /服务器/datacenter-secure-control-module-dc-scm-概述/
+share_link: /s/GDeuvN/
+redirect_from:
+  - /s/GDeuvN/
 toc: true
 ---
 

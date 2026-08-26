@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/3588-ubuntu-teamviewer-安装及使用/
+share_link: /s/934LE8/
+redirect_from:
+  - /s/934LE8/
 toc: true
 ---
 

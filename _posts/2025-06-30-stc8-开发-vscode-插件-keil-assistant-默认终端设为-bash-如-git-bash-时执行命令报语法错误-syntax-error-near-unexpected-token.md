@@ -7,6 +7,9 @@ categories:
 tags:
   - "STC8 开发"
 permalink: /stc8-开发/vscode-插件-keil-assistant-默认终端设为-bash-如-git-bash-时执行命令报语法错误-syntax-error-near-unexpected-token/
+share_link: /s/1g5HE8/
+redirect_from:
+  - /s/1g5HE8/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-下-sensors-查看温度/
+share_link: /s/9IJKCE/
+redirect_from:
+  - /s/9IJKCE/
 toc: true
 ---
 

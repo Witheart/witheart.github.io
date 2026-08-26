@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/bash-快速使用/
+share_link: /s/IMT7aM/
+redirect_from:
+  - /s/IMT7aM/
 toc: true
 ---
 

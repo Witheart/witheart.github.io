@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核设计与实现 —— 笔记"
 permalink: /linux内核设计与实现-笔记/系统启动以来产生的节拍的总数-jiffies/
+share_link: /s/DBOZhG/
+redirect_from:
+  - /s/DBOZhG/
 toc: true
 ---
 

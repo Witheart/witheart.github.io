@@ -7,6 +7,9 @@ categories:
 tags:
   - "AndroidSDK 使用技巧"
 permalink: /androidsdk-使用技巧/lunch选择的版型与对应的u-boot配置文件/
+share_link: /s/2HU6kT/
+redirect_from:
+  - /s/2HU6kT/
 toc: true
 ---
 

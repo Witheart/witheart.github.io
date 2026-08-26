@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-下中文输入法配置/
+share_link: /s/9X0NcH/
+redirect_from:
+  - /s/9X0NcH/
 toc: true
 ---
 

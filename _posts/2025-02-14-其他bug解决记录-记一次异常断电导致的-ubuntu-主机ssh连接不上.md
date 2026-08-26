@@ -7,6 +7,9 @@ categories:
 tags:
   - "其他bug解决记录"
 permalink: /其他bug解决记录/记一次异常断电导致的-ubuntu-主机ssh连接不上/
+share_link: /s/Hvoc1M/
+redirect_from:
+  - /s/Hvoc1M/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce-更改托盘时间显示格式/
+share_link: /s/GP1zzf/
+redirect_from:
+  - /s/GP1zzf/
 toc: true
 ---
 

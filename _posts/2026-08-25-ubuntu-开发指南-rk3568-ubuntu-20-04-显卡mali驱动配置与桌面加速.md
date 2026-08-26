@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk3568-ubuntu-20-04-显卡mali驱动配置与桌面加速/
+share_link: /s/BQ4EoZ/
+redirect_from:
+  - /s/BQ4EoZ/
 toc: true
 ---
 

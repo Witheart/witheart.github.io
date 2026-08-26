@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/预装apk-chromium及遇到的问题/
+share_link: /s/eIvqbc/
+redirect_from:
+  - /s/eIvqbc/
 toc: true
 ---
 

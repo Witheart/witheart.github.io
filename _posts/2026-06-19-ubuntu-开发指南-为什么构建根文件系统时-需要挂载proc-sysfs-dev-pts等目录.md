@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/为什么构建根文件系统时-需要挂载proc-sysfs-dev-pts等目录/
+share_link: /s/7HD7A0/
+redirect_from:
+  - /s/7HD7A0/
 toc: true
 ---
 

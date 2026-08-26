@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/chromium-安装时-snap报错-error-system-does-not-fully-support-snapd-cannot-mount-squashfs-image-using-squashfs/
+share_link: /s/1gWhem/
+redirect_from:
+  - /s/1gWhem/
 toc: true
 ---
 

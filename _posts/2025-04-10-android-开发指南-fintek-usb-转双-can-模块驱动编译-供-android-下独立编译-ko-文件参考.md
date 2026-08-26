@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/fintek-usb-转双-can-模块驱动编译-供-android-下独立编译-ko-文件参考/
+share_link: /s/DzXNPq/
+redirect_from:
+  - /s/DzXNPq/
 toc: true
 ---
 

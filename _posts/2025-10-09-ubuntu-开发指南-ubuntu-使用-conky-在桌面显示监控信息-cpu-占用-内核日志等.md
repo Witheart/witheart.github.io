@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-使用-conky-在桌面显示监控信息-cpu-占用-内核日志等/
+share_link: /s/J1HSve/
+redirect_from:
+  - /s/J1HSve/
 toc: true
 ---
 

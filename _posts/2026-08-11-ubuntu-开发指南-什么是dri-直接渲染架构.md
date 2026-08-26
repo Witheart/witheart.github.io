@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/什么是dri-直接渲染架构/
+share_link: /s/6SZ8Tz/
+redirect_from:
+  - /s/6SZ8Tz/
 toc: true
 ---
 

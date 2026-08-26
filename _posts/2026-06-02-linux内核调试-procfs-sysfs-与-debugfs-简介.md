@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux内核调试"
 permalink: /linux内核调试/procfs-sysfs-与-debugfs-简介/
+share_link: /s/XAdXhP/
+redirect_from:
+  - /s/XAdXhP/
 toc: true
 ---
 

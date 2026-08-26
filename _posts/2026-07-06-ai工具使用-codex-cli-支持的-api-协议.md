@@ -7,6 +7,9 @@ categories:
 tags:
   - "AI工具使用"
 permalink: /ai工具使用/codex-cli-支持的-api-协议/
+share_link: /s/1g2LQy/
+redirect_from:
+  - /s/1g2LQy/
 toc: true
 ---
 

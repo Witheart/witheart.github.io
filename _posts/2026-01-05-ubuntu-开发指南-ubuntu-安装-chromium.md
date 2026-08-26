@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-安装-chromium/
+share_link: /s/Cpujhw/
+redirect_from:
+  - /s/Cpujhw/
 toc: true
 ---
 

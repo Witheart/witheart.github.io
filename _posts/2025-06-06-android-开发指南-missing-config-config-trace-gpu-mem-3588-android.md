@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/missing-config-config-trace-gpu-mem-3588-android/
+share_link: /s/67ey6p/
+redirect_from:
+  - /s/67ey6p/
 toc: true
 ---
 

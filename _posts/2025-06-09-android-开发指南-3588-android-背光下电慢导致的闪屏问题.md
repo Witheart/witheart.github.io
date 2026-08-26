@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/3588-android-背光下电慢导致的闪屏问题/
+share_link: /s/5PaCTO/
+redirect_from:
+  - /s/5PaCTO/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-增加磁盘空间提醒的桌面弹窗-已验证适用于-gnome-xfce/
+share_link: /s/1rfyYe/
+redirect_from:
+  - /s/1rfyYe/
 toc: true
 ---
 

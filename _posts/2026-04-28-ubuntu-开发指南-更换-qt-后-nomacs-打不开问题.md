@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/更换-qt-后-nomacs-打不开问题/
+share_link: /s/k75xDZ/
+redirect_from:
+  - /s/k75xDZ/
 toc: true
 ---
 

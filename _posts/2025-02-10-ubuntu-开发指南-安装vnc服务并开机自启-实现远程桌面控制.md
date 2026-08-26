@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/安装vnc服务并开机自启-实现远程桌面控制/
+share_link: /s/BXc2IS/
+redirect_from:
+  - /s/BXc2IS/
 toc: true
 ---
 

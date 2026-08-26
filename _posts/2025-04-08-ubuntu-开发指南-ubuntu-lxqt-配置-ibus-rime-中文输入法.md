@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-lxqt-配置-ibus-rime-中文输入法/
+share_link: /s/28NfgG/
+redirect_from:
+  - /s/28NfgG/
 toc: true
 ---
 

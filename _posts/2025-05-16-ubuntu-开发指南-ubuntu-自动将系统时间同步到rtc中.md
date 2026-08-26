@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-自动将系统时间同步到rtc中/
+share_link: /s/4DCvW4/
+redirect_from:
+  - /s/4DCvW4/
 toc: true
 ---
 

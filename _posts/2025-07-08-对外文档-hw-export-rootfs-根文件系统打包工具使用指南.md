@@ -7,6 +7,9 @@ categories:
 tags:
   - "对外文档"
 permalink: /对外文档/hw-export-rootfs-根文件系统打包工具使用指南/
+share_link: /s/2X2Dot/
+redirect_from:
+  - /s/2X2Dot/
 toc: true
 ---
 

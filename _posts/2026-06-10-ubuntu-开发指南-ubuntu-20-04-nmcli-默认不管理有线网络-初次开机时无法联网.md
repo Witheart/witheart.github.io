@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-20-04-nmcli-默认不管理有线网络-初次开机时无法联网/
+share_link: /s/GjX2Qg/
+redirect_from:
+  - /s/GjX2Qg/
 toc: true
 ---
 

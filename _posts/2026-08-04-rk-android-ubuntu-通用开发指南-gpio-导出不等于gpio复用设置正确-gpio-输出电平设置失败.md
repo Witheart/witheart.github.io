@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/gpio-导出不等于gpio复用设置正确-gpio-输出电平设置失败/
+share_link: /s/DdEFJp/
+redirect_from:
+  - /s/DdEFJp/
 toc: true
 ---
 

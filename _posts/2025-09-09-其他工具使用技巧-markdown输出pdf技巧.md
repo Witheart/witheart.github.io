@@ -7,6 +7,9 @@ categories:
 tags:
   - "其他工具使用技巧"
 permalink: /其他工具使用技巧/markdown输出pdf技巧/
+share_link: /s/9DkVuY/
+redirect_from:
+  - /s/9DkVuY/
 toc: true
 ---
 

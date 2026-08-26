@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/什么是ethercat/
+share_link: /s/HU4S3P/
+redirect_from:
+  - /s/HU4S3P/
 toc: true
 ---
 

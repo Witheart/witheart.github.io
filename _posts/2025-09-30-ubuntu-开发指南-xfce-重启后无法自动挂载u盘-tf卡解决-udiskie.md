@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/xfce-重启后无法自动挂载u盘-tf卡解决-udiskie/
+share_link: /s/76FN5R/
+redirect_from:
+  - /s/76FN5R/
 toc: true
 ---
 

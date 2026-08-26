@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/普通用户使用串口uart时报错-permission-denied/
+share_link: /s/5GTCRR/
+redirect_from:
+  - /s/5GTCRR/
 toc: true
 ---
 

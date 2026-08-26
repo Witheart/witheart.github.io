@@ -7,6 +7,9 @@ categories:
 tags:
   - "基础知识"
 permalink: /基础知识/avalonia-ui-框架-介绍/
+share_link: /s/IfqbIs/
+redirect_from:
+  - /s/IfqbIs/
 toc: true
 ---
 

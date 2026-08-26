@@ -7,6 +7,9 @@ categories:
 tags:
   - "Allegro"
 permalink: /allegro/allegro-如何标注测量尺寸/
+share_link: /s/11CHUB/
+redirect_from:
+  - /s/11CHUB/
 toc: true
 ---
 

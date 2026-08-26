@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android Studio"
 permalink: /android-studio/android-studio-更改-gradle-jdk版本/
+share_link: /s/6xFuGH/
+redirect_from:
+  - /s/6xFuGH/
 toc: true
 ---
 

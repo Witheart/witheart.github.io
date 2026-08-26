@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/如何修改-ubuntu-默认调频策略/
+share_link: /s/BtUTIk/
+redirect_from:
+  - /s/BtUTIk/
 toc: true
 ---
 

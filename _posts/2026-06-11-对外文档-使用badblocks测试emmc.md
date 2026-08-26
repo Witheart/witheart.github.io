@@ -7,6 +7,9 @@ categories:
 tags:
   - "对外文档"
 permalink: /对外文档/使用badblocks测试emmc/
+share_link: /s/2eSvaO/
+redirect_from:
+  - /s/2eSvaO/
 toc: true
 ---
 

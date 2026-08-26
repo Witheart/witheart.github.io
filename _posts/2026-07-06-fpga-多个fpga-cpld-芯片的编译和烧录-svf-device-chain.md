@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/多个fpga-cpld-芯片的编译和烧录-svf-device-chain/
+share_link: /s/41TFuR/
+redirect_from:
+  - /s/41TFuR/
 toc: true
 ---
 

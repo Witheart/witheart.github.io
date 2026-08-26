@@ -7,6 +7,9 @@ categories:
 tags:
   - "RK (Android&Ubuntu) 通用开发指南"
 permalink: /rk-android-ubuntu-通用开发指南/rk-看门狗-watchdog-相关命令/
+share_link: /s/3MJrAJ/
+redirect_from:
+  - /s/3MJrAJ/
 toc: true
 ---
 

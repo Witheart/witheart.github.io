@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/apk未初始化静态上下文context导致toast-maketext触发npe-应用闪退/
+share_link: /s/2zXjr5/
+redirect_from:
+  - /s/2zXjr5/
 toc: true
 ---
 

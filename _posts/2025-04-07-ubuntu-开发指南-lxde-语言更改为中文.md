@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/lxde-语言更改为中文/
+share_link: /s/5vJDNc/
+redirect_from:
+  - /s/5vJDNc/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-下使用命令行将-u-盘格式化为-ext4-fat32-和-exfat-的详细教程/
+share_link: /s/7DzwDI/
+redirect_from:
+  - /s/7DzwDI/
 toc: true
 ---
 

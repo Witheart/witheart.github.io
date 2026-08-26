@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/vscode-git-graph-卡顿/
+share_link: /s/28yJPx/
+redirect_from:
+  - /s/28yJPx/
 toc: true
 ---
 

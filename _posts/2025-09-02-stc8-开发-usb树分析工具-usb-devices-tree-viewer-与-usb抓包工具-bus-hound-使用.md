@@ -7,6 +7,9 @@ categories:
 tags:
   - "STC8 开发"
 permalink: /stc8-开发/usb树分析工具-usb-devices-tree-viewer-与-usb抓包工具-bus-hound-使用/
+share_link: /s/3sRqVS/
+redirect_from:
+  - /s/3sRqVS/
 toc: true
 ---
 

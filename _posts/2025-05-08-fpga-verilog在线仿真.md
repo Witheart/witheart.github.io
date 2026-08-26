@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/verilog在线仿真/
+share_link: /s/6FWbKI/
+redirect_from:
+  - /s/6FWbKI/
 toc: true
 ---
 

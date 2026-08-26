@@ -7,6 +7,9 @@ categories:
 tags:
   - "Python"
 permalink: /python/linux-python版本管理-虚拟环境-pyenv/
+share_link: /s/5LWRQU/
+redirect_from:
+  - /s/5LWRQU/
 toc: true
 ---
 

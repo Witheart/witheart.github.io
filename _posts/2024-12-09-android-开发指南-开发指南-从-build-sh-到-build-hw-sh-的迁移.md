@@ -7,6 +7,9 @@ categories:
 tags:
   - "Android 开发指南"
 permalink: /android-开发指南/开发指南-从-build-sh-到-build-hw-sh-的迁移/
+share_link: /s/GZsZYZ/
+redirect_from:
+  - /s/GZsZYZ/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "FPGA"
 permalink: /fpga/anlogic-ug003-al-link-下载器使用说明/
+share_link: /s/1VnmdD/
+redirect_from:
+  - /s/1VnmdD/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/strings-分析二进制文件基本用法/
+share_link: /s/IZ0ZAb/
+redirect_from:
+  - /s/IZ0ZAb/
 toc: true
 ---
 

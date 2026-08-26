@@ -7,6 +7,9 @@ categories:
 tags:
   - "Uboot 开发指南"
 permalink: /uboot-开发指南/uboot修改保存掉电丢失-报错-uboot-saving-environment-to-nowhere/
+share_link: /s/5PDlrc/
+redirect_from:
+  - /s/5PDlrc/
 toc: true
 ---
 

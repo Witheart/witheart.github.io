@@ -7,6 +7,9 @@ categories:
 tags:
   - "PCB layout"
 permalink: /pcb-layout/玻纤编织效应与-zig-zag-布线/
+share_link: /s/75o0sD/
+redirect_from:
+  - /s/75o0sD/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/3588-linux-在线更新屏参方式-lcdparamservice/
+share_link: /s/5MehBo/
+redirect_from:
+  - /s/5MehBo/
 toc: true
 ---
 

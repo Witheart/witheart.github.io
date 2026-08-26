@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/gnome-桌面左下角-显示应用程序-show-applications-中不显示软件/
+share_link: /s/HV5dQg/
+redirect_from:
+  - /s/HV5dQg/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "BMC"
 permalink: /bmc/什么是-restful-api-redfish-和-redfish-api/
+share_link: /s/1Qn4Zn/
+redirect_from:
+  - /s/1Qn4Zn/
 toc: true
 ---
 

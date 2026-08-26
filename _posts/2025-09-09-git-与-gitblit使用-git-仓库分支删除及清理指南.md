@@ -7,6 +7,9 @@ categories:
 tags:
   - "Git 与 Gitblit使用"
 permalink: /git-与-gitblit使用/git-仓库分支删除及清理指南/
+share_link: /s/3jokuE/
+redirect_from:
+  - /s/3jokuE/
 toc: true
 ---
 

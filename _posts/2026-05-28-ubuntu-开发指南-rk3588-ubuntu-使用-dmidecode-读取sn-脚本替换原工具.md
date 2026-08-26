@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/rk3588-ubuntu-使用-dmidecode-读取sn-脚本替换原工具/
+share_link: /s/BiN1tc/
+redirect_from:
+  - /s/BiN1tc/
 toc: true
 ---
 

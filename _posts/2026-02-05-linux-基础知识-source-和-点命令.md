@@ -7,6 +7,9 @@ categories:
 tags:
   - "Linux 基础知识"
 permalink: /linux-基础知识/source-和-点命令/
+share_link: /s/5KzRji/
+redirect_from:
+  - /s/5KzRji/
 toc: true
 ---
 

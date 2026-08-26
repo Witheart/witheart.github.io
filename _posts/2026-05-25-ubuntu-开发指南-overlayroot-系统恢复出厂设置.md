@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/overlayroot-系统恢复出厂设置/
+share_link: /s/1Fkm3e/
+redirect_from:
+  - /s/1Fkm3e/
 toc: true
 ---
 

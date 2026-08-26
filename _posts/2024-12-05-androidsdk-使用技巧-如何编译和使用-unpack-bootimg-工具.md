@@ -7,6 +7,9 @@ categories:
 tags:
   - "AndroidSDK 使用技巧"
 permalink: /androidsdk-使用技巧/如何编译和使用-unpack-bootimg-工具/
+share_link: /s/AqtB8D/
+redirect_from:
+  - /s/AqtB8D/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "PCB layout"
 permalink: /pcb-layout/什么是残桩效应-stub/
+share_link: /s/ED4nCC/
+redirect_from:
+  - /s/ED4nCC/
 toc: true
 ---
 

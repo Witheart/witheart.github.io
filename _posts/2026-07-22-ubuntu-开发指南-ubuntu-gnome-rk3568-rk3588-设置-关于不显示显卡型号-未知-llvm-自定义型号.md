@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-gnome-rk3568-rk3588-设置-关于不显示显卡型号-未知-llvm-自定义型号/
+share_link: /s/2mm5DJ/
+redirect_from:
+  - /s/2mm5DJ/
 toc: true
 ---
 

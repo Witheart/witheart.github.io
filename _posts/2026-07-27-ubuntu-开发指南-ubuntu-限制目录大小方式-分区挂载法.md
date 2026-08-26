@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu-限制目录大小方式-分区挂载法/
+share_link: /s/2kgCc3/
+redirect_from:
+  - /s/2kgCc3/
 toc: true
 ---
 

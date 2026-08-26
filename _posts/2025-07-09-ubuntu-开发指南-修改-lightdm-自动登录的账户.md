@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/修改-lightdm-自动登录的账户/
+share_link: /s/IWWQfN/
+redirect_from:
+  - /s/IWWQfN/
 toc: true
 ---
 

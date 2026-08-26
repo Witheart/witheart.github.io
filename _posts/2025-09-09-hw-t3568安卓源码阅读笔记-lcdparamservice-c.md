@@ -7,6 +7,9 @@ categories:
 tags:
   - "HW-T3568安卓源码阅读笔记"
 permalink: /hw-t3568安卓源码阅读笔记/lcdparamservice-c/
+share_link: /s/GVV1WR/
+redirect_from:
+  - /s/GVV1WR/
 toc: true
 ---
 

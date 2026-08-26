@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/使用netplan或nmcli配置网络-固定ip等/
+share_link: /s/4yBF4Y/
+redirect_from:
+  - /s/4yBF4Y/
 toc: true
 ---
 

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Ubuntu 开发指南"
 permalink: /ubuntu-开发指南/ubuntu桌面如何去除弹窗要求输入密码提示-解锁密钥环-认证/
+share_link: /s/I4j5f0/
+redirect_from:
+  - /s/I4j5f0/
 toc: true
 ---
 

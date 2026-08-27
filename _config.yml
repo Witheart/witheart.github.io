@@ -147,3 +147,5 @@ category_archive:
 tag_archive:
   type: liquid
   path: /tags/
+
+# trigger pages rebuild (no-op)

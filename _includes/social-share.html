@@ -23,10 +23,15 @@
 
 <script>
 (function () {
+  var title = {{ page.title | jsonify }};
+  var prefix = '【Witheart的个人博客】';
   var pageUrl = {{ page.url | absolute_url | jsonify }};
   {% if page.share_link %}
   var shortUrl = {{ page.share_link | absolute_url | jsonify }};
   {% endif %}
+
+  function shareText(link) { return prefix + title + '
+文章链接：' + link; }
 
   function copyText(text, spanSel, tip) {
     function done() {
@@ -56,13 +61,13 @@
 
   window.copyPageLink = function (e) {
     if (e) e.preventDefault();
-    copyText(pageUrl, '#js-copy-link', '复制链接：');
+    copyText(shareText(pageUrl), '#js-copy-link', '复制链接：');
   };
 
   {% if page.share_link %}
   window.copyShortLink = function (e) {
     if (e) e.preventDefault();
-    copyText(shortUrl, '#js-copy-short', '复制短链接：');
+    copyText(shareText(shortUrl), '#js-copy-short', '复制短链接：');
   };
   {% endif %}
 })();

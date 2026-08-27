@@ -30,8 +30,7 @@
   var shortUrl = {{ page.share_link | absolute_url | jsonify }};
   {% endif %}
 
-  function shareText(link) { return prefix + title + '
-文章链接：' + link; }
+  function shareText(link) { return prefix + title + '\n文章链接：' + link; }
 
   function copyText(text, spanSel, tip) {
     function done() {

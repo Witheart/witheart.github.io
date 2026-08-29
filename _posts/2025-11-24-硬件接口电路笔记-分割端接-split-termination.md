@@ -11,6 +11,7 @@ share_link: /s/3Pm76k/
 redirect_from:
   - /s/3Pm76k/
 toc: true
+mathjax: true
 ---
 
 概要：本文介绍了差模信号终端匹配中常见的两种方式，重点对比了标准终端电阻与分割端接（Split Termination）在共模噪声处理方面的区别，并通过CAN总线电路示例分析RC滤波的截止频率计算。

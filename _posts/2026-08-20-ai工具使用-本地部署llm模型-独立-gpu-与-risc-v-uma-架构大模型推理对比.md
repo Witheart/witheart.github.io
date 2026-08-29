@@ -11,6 +11,7 @@ share_link: /s/5rR5bs/
 redirect_from:
   - /s/5rR5bs/
 toc: true
+mathjax: true
 ---
 
 随着大语言模型（LLM）向端侧和边缘侧渗透，推理硬件架构正在发生分化。一类是传统的独立 GPU（如 RTX / Tesla 系列），另一类是基于统一内存架构（UMA）的 SoC NPU（典型代表如 SpacemiT K3 等 RISC-V 智算芯片）。

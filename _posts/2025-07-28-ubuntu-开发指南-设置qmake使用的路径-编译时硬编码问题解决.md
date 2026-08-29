@@ -11,6 +11,7 @@ share_link: /s/DuO5Zz/
 redirect_from:
   - /s/DuO5Zz/
 toc: true
+mathjax: true
 ---
 
 ## 问题背景

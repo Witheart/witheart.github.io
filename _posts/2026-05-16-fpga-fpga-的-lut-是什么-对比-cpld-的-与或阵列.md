@@ -11,6 +11,7 @@ share_link: /s/4fyQvR/
 redirect_from:
   - /s/4fyQvR/
 toc: true
+mathjax: true
 ---
 
 在 FPGA 中，**LUT** 是 **查找表（Lookup Table）** 的缩写。它是 FPGA 实现**组合逻辑**（如加法、选择、条件判断等）的最核心基础单元。

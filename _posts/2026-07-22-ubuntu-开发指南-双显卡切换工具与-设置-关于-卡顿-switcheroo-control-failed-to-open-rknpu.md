@@ -11,6 +11,7 @@ share_link: /s/8pYHKe/
 redirect_from:
   - /s/8pYHKe/
 toc: true
+mathjax: true
 ---
 
 ## 问题描述

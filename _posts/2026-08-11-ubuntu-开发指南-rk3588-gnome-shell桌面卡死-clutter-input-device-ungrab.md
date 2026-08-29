@@ -11,6 +11,7 @@ share_link: /s/GsdbUm/
 redirect_from:
   - /s/GsdbUm/
 toc: true
+mathjax: true
 ---
 
 ## 背景

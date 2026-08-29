@@ -11,6 +11,7 @@ share_link: /s/GMtVSs/
 redirect_from:
   - /s/GMtVSs/
 toc: true
+mathjax: true
 ---
 
 ## 1. 故障现象与定位

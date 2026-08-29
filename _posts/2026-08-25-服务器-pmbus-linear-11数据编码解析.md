@@ -11,6 +11,7 @@ share_link: /s/2Jp5Ir/
 redirect_from:
   - /s/2Jp5Ir/
 toc: true
+mathjax: true
 ---
 
 PMBus 协议中的 **Linear-11** 是一种数据编码格式，用 16 位（2 字节）数据表示浮点数（电压、电流、功率、温度等物理量）。

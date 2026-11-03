@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600"
+     font-family="Microsoft YaHei, PingFang SC, system-ui, sans-serif">
+  <defs>
+    <marker id="bm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7c5cff"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="598" rx="16" fill="#ffffff" stroke="#e4e9f2"/>
+  <text x="36" y="46" font-size="17" font-weight="700" fill="#1b2432">块缓冲层：磁盘是大仓库，内存是工作台置物架</text>
+
+  <!-- 磁盘 -->
+  <rect x="50" y="110" width="240" height="286" rx="14" fill="#f4f6fb" stroke="#cfd8e6"/>
+  <text x="70" y="142" font-size="13" font-weight="700" fill="#3d4a5e">磁盘（大仓库）</text>
+  <text x="70" y="162" font-size="11" fill="#8a97ab">容量巨大 · 存取很慢</text>
+  <g font-size="10.5" fill="#657489" text-anchor="middle" font-family="Consolas, Courier New, monospace">
+    <rect x="70" y="182" width="56" height="34" rx="5" fill="#e9eef7" stroke="#cfd8e6"/>
+    <text x="98" y="203">0</text>
+    <rect x="134" y="182" width="56" height="34" rx="5" fill="#e9eef7" stroke="#cfd8e6"/>
+    <text x="162" y="203">3</text>
+    <rect x="198" y="182" width="56" height="34" rx="5" fill="#e9eef7" stroke="#cfd8e6"/>
+    <text x="226" y="203">4</text>
+
+    <rect x="70" y="226" width="56" height="34" rx="5" fill="#e9eef7" stroke="#cfd8e6"/>
+    <text x="98" y="247">7</text>
+    <rect x="134" y="226" width="56" height="34" rx="5" fill="#e9eef7" stroke="#cfd8e6"/>
+    <text x="162" y="247">2</text>
+    <rect x="198" y="226" width="56" height="34" rx="5" fill="#e9eef7" stroke="#cfd8e6"/>
+    <text x="226" y="247">9</text>
+
+    <rect x="70" y="270" width="56" height="34" rx="5" fill="#e9eef7" stroke="#cfd8e6"/>
+    <text x="98" y="291">5</text>
+    <rect x="134" y="270" width="56" height="34" rx="5" fill="#e9eef7" stroke="#cfd8e6"/>
+    <text x="162" y="291">1</text>
+    <rect x="198" y="270" width="56" height="34" rx="5" fill="#e9eef7" stroke="#cfd8e6"/>
+    <text x="226" y="291">11</text>
+
+    <rect x="70" y="314" width="56" height="34" rx="5" fill="#e9eef7" stroke="#cfd8e6"/>
+    <text x="98" y="335">6</text>
+    <rect x="134" y="314" width="56" height="34" rx="5" fill="#e9eef7" stroke="#cfd8e6"/>
+    <text x="162" y="335">8</text>
+    <rect x="198" y="314" width="56" height="34" rx="5" fill="#e9eef7" stroke="#cfd8e6"/>
+    <text x="226" y="335">10</text>
+  </g>
+  <text x="170" y="380" text-anchor="middle" font-size="10.5" fill="#a8b3c4">…… 成千上万个 1024 字节的块</text>
+
+  <!-- 搬运箭头 -->
+  <line x1="296" y1="222" x2="430" y2="190" stroke="#7c5cff" stroke-width="1.8" marker-end="url(#bm)"/>
+  <text x="362" y="172" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5b3fd0" font-family="Consolas, Courier New, monospace">bread</text>
+  <text x="362" y="188" text-anchor="middle" font-size="10.5" fill="#8a97ab">搬上来（读盘）</text>
+
+  <line x1="430" y1="298" x2="296" y2="336" stroke="#7c5cff" stroke-width="1.8" marker-end="url(#bm)"/>
+  <text x="356" y="362" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5b3fd0" font-family="Consolas, Courier New, monospace">bwrite</text>
+  <text x="356" y="378" text-anchor="middle" font-size="10.5" fill="#8a97ab">刷回去（写盘）</text>
+
+  <!-- 置物架 -->
+  <text x="700" y="98" text-anchor="middle" font-size="12.5" font-weight="700" fill="#3d4a5e">内存里的 bcache：一排 buf 格子</text>
+
+  <g>
+    <rect x="440" y="120" width="200" height="92" rx="10" fill="#fbfcff" stroke="#cdd7e6"/>
+    <text x="456" y="142" font-size="10.5" fill="#8a97ab" font-family="Consolas, Courier New, monospace">buf · 块 7</text>
+    <circle cx="586" cy="138" r="6" fill="#e05a4f"/><circle cx="606" cy="138" r="6" fill="#12a37f"/><circle cx="626" cy="138" r="6" fill="#e8833a"/>
+    <text x="456" y="172" font-size="11.5" font-weight="700" fill="#1b2432" font-family="Consolas, Courier New, monospace">data[BSIZE]</text>
+    <text x="456" y="194" font-size="10.5" fill="#a8b3c4">正在被某个进程改（BUSY）</text>
+
+    <rect x="660" y="120" width="200" height="92" rx="10" fill="#fbfcff" stroke="#cdd7e6"/>
+    <text x="676" y="142" font-size="10.5" fill="#8a97ab" font-family="Consolas, Courier New, monospace">buf · 块 3</text>
+    <circle cx="806" cy="138" r="6" fill="#e9eef7"/><circle cx="826" cy="138" r="6" fill="#12a37f"/><circle cx="846" cy="138" r="6" fill="#e8833a"/>
+    <text x="676" y="172" font-size="11.5" font-weight="700" fill="#1b2432" font-family="Consolas, Courier New, monospace">data[BSIZE]</text>
+    <text x="676" y="194" font-size="10.5" fill="#a8b3c4">没人动，但有人在排队等</text>
+
+    <rect x="440" y="232" width="200" height="92" rx="10" fill="#fbfcff" stroke="#cdd7e6"/>
+    <text x="456" y="254" font-size="10.5" fill="#8a97ab" font-family="Consolas, Courier New, monospace">buf · 块 9</text>
+    <circle cx="586" cy="250" r="6" fill="#e05a4f"/><circle cx="606" cy="250" r="6" fill="#12a37f"/><circle cx="626" cy="250" r="6" fill="#e8833a"/>
+    <text x="456" y="284" font-size="11.5" font-weight="700" fill="#1b2432" font-family="Consolas, Courier New, monospace">data[BSIZE]</text>
+    <text x="456" y="306" font-size="10.5" fill="#a8b3c4">刚被改过还没写回（DIRTY）</text>
+
+    <rect x="660" y="232" width="200" height="92" rx="10" fill="#fbfcff" stroke="#cdd7e6"/>
+    <text x="676" y="254" font-size="10.5" fill="#8a97ab" font-family="Consolas, Courier New, monospace">buf · 块 4</text>
+    <circle cx="806" cy="250" r="6" fill="#e9eef7"/><circle cx="826" cy="250" r="6" fill="#e9eef7"/><circle cx="846" cy="250" r="6" fill="#e9eef7"/>
+    <text x="676" y="284" font-size="11.5" font-weight="700" fill="#1b2432" font-family="Consolas, Courier New, monospace">data[BSIZE]</text>
+    <text x="676" y="306" font-size="10.5" fill="#a8b3c4">空闲格子，可被淘汰复用</text>
+  </g>
+
+  <text x="650" y="360" text-anchor="middle" font-size="11.5" fill="#8a97ab">…… 一共 NBUF = 30 个格子，固定大小，绝不按需增长</text>
+
+  <!-- 三个状态灯 -->
+  <rect x="50" y="418" width="272" height="76" rx="12" fill="#fbfcff" stroke="#e4e9f2"/>
+  <circle cx="72" cy="442" r="6" fill="#e05a4f"/>
+  <text x="90" y="447" font-size="12.5" font-weight="700" fill="#1b2432" font-family="Consolas, Courier New, monospace">B_BUSY</text>
+  <text x="72" y="472" font-size="11.5" fill="#657489">被借走了，别人想用得排队</text>
+
+  <rect x="342" y="418" width="272" height="76" rx="12" fill="#fbfcff" stroke="#e4e9f2"/>
+  <circle cx="364" cy="442" r="6" fill="#12a37f"/>
+  <text x="382" y="447" font-size="12.5" font-weight="700" fill="#1b2432" font-family="Consolas, Courier New, monospace">B_VALID</text>
+  <text x="364" y="472" font-size="11.5" fill="#657489">架上就是最新数据，不用读盘</text>
+
+  <rect x="634" y="418" width="276" height="76" rx="12" fill="#fbfcff" stroke="#e4e9f2"/>
+  <circle cx="656" cy="442" r="6" fill="#e8833a"/>
+  <text x="674" y="447" font-size="12.5" font-weight="700" fill="#1b2432" font-family="Consolas, Courier New, monospace">B_DIRTY</text>
+  <text x="656" y="472" font-size="11.5" fill="#657489">改过但还没写回磁盘仓库</text>
+
+  <text x="480" y="546" text-anchor="middle" font-size="12.5" fill="#3d4a5e">
+    同一块磁盘数据，在内存里只准有一份 —— 这既是缓存，也是"防打架"的地基
+  </text>
+</svg>

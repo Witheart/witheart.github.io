@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600"
+     font-family="Microsoft YaHei, PingFang SC, system-ui, sans-serif">
+  <rect x="1" y="1" width="958" height="598" rx="16" fill="#ffffff" stroke="#e4e9f2"/>
+  <text x="36" y="46" font-size="17" font-weight="700" fill="#1b2432">为什么必须不可中断：DMA 与 kill 的竞态</text>
+
+  <!-- 左：假设可被杀 -->
+  <rect x="30" y="76" width="430" height="430" rx="14" fill="#fffafa" stroke="#f3c9c4"/>
+  <text x="52" y="108" font-size="12.5" font-weight="700" fill="#c0392b">假如 kill -9 能打断 D 状态</text>
+  <g font-size="11.5" fill="#7d5a58">
+    <text x="52" y="146">① read() 发出，缓冲区 = 0x80200000</text>
+    <text x="52" y="184">② 磁盘控制器启动 DMA，开始搬数据</text>
+    <text x="52" y="222">③ SIGKILL 生效 → 进程退出，缓冲区 free</text>
+    <text x="52" y="260">④ 内核把 0x80200000 分给别的进程</text>
+    <text x="52" y="298">⑤ DMA 收尾，把扇区数据硬写进去</text>
+  </g>
+  <rect x="52" y="330" width="386" height="70" rx="12" fill="#fdecea" stroke="#f3c9c4"/>
+  <text x="245" y="358" text-anchor="middle" font-size="12.5" font-weight="700" fill="#c0392b">结果：别人的内存被写穿</text>
+  <text x="245" y="382" text-anchor="middle" font-size="11.5" fill="#a35b58">数据错乱 / Kernel Panic</text>
+  <text x="52" y="440" font-size="11.5" fill="#a35b58">缓冲区已被回收，DMA 却还在往同一个物理地址写</text>
+
+  <!-- 右：现实 -->
+  <rect x="500" y="76" width="430" height="430" rx="14" fill="#f6fdfa" stroke="#bfe6d6"/>
+  <text x="522" y="108" font-size="12.5" font-weight="700" fill="#128a6b">现实：D 状态屏蔽信号，死等到底</text>
+  <g font-size="11.5" fill="#4f7a6c">
+    <text x="522" y="146">① read() 发出，缓冲区 = 0x80200000</text>
+    <text x="522" y="184">② 磁盘控制器启动 DMA</text>
+    <text x="522" y="222">③ SIGKILL 到达 → 只挂 pending，人不动</text>
+    <text x="522" y="260">④ 硬件中断：扇区读完，数据落地</text>
+    <text x="522" y="298">⑤ wake_up → 退出内核前才处理信号</text>
+  </g>
+  <rect x="522" y="330" width="386" height="70" rx="12" fill="#eafaf3" stroke="#bfe6d6"/>
+  <text x="715" y="358" text-anchor="middle" font-size="12.5" font-weight="700" fill="#128a6b">结果：缓冲区与 DMA 全程对齐</text>
+  <text x="715" y="382" text-anchor="middle" font-size="11.5" fill="#4f7a6c">内存安全，进程随后被体面杀死</text>
+  <text x="522" y="440" font-size="11.5" fill="#4f7a6c">信号只排队，绝不打断正在进行中的硬件操作</text>
+
+  <text x="480" y="552" text-anchor="middle" font-size="12.5" fill="#3d4a5e">
+    硬件操作一旦发出，执行它的上下文必须以原子状态等到底 —— 谁也不能中途拔插头
+  </text>
+</svg>

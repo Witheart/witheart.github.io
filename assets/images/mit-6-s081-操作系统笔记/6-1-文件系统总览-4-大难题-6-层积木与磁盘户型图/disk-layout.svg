@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540"
+     font-family="Microsoft YaHei, PingFang SC, system-ui, sans-serif">
+  <rect x="1" y="1" width="958" height="538" rx="16" fill="#ffffff" stroke="#e4e9f2"/>
+  <text x="36" y="46" font-size="17" font-weight="700" fill="#1b2432">磁盘户型图：从第 0 块一路排到最后一块</text>
+  <text x="36" y="70" font-size="12" fill="#8a97ab">按 xv6-public（x86 master）绘制：FSSIZE = 1000、BSIZE = 512、LOGSIZE = 30、NINODES = 200</text>
+
+  <!-- 块序号 -->
+  <g font-size="11" fill="#8a97ab" text-anchor="middle" font-family="Consolas, Courier New, monospace">
+    <text x="85" y="104">0</text>
+    <text x="140" y="104">1</text>
+    <text x="265" y="104">2 ~ 31</text>
+    <text x="435" y="104">32 ~ 57</text>
+    <text x="545" y="104">58</text>
+    <text x="740" y="104">59 ~ 999</text>
+  </g>
+
+  <!-- 条带 -->
+  <g font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <rect x="60" y="116" width="48" height="72" rx="4" fill="#9aa8bd"/>
+    <text x="84" y="157">boot</text>
+
+    <rect x="110" y="116" width="58" height="72" rx="4" fill="#2f6fed"/>
+    <text x="139" y="157">super</text>
+
+    <rect x="170" y="116" width="188" height="72" rx="4" fill="#7c5cff"/>
+    <text x="264" y="157">log（草稿纸）</text>
+
+    <rect x="360" y="116" width="148" height="72" rx="4" fill="#e8833a"/>
+    <text x="434" y="157">inodes</text>
+
+    <rect x="510" y="116" width="68" height="72" rx="4" fill="#12a37f"/>
+    <text x="544" y="157">bitmap</text>
+
+    <rect x="580" y="116" width="318" height="72" rx="4" fill="#5b6a80"/>
+    <text x="739" y="157">data blocks</text>
+  </g>
+
+  <!-- 超级块强调 -->
+  <rect x="110" y="112" width="60" height="80" rx="6" fill="none" stroke="#e8833a" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="140" y="216" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b4651b">开机先读它</text>
+
+  <!-- 图例 -->
+  <g font-size="11.5" fill="#3d4a5e">
+    <rect x="70" y="241" width="10" height="10" rx="3" fill="#9aa8bd"/>
+    <text x="92" y="251">引导块 Bootloader：块 0，开机引导代码，文件系统不管它</text>
+
+    <rect x="70" y="281" width="10" height="10" rx="3" fill="#2f6fed"/>
+    <text x="92" y="291">超级块 Superblock：块 1，全盘总账本，记盘多大、有多少块、谁在哪</text>
+
+    <rect x="70" y="321" width="10" height="10" rx="3" fill="#7c5cff"/>
+    <text x="92" y="331">日志区 Log：块 2 ~ 31，紧跟超级块，header 在第 2 块，之后是 29 个数据块</text>
+
+    <rect x="70" y="361" width="10" height="10" rx="3" fill="#e8833a"/>
+    <text x="92" y="371">i 节点区 Inodes：块 32 ~ 57，200 个 inode，每块装 8 个（64 字节一个）</text>
+
+    <rect x="70" y="401" width="10" height="10" rx="3" fill="#12a37f"/>
+    <text x="92" y="411">空闲位图 Bitmap：块 58，512 字节 = 4096 个 bit，够标 1000 个块</text>
+
+    <rect x="70" y="441" width="10" height="10" rx="3" fill="#5b6a80"/>
+    <text x="92" y="451">数据区 Data Blocks：块 59 ~ 999，真正的仓库，放小说、代码和目录通讯录</text>
+  </g>
+
+  <text x="480" y="486" text-anchor="middle" font-size="11.5" fill="#8a97ab">
+    版本差异：rev7（2012）用 log.start = sb.size − sb.nlog，日志在磁盘末尾；risc-v 版 BSIZE = 1024、FSSIZE = 2000，数据区从块 47 起
+  </text>
+  <text x="480" y="508" text-anchor="middle" font-size="11.5" fill="#8a97ab">
+    顺序由 mkfs.c 写死：logstart = 2、inodestart = 2 + nlog、bmapstart = 2 + nlog + inode 块数
+  </text>
+</svg>

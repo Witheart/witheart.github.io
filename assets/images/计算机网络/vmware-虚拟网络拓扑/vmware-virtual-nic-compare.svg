@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 780" width="1000" height="780" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+  <defs>
+    <marker id="vx" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="780" fill="#ffffff"/>
+  <text x="30" y="34" font-size="18" font-weight="bold" fill="#0f172a">有没有这块主机虚拟网卡，是两种完全不同的情况</text>
+
+  <rect x="30" y="70" width="940" height="270" rx="10" fill="#f8fafc" stroke="#16a34a" stroke-width="2"/>
+  <text x="52" y="100" font-size="15" font-weight="bold" fill="#15803d">情况 A：有主机虚拟网卡（VMware NAT 默认就是这样）—— 直接连</text>
+
+  <rect x="70" y="128" width="240" height="90" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="190" y="156" font-size="13.5" font-weight="bold" fill="#1e40af" text-anchor="middle">你的 Windows</text>
+  <text x="190" y="180" font-size="12.5" fill="#334155" text-anchor="middle">192.168.78.1</text>
+  <text x="190" y="202" font-size="11.5" fill="#64748b" text-anchor="middle">VMnet8 虚拟网卡</text>
+
+  <rect x="380" y="128" width="240" height="90" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+  <text x="500" y="156" font-size="13.5" font-weight="bold" fill="#334155" text-anchor="middle">VMnet8 交换机</text>
+  <text x="500" y="180" font-size="12.5" fill="#334155" text-anchor="middle">只转发，不改地址</text>
+  <text x="500" y="202" font-size="11.5" fill="#64748b" text-anchor="middle">也不记账</text>
+
+  <rect x="690" y="128" width="240" height="90" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="810" y="156" font-size="13.5" font-weight="bold" fill="#1e40af" text-anchor="middle">虚拟机</text>
+  <text x="810" y="180" font-size="12.5" fill="#334155" text-anchor="middle">192.168.78.128</text>
+  <text x="810" y="202" font-size="11.5" fill="#64748b" text-anchor="middle">ens33</text>
+
+  <line x1="314" y1="173" x2="376" y2="173" stroke="#334155" stroke-width="2" marker-end="url(#vx)"/>
+  <line x1="624" y1="173" x2="686" y2="173" stroke="#334155" stroke-width="2" marker-end="url(#vx)"/>
+  <text x="345" y="163" font-size="11.5" fill="#16a34a" text-anchor="middle">直连</text>
+  <text x="655" y="163" font-size="11.5" fill="#16a34a" text-anchor="middle">直连</text>
+
+  <rect x="380" y="242" width="240" height="56" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="500" y="266" font-size="12.5" fill="#64748b" text-anchor="middle">收发室（NAT 设备 .2）</text>
+  <text x="500" y="286" font-size="11.5" fill="#94a3b8" text-anchor="middle">这条路上用不到它</text>
+  <line x1="500" y1="218" x2="500" y2="238" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <text x="700" y="262" font-size="12.5" fill="#15803d">同一网段 → 0 次地址改写</text>
+  <text x="700" y="284" font-size="12.5" fill="#15803d">任意端口、双向都能通</text>
+  <text x="52" y="322" font-size="12.5" fill="#0f172a">结果：能 ping、能 SSH、能随便开网页，和访问局域网里另一台电脑没有区别。</text>
+
+  <rect x="30" y="360" width="940" height="392" rx="10" fill="#fffbf5" stroke="#ea580c" stroke-width="2"/>
+  <text x="52" y="390" font-size="15" font-weight="bold" fill="#9a3412">情况 B：没有这块网卡（例如 QEMU 的 user 网络）—— 没有路，只能开小门</text>
+
+  <rect x="70" y="418" width="240" height="86" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="190" y="444" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">你的 Windows</text>
+  <text x="190" y="466" font-size="12" fill="#334155" text-anchor="middle">只有 192.168.1.100</text>
+  <text x="190" y="486" font-size="11.5" fill="#64748b" text-anchor="middle">没有 10.0.2.x 的接口</text>
+
+  <rect x="380" y="418" width="240" height="86" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <text x="500" y="444" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle">家里的路由器</text>
+  <text x="500" y="466" font-size="12" fill="#334155" text-anchor="middle">默认网关 192.168.1.1</text>
+  <text x="500" y="486" font-size="11.5" fill="#64748b" text-anchor="middle">不认识那个网段</text>
+
+  <rect x="690" y="418" width="240" height="86" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="810" y="444" font-size="13" font-weight="bold" fill="#1e40af" text-anchor="middle">虚拟机</text>
+  <text x="810" y="466" font-size="12" fill="#334155" text-anchor="middle">10.0.2.15</text>
+  <text x="810" y="486" font-size="11.5" fill="#64748b" text-anchor="middle">主机根本看不到它</text>
+
+  <line x1="314" y1="461" x2="376" y2="461" stroke="#334155" stroke-width="2" marker-end="url(#vx)"/>
+  <text x="345" y="451" font-size="11" fill="#b45309" text-anchor="middle">交给网关</text>
+  <line x1="624" y1="461" x2="672" y2="461" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="648" y1="447" x2="668" y2="475" stroke="#dc2626" stroke-width="3"/>
+  <line x1="668" y1="447" x2="648" y2="475" stroke="#dc2626" stroke-width="3"/>
+  <text x="655" y="500" font-size="11.5" fill="#dc2626" text-anchor="middle">丢弃</text>
+
+  <text x="52" y="540" font-size="12.5" fill="#0f172a">主机的路由表里没有 10.0.2.0/24，包只能交给默认网关；路由器也不认识这个网段，于是直接丢掉——不是绕路，是根本没有路。</text>
+
+  <text x="52" y="576" font-size="13.5" font-weight="bold" fill="#9a3412">唯一可行的办法：预先在收发室登记一条端口转发规则</text>
+
+  <rect x="70" y="594" width="240" height="86" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="190" y="620" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">主机访问自己</text>
+  <text x="190" y="643" font-size="12" fill="#334155" text-anchor="middle">localhost:2222</text>
+  <text x="190" y="663" font-size="11.5" fill="#64748b" text-anchor="middle">必须写死端口号</text>
+
+  <rect x="380" y="594" width="240" height="86" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="500" y="620" font-size="12.5" font-weight="bold" fill="#9a3412" text-anchor="middle">收发室的转发规则</text>
+  <text x="500" y="643" font-size="12" fill="#334155" text-anchor="middle">2222 → 22</text>
+  <text x="500" y="663" font-size="11.5" fill="#ea580c" text-anchor="middle">要提前一条条加</text>
+
+  <rect x="690" y="594" width="240" height="86" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="810" y="620" font-size="12.5" font-weight="bold" fill="#1e40af" text-anchor="middle">虚拟机</text>
+  <text x="810" y="643" font-size="12" fill="#334155" text-anchor="middle">10.0.2.15 的 22 号</text>
+  <text x="810" y="663" font-size="11.5" fill="#64748b" text-anchor="middle">只有被登记的端口可达</text>
+
+  <line x1="314" y1="637" x2="376" y2="637" stroke="#334155" stroke-width="2" marker-end="url(#vx)"/>
+  <line x1="624" y1="637" x2="686" y2="637" stroke="#334155" stroke-width="2" marker-end="url(#vx)"/>
+
+  <text x="52" y="708" font-size="12.5" fill="#b45309">代价：必须提前声明端口、只能进不能主动发起、ping 不通；性能上几乎没差（多查一次表是微秒级），失去的是「随便连」的自由。</text>
+  <text x="52" y="734" font-size="12.5" fill="#64748b">所以这块虚拟网卡的作用不是「省一次转换」，而是「省掉端口转发这个限制」。</text>
+</svg>

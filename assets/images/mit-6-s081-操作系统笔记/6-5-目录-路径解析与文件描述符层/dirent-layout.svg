@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540"
+     font-family="Microsoft YaHei, PingFang SC, system-ui, sans-serif">
+  <rect x="1" y="1" width="958" height="538" rx="16" fill="#ffffff" stroke="#e4e9f2"/>
+  <text x="36" y="46" font-size="17" font-weight="700" fill="#1b2432">目录就是一张 16 字节一行的通讯录</text>
+  <text x="36" y="70" font-size="12" fill="#8a97ab">目录 = 普通文件 + type = T_DIR，它的数据块里装的全是 struct dirent</text>
+
+  <!-- struct dirent -->
+  <rect x="50" y="92" width="110" height="66" rx="8" fill="#eaf1ff" stroke="#c4d8ff"/>
+  <text x="105" y="118" text-anchor="middle" font-size="12" font-weight="700" fill="#1f4fb8" font-family="Consolas, Courier New, monospace">inum</text>
+  <text x="105" y="140" text-anchor="middle" font-size="10.5" fill="#5b6a80">2 字节</text>
+
+  <rect x="164" y="92" width="746" height="66" rx="8" fill="#fff3e8" stroke="#f7d6b5"/>
+  <text x="184" y="118" font-size="12" font-weight="700" fill="#a35b17" font-family="Consolas, Courier New, monospace">name[DIRSIZ]　DIRSIZ = 14</text>
+  <text x="184" y="140" font-size="10.5" fill="#7d5a58">14 字节，最长 14 个字符；不存结尾的 \0，靠 strncmp(n, de.name, 14) 比较</text>
+
+  <text x="50" y="182" font-size="11.5" fill="#657489">一条 16 字节 → 一个 512 字节的数据块正好装 32 条</text>
+
+  <!-- 修改前 -->
+  <rect x="50" y="200" width="410" height="250" rx="14" fill="#fbfcff" stroke="#e4e9f2"/>
+  <text x="70" y="228" font-size="12.5" font-weight="700" fill="#3d4a5e">刚建好的目录（size = 32 B）</text>
+
+  <g font-size="11" font-family="Consolas, Courier New, monospace">
+    <text x="70" y="258" fill="#8a97ab">0x00</text>
+    <rect x="112" y="244" width="70" height="22" rx="4" fill="#eaf1ff" stroke="#c4d8ff"/>
+    <text x="147" y="259" text-anchor="middle" fill="#1f4fb8">1</text>
+    <text x="196" y="259" fill="#1b2432">"."</text>
+    <text x="260" y="259" font-size="10.5" fill="#8a97ab" font-family="Microsoft YaHei, sans-serif">指向自己</text>
+
+    <text x="70" y="294" fill="#8a97ab">0x10</text>
+    <rect x="112" y="280" width="70" height="22" rx="4" fill="#eaf1ff" stroke="#c4d8ff"/>
+    <text x="147" y="295" text-anchor="middle" fill="#1f4fb8">1</text>
+    <text x="196" y="295" fill="#1b2432">".."</text>
+    <text x="260" y="295" font-size="10.5" fill="#8a97ab" font-family="Microsoft YaHei, sans-serif">指向父目录</text>
+
+    <text x="70" y="330" fill="#8a97ab">0x20</text>
+    <rect x="112" y="316" width="70" height="22" rx="4" fill="#f0f2f7" stroke="#dde4ee"/>
+    <text x="147" y="331" text-anchor="middle" fill="#9aa8bd">0</text>
+    <text x="196" y="331" fill="#9aa8bd">""</text>
+    <text x="260" y="331" font-size="10.5" fill="#8a97ab" font-family="Microsoft YaHei, sans-serif">空槽，谁要谁用</text>
+
+    <text x="70" y="366" fill="#8a97ab">0x30</text>
+    <rect x="112" y="352" width="70" height="22" rx="4" fill="#f0f2f7" stroke="#dde4ee"/>
+    <text x="147" y="367" text-anchor="middle" fill="#9aa8bd">0</text>
+    <text x="196" y="367" fill="#9aa8bd">""</text>
+    <text x="260" y="367" font-size="10.5" fill="#8a97ab" font-family="Microsoft YaHei, sans-serif">空槽</text>
+  </g>
+  <text x="70" y="410" font-size="10.5" fill="#a8b3c4">后面的槽位还都是空的……</text>
+
+  <!-- 修改后 -->
+  <rect x="500" y="200" width="410" height="250" rx="14" fill="#f6fdfa" stroke="#bfe6d6"/>
+  <text x="520" y="228" font-size="12.5" font-weight="700" fill="#128a6b">新建 a.txt 之后（size = 48 B）</text>
+
+  <g font-size="11" font-family="Consolas, Courier New, monospace">
+    <text x="520" y="258" fill="#8a97ab">0x00</text>
+    <rect x="562" y="244" width="70" height="22" rx="4" fill="#eaf1ff" stroke="#c4d8ff"/>
+    <text x="597" y="259" text-anchor="middle" fill="#1f4fb8">1</text>
+    <text x="646" y="259" fill="#1b2432">"."</text>
+
+    <text x="520" y="294" fill="#8a97ab">0x10</text>
+    <rect x="562" y="280" width="70" height="22" rx="4" fill="#eaf1ff" stroke="#c4d8ff"/>
+    <text x="597" y="295" text-anchor="middle" fill="#1f4fb8">1</text>
+    <text x="646" y="295" fill="#1b2432">".."</text>
+
+    <text x="520" y="330" fill="#8a97ab">0x20</text>
+    <rect x="562" y="316" width="70" height="22" rx="4" fill="#e6f7f1" stroke="#a9dcc9"/>
+    <text x="597" y="331" text-anchor="middle" fill="#128a6b">5</text>
+    <text x="646" y="331" fill="#128a6b">"a.txt"</text>
+    <text x="720" y="331" font-size="10.5" fill="#128a6b" font-family="Microsoft YaHei, sans-serif">← 空槽被填上</text>
+
+    <text x="520" y="366" fill="#8a97ab">0x30</text>
+    <rect x="562" y="352" width="70" height="22" rx="4" fill="#f0f2f7" stroke="#dde4ee"/>
+    <text x="597" y="367" text-anchor="middle" fill="#9aa8bd">0</text>
+    <text x="646" y="367" fill="#9aa8bd">""</text>
+  </g>
+  <text x="520" y="410" font-size="10.5" fill="#8a97ab">删除时只需把 inum 清零，名字残留无所谓</text>
+
+  <rect x="50" y="466" width="860" height="50" rx="12" fill="#fbfcff" stroke="#e4e9f2"/>
+  <text x="480" y="496" text-anchor="middle" font-size="12" fill="#3d4a5e">
+    目录没有"目录块"这种特殊结构 —— 它就是 inode + 普通数据块，只是块里装的是 dirent 而不是正文
+  </text>
+</svg>

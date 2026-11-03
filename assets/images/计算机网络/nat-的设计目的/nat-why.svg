@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+  <defs>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="520" fill="#ffffff"/>
+  <text x="30" y="34" font-size="18" font-weight="bold" fill="#0f172a">为什么需要 NAT：整栋楼共用一个门牌</text>
+
+  <rect x="380" y="56" width="240" height="76" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="500" y="86" font-size="15" font-weight="bold" fill="#15803d" text-anchor="middle">互联网</text>
+  <text x="500" y="112" font-size="12.5" fill="#334155" text-anchor="middle">只看到 1 个地址：100.64.1.5</text>
+
+  <line x1="500" y1="190" x2="500" y2="138" stroke="#334155" stroke-width="2" marker-end="url(#aw)"/>
+
+  <rect x="300" y="190" width="400" height="96" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="500" y="220" font-size="15" font-weight="bold" fill="#9a3412" text-anchor="middle">路由器（相当于楼下收发室）</text>
+  <text x="500" y="246" font-size="13" fill="#334155" text-anchor="middle">① 把信封上的地址换成本楼地址</text>
+  <text x="500" y="268" font-size="13" fill="#334155" text-anchor="middle">② 在本子上记一笔，回信才知道给谁</text>
+
+  <line x1="500" y1="286" x2="500" y2="318" stroke="#334155" stroke-width="2" marker-end="url(#aw)"/>
+  <line x1="180" y1="320" x2="820" y2="320" stroke="#94a3b8" stroke-width="2"/>
+
+  <line x1="180" y1="350" x2="180" y2="324" stroke="#334155" stroke-width="1.5" marker-end="url(#aw)"/>
+  <line x1="500" y1="350" x2="500" y2="324" stroke="#334155" stroke-width="1.5" marker-end="url(#aw)"/>
+  <line x1="820" y1="350" x2="820" y2="324" stroke="#334155" stroke-width="1.5" marker-end="url(#aw)"/>
+
+  <rect x="60" y="350" width="240" height="92" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="180" y="378" font-size="14" font-weight="bold" fill="#1e40af" text-anchor="middle">手机</text>
+  <text x="180" y="402" font-size="12.5" fill="#334155" text-anchor="middle">楼内房号 192.168.1.10</text>
+  <text x="180" y="424" font-size="12.5" fill="#ea580c" text-anchor="middle">出门编号 40001</text>
+
+  <rect x="380" y="350" width="240" height="92" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="500" y="378" font-size="14" font-weight="bold" fill="#1e40af" text-anchor="middle">笔记本电脑</text>
+  <text x="500" y="402" font-size="12.5" fill="#334155" text-anchor="middle">楼内房号 192.168.1.11</text>
+  <text x="500" y="424" font-size="12.5" fill="#ea580c" text-anchor="middle">出门编号 40002</text>
+
+  <rect x="700" y="350" width="240" height="92" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="820" y="378" font-size="14" font-weight="bold" fill="#1e40af" text-anchor="middle">电视</text>
+  <text x="820" y="402" font-size="12.5" fill="#334155" text-anchor="middle">楼内房号 192.168.1.12</text>
+  <text x="820" y="424" font-size="12.5" fill="#ea580c" text-anchor="middle">出门编号 40003</text>
+
+  <text x="30" y="478" font-size="13" fill="#0f172a">楼内房号可以重复（隔壁楼也用 192.168.1.10 完全没关系），因为它们从来不出现在公网上；</text>
+  <text x="30" y="502" font-size="13" fill="#0f172a">对外只有「本楼地址 + 一个编号」，收发室靠这个编号把回信送回给正确的人。</text>
+</svg>

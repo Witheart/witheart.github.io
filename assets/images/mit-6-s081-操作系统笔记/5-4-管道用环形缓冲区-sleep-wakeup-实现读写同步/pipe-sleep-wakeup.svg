@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 920" width="900" height="920"
+     font-family="Microsoft YaHei, PingFang SC, system-ui, sans-serif">
+  <defs>
+    <marker id="mw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7c5cff"/>
+    </marker>
+    <marker id="mwr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e8833a"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="918" rx="16" fill="#ffffff" stroke="#e4e9f2"/>
+  <text x="450" y="38" text-anchor="middle" font-size="16" font-weight="700" fill="#1b2432">
+    两 CPU 并发时序：写满挂起 → 读端接盘 → 互相唤醒
+  </text>
+
+  <g transform="translate(0,50)">
+    <!-- 表头 -->
+    <rect x="110" y="8" width="240" height="46" rx="11" fill="#2f6fed"/>
+    <text x="230" y="37" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">CPU 0 · pipewrite（写端）</text>
+    <rect x="550" y="8" width="240" height="46" rx="11" fill="#e8833a"/>
+    <text x="670" y="37" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">CPU 1 · piperead（读端）</text>
+
+    <!-- 生命线 -->
+    <line x1="230" y1="54" x2="230" y2="800" stroke="#c9d4e6" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <line x1="670" y1="54" x2="670" y2="800" stroke="#c9d4e6" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+    <rect x="16" y="72" width="306" height="28" rx="8" fill="#eaf1ff" stroke="#c4d8ff"/>
+    <text x="28" y="91" font-size="12" font-family="Consolas, Courier New, monospace" fill="#1f4fb8">acquire(&amp;p-&gt;lock)  拿到锁</text>
+
+    <rect x="578" y="132" width="306" height="28" rx="8" fill="#fff3e8" stroke="#f7d6b5"/>
+    <text x="590" y="151" font-size="12" font-family="Consolas, Courier New, monospace" fill="#a35b17">acquire(&amp;p-&gt;lock) 失败 → 自旋等</text>
+
+    <rect x="16" y="192" width="306" height="28" rx="8" fill="#eaf1ff" stroke="#c4d8ff"/>
+    <text x="28" y="211" font-size="12" font-family="Consolas, Courier New, monospace" fill="#1f4fb8">data[nwrite++ % 512]  逐字节写</text>
+
+    <rect x="16" y="252" width="306" height="28" rx="8" fill="#f3efff" stroke="#d8ccff"/>
+    <text x="28" y="271" font-size="12" font-family="Consolas, Courier New, monospace" fill="#5b3fd0">缓冲区满：nwrite == nread + 512</text>
+
+    <line x1="230" y1="326" x2="662" y2="326" stroke="#7c5cff" stroke-width="2" marker-end="url(#mw)"/>
+    <text x="446" y="316" text-anchor="middle" font-size="12.5" font-weight="700" fill="#5b3fd0">① wakeup(&amp;p-&gt;nread)</text>
+    <text x="446" y="343" text-anchor="middle" font-size="11" fill="#8a97ab">循环内 · 睡之前先清空 nread 通道</text>
+
+    <rect x="16" y="372" width="306" height="28" rx="8" fill="#f3efff" stroke="#d8ccff"/>
+    <text x="28" y="391" font-size="12" font-family="Consolas, Courier New, monospace" fill="#5b3fd0">② sleep(&amp;p-&gt;nwrite, &amp;p-&gt;lock)</text>
+    <text x="28" y="416" font-size="11" fill="#8a97ab">睡下的同时原子地交出 p-&gt;lock</text>
+
+    <rect x="578" y="432" width="306" height="28" rx="8" fill="#fff3e8" stroke="#f7d6b5"/>
+    <text x="590" y="451" font-size="12" font-family="Consolas, Courier New, monospace" fill="#a35b17">拿到锁：nread != nwrite，有货</text>
+
+    <rect x="578" y="492" width="306" height="28" rx="8" fill="#fff3e8" stroke="#f7d6b5"/>
+    <text x="590" y="511" font-size="12" font-family="Consolas, Courier New, monospace" fill="#a35b17">addr[i] = data[nread++ % 512]</text>
+
+    <line x1="670" y1="566" x2="238" y2="566" stroke="#e8833a" stroke-width="2" marker-end="url(#mwr)"/>
+    <text x="446" y="556" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b4651b">wakeup(&amp;p-&gt;nwrite)</text>
+    <text x="446" y="583" text-anchor="middle" font-size="11" fill="#8a97ab">腾出空位了</text>
+
+    <rect x="578" y="612" width="306" height="28" rx="8" fill="#fff3e8" stroke="#f7d6b5"/>
+    <text x="590" y="631" font-size="12" font-family="Consolas, Courier New, monospace" fill="#a35b17">release(&amp;p-&gt;lock)  带着数据返回</text>
+
+    <rect x="16" y="672" width="306" height="28" rx="8" fill="#eaf1ff" stroke="#c4d8ff"/>
+    <text x="28" y="691" font-size="12" font-family="Consolas, Courier New, monospace" fill="#1f4fb8">醒来 → 重拿锁 → 重查 while：不满了</text>
+
+    <rect x="16" y="732" width="306" height="28" rx="8" fill="#f3efff" stroke="#d8ccff"/>
+    <text x="28" y="751" font-size="12" font-family="Consolas, Courier New, monospace" fill="#5b3fd0">循环结束 → wakeup(&amp;p-&gt;nread)</text>
+    <line x1="230" y1="782" x2="662" y2="782" stroke="#7c5cff" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#mw)"/>
+    <text x="446" y="772" text-anchor="middle" font-size="11" fill="#8a97ab">「第二次唤醒」走的是正常收工路径</text>
+  </g>
+</svg>

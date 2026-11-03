@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620"
+     font-family="Microsoft YaHei, PingFang SC, system-ui, sans-serif">
+  <rect x="1" y="1" width="958" height="618" rx="16" fill="#ffffff" stroke="#e4e9f2"/>
+  <text x="36" y="46" font-size="17" font-weight="700" fill="#1b2432">6 层积木：左列是抽象接口，右列是实现它的那一层</text>
+  <text x="36" y="70" font-size="12" fill="#8a97ab">对应 xv6 book Figure 6-1 · 每层只管服务上面、命令下面</text>
+
+  <!-- 左列说明 -->
+  <text x="296" y="94" text-anchor="end" font-size="11" fill="#a8b3c4">← 对外提供的抽象</text>
+  <text x="330" y="94" font-size="11" fill="#a8b3c4">实现它的代码 →</text>
+
+  <!-- 6 System calls / File descriptors -->
+  <text x="296" y="126" text-anchor="end" font-size="13" font-weight="700" fill="#1b2432">系统调用</text>
+  <text x="296" y="145" text-anchor="end" font-size="11" fill="#8a97ab" font-family="Consolas, Courier New, monospace">System calls</text>
+  <rect x="320" y="106" width="580" height="62" rx="12" fill="#f5f9ff" stroke="#c4d8ff"/>
+  <rect x="334" y="121" width="32" height="32" rx="8" fill="#2f6fed"/>
+  <text x="350" y="142" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">6</text>
+  <text x="382" y="133" font-size="13" font-weight="700" fill="#1b2432">File descriptors</text>
+  <text x="382" y="154" font-size="11.5" fill="#657489">对外营业大厅：open / read / write / close，管道、设备、文件统一伪装</text>
+
+  <!-- 5 Pathnames / Recursive lookup -->
+  <text x="296" y="198" text-anchor="end" font-size="13" font-weight="700" fill="#1b2432">路径名</text>
+  <text x="296" y="217" text-anchor="end" font-size="11" fill="#8a97ab" font-family="Consolas, Courier New, monospace">Pathnames</text>
+  <rect x="320" y="178" width="580" height="62" rx="12" fill="#f4fafe" stroke="#bfe0f2"/>
+  <rect x="334" y="193" width="32" height="32" rx="8" fill="#3b8fd9"/>
+  <text x="350" y="214" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">5</text>
+  <text x="382" y="205" font-size="13" font-weight="700" fill="#1b2432">Recursive lookup</text>
+  <text x="382" y="226" font-size="11.5" fill="#657489">地图导航：把 /usr/rtm/xv6/fs.c 逐级拆开，一层层顺藤摸瓜</text>
+
+  <!-- 4 Directories / Directory inodes -->
+  <text x="296" y="270" text-anchor="end" font-size="13" font-weight="700" fill="#1b2432">目录</text>
+  <text x="296" y="289" text-anchor="end" font-size="11" fill="#8a97ab" font-family="Consolas, Courier New, monospace">Directories</text>
+  <rect x="320" y="250" width="580" height="62" rx="12" fill="#f3fdf9" stroke="#a9dcc9"/>
+  <rect x="334" y="265" width="32" height="32" rx="8" fill="#12a37f"/>
+  <text x="350" y="286" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">4</text>
+  <text x="382" y="277" font-size="13" font-weight="700" fill="#1b2432">Directory inodes</text>
+  <text x="382" y="298" font-size="11.5" fill="#657489">通讯录：把人类看得懂的文件名，和 inode 编号一一绑定</text>
+
+  <!-- 3 Files / Inodes and block allocator -->
+  <text x="296" y="342" text-anchor="end" font-size="13" font-weight="700" fill="#1b2432">文件</text>
+  <text x="296" y="361" text-anchor="end" font-size="11" fill="#8a97ab" font-family="Consolas, Courier New, monospace">Files</text>
+  <rect x="320" y="322" width="580" height="62" rx="12" fill="#fffaf4" stroke="#f3cb9e"/>
+  <rect x="334" y="337" width="32" height="32" rx="8" fill="#e8833a"/>
+  <text x="350" y="358" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">3</text>
+  <text x="382" y="349" font-size="13" font-weight="700" fill="#1b2432">Inodes and block allocator</text>
+  <text x="382" y="370" font-size="11.5" fill="#657489">无名档案袋 + 分块：文件多大、占了哪些块、空闲块从哪拿</text>
+
+  <!-- 2 Transactions / Logging -->
+  <text x="296" y="414" text-anchor="end" font-size="13" font-weight="700" fill="#1b2432">事务</text>
+  <text x="296" y="433" text-anchor="end" font-size="11" fill="#8a97ab" font-family="Consolas, Courier New, monospace">Transactions</text>
+  <rect x="320" y="394" width="580" height="62" rx="12" fill="#faf8ff" stroke="#cdbcf7"/>
+  <rect x="334" y="409" width="32" height="32" rx="8" fill="#7c5cff"/>
+  <text x="350" y="430" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">2</text>
+  <text x="382" y="421" font-size="13" font-weight="700" fill="#1b2432">Logging</text>
+  <text x="382" y="442" font-size="11.5" fill="#657489">保险箱：一组写操作包成事务，要么整包写完，要么当没发生</text>
+
+  <!-- 1 Blocks / Buffer cache -->
+  <text x="296" y="486" text-anchor="end" font-size="13" font-weight="700" fill="#1b2432">块</text>
+  <text x="296" y="505" text-anchor="end" font-size="11" fill="#8a97ab" font-family="Consolas, Courier New, monospace">Blocks</text>
+  <rect x="320" y="466" width="580" height="62" rx="12" fill="#f7f9fc" stroke="#cfd8e6"/>
+  <rect x="334" y="481" width="32" height="32" rx="8" fill="#5b6a80"/>
+  <text x="350" y="502" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">1</text>
+  <text x="382" y="493" font-size="13" font-weight="700" fill="#1b2432">Buffer cache</text>
+  <text x="382" y="514" font-size="11.5" fill="#657489">安全跑腿员：常用块缓存进内存，每块一把锁 —— 同时解决"太慢"和"防打架"</text>
+
+  <text x="480" y="578" text-anchor="middle" font-size="12" fill="#8a97ab">
+    越往上越接近程序员眼里的"文件"，越往下越接近磁盘上的"块"
+  </text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520"
+     font-family="Microsoft YaHei, PingFang SC, system-ui, sans-serif">
+  <defs>
+    <marker id="iw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7c5cff"/>
+    </marker>
+    <marker id="iwr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a97ab"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="518" rx="16" fill="#ffffff" stroke="#e4e9f2"/>
+  <text x="36" y="46" font-size="17" font-weight="700" fill="#1b2432">两个世界的 inode：磁盘 dinode 与内存 inode</text>
+
+  <!-- 磁盘 -->
+  <rect x="50" y="88" width="340" height="336" rx="14" fill="#f4f6fb" stroke="#cfd8e6"/>
+  <text x="70" y="116" font-size="12.5" font-weight="700" fill="#3d4a5e">磁盘 · inode 区（一个 dinode 占 64 字节）</text>
+
+  <g font-size="11.5">
+    <rect x="70" y="134" width="300" height="40" rx="8" fill="#ffffff" stroke="#dde4ee"/>
+    <text x="84" y="152" font-size="11" font-weight="700" fill="#1f4fb8" font-family="Consolas, Courier New, monospace">type</text>
+    <text x="84" y="167" font-size="10.5" fill="#657489">普通文件 / 目录 / 设备，0 表示空闲</text>
+
+    <rect x="70" y="182" width="300" height="40" rx="8" fill="#ffffff" stroke="#dde4ee"/>
+    <text x="84" y="200" font-size="11" font-weight="700" fill="#1f4fb8" font-family="Consolas, Courier New, monospace">nlink</text>
+    <text x="84" y="215" font-size="10.5" fill="#657489">有几个名字（硬链接）指向我</text>
+
+    <rect x="70" y="230" width="300" height="40" rx="8" fill="#ffffff" stroke="#dde4ee"/>
+    <text x="84" y="248" font-size="11" font-weight="700" fill="#1f4fb8" font-family="Consolas, Courier New, monospace">size</text>
+    <text x="84" y="263" font-size="10.5" fill="#657489">这个文件一共多少字节</text>
+
+    <rect x="70" y="278" width="300" height="40" rx="8" fill="#ffffff" stroke="#dde4ee"/>
+    <text x="84" y="296" font-size="11" font-weight="700" fill="#1f4fb8" font-family="Consolas, Courier New, monospace">addrs[13]</text>
+    <text x="84" y="311" font-size="10.5" fill="#657489">数据块号清单：书页放在哪几个书架</text>
+  </g>
+
+  <text x="70" y="348" font-size="10.5" fill="#8a97ab">磁盘上大小一律相同 → 报出编号、算偏移就能瞬间定位</text>
+  <text x="70" y="388" font-size="11" fill="#657489">一整排 dinode 像档案柜，第 i 个就在</text>
+  <text x="70" y="406" font-size="10.5" fill="#657489" font-family="Consolas, Courier New, monospace">IBLOCK(i) = i / IPB + inodestart</text>
+
+  <!-- 箭头 -->
+  <line x1="398" y1="196" x2="556" y2="196" stroke="#7c5cff" stroke-width="1.8" marker-end="url(#iw)"/>
+  <text x="477" y="184" text-anchor="middle" font-size="11" font-weight="700" fill="#5b3fd0" font-family="Consolas, Courier New, monospace">iget</text>
+  <text x="477" y="216" text-anchor="middle" font-size="10" fill="#8a97ab">拷进内存</text>
+
+  <line x1="556" y1="330" x2="398" y2="330" stroke="#8a97ab" stroke-width="1.8" marker-end="url(#iwr)"/>
+  <text x="477" y="318" text-anchor="middle" font-size="11" font-weight="700" fill="#657489" font-family="Consolas, Courier New, monospace">iupdate</text>
+  <text x="477" y="350" text-anchor="middle" font-size="10" fill="#8a97ab">改完写回</text>
+
+  <!-- 内存 -->
+  <rect x="570" y="120" width="350" height="304" rx="14" fill="#fbfcff" stroke="#cdd7e6"/>
+  <text x="590" y="148" font-size="12.5" font-weight="700" fill="#3d4a5e">内存 · struct inode（活动副本）</text>
+  <text x="590" y="172" font-size="11" fill="#8a97ab">上面那四个字段原样照抄，另外多出：</text>
+
+  <rect x="590" y="186" width="310" height="72" rx="10" fill="#eaf1ff" stroke="#c4d8ff"/>
+  <text x="606" y="210" font-size="12.5" font-weight="700" fill="#1f4fb8" font-family="Consolas, Courier New, monospace">int ref;</text>
+  <text x="606" y="232" font-size="11" fill="#5b6a80">几个进程还拿着这根指针</text>
+  <text x="606" y="250" font-size="10.5" fill="#8a97ab">ref &gt; 0 时绝不能被踢出内存</text>
+
+  <rect x="590" y="272" width="310" height="72" rx="10" fill="#fff3e8" stroke="#f7d6b5"/>
+  <text x="606" y="296" font-size="12.5" font-weight="700" fill="#a35b17" font-family="Consolas, Courier New, monospace">lock / I_BUSY</text>
+  <text x="606" y="318" font-size="11" fill="#5b6a80">排他锁，防止两个人同时改元数据</text>
+  <text x="606" y="336" font-size="10.5" fill="#8a97ab">由 ilock / iunlock 加解锁</text>
+
+  <text x="590" y="372" font-size="11" fill="#657489">同一个文件在内存里最多只有一份副本（icache）</text>
+  <text x="590" y="392" font-size="11" fill="#657489">ref 归零后，这个格子才能被回收、让给别的文件</text>
+
+  <text x="480" y="466" text-anchor="middle" font-size="12" fill="#3d4a5e">
+    磁盘版是"档案"，内存版是"工作台上的活动副本"—— 前者永久，后者按需缓存
+  </text>
+</svg>

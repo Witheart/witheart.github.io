@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 800" width="960" height="800"
+     font-family="Microsoft YaHei, PingFang SC, system-ui, sans-serif">
+  <defs>
+    <marker id="mw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e8833a"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="798" rx="16" fill="#ffffff" stroke="#e4e9f2"/>
+  <text x="480" y="34" text-anchor="middle" font-size="16" font-weight="700" fill="#1b2432">
+    子进程 exit（）与父进程 wait（）的交接时序
+  </text>
+
+  <g transform="translate(0,32)">
+    <!-- 表头 -->
+    <rect x="160" y="8" width="240" height="46" rx="11" fill="#e8833a"/>
+    <text x="280" y="37" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">子进程 · exit()</text>
+    <rect x="580" y="8" width="240" height="46" rx="11" fill="#2f6fed"/>
+    <text x="700" y="37" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">父进程 · wait()</text>
+
+    <line x1="280" y1="54" x2="280" y2="740" stroke="#e0d4c6" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <line x1="700" y1="54" x2="700" y2="740" stroke="#c9d4e6" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+    <!-- 父进程先来等 -->
+    <rect x="620" y="72" width="320" height="28" rx="8" fill="#eaf1ff" stroke="#c4d8ff"/>
+    <text x="632" y="91" font-size="12" font-family="Consolas, Courier New, monospace" fill="#1f4fb8">acquire(&amp;ptable.lock)</text>
+
+    <rect x="620" y="122" width="320" height="28" rx="8" fill="#eaf1ff" stroke="#c4d8ff"/>
+    <text x="632" y="141" font-size="12" font-family="Consolas, Courier New, monospace" fill="#1f4fb8">遍历进程表：没有 ZOMBIE 子进程</text>
+
+    <rect x="620" y="172" width="320" height="28" rx="8" fill="#eaf1ff" stroke="#c4d8ff"/>
+    <text x="632" y="191" font-size="12" font-family="Consolas, Courier New, monospace" fill="#1f4fb8">sleep(curproc, &amp;ptable.lock)</text>
+    <text x="632" y="212" font-size="11" fill="#8a97ab">睡下 · 暗号就是自己的 proc 指针</text>
+
+    <!-- 子进程收尾 -->
+    <rect x="20" y="236" width="320" height="28" rx="8" fill="#fff3e8" stroke="#f7d6b5"/>
+    <text x="32" y="255" font-size="12" font-family="Consolas, Courier New, monospace" fill="#a35b17">关闭所有文件、释放当前工作目录</text>
+
+    <rect x="20" y="286" width="320" height="28" rx="8" fill="#fff3e8" stroke="#f7d6b5"/>
+    <text x="32" y="305" font-size="12" font-family="Consolas, Courier New, monospace" fill="#a35b17">acquire(&amp;ptable.lock)：父已睡，锁空着</text>
+
+    <rect x="20" y="336" width="320" height="28" rx="8" fill="#fff3e8" stroke="#f7d6b5"/>
+    <text x="32" y="355" font-size="12" font-family="Consolas, Courier New, monospace" fill="#a35b17">reparent()：子女过继给 initproc</text>
+
+    <!-- 唤醒父进程 -->
+    <line x1="280" y1="392" x2="692" y2="392" stroke="#e8833a" stroke-width="2" marker-end="url(#mw)"/>
+    <text x="486" y="382" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b4651b"
+          font-family="Consolas, Courier New, monospace">wakeup1(curproc-&gt;parent)</text>
+    <text x="486" y="412" text-anchor="middle" font-size="11" fill="#8a97ab">父进程被置为 RUNNABLE，但锁还在子进程手里 → 只能干等</text>
+
+    <rect x="20" y="436" width="320" height="28" rx="8" fill="#f3efff" stroke="#d8ccff"/>
+    <text x="32" y="455" font-size="12" font-family="Consolas, Courier New, monospace" fill="#5b3fd0">state = ZOMBIE</text>
+
+    <rect x="20" y="486" width="320" height="28" rx="8" fill="#f3efff" stroke="#d8ccff"/>
+    <text x="32" y="505" font-size="12" font-family="Consolas, Courier New, monospace" fill="#5b3fd0">sched()：交出 CPU，永不返回</text>
+
+    <!-- 父进程收尸 -->
+    <rect x="620" y="552" width="320" height="28" rx="8" fill="#eaf1ff" stroke="#c4d8ff"/>
+    <text x="632" y="571" font-size="12" font-family="Consolas, Courier New, monospace" fill="#1f4fb8">醒来拿锁：找到 ZOMBIE 子进程</text>
+
+    <rect x="620" y="602" width="320" height="28" rx="8" fill="#eaf1ff" stroke="#c4d8ff"/>
+    <text x="632" y="621" font-size="12" font-family="Consolas, Courier New, monospace" fill="#1f4fb8">kfree(kstack) + freevm(pgdir)</text>
+
+    <rect x="620" y="652" width="320" height="28" rx="8" fill="#eaf1ff" stroke="#c4d8ff"/>
+    <text x="632" y="671" font-size="12" font-family="Consolas, Courier New, monospace" fill="#1f4fb8">pid = 0，state = UNUSED</text>
+
+    <rect x="620" y="702" width="320" height="28" rx="8" fill="#eaf1ff" stroke="#c4d8ff"/>
+    <text x="632" y="721" font-size="12" font-family="Consolas, Courier New, monospace" fill="#1f4fb8">返回子进程 PID，收尸完毕</text>
+  </g>
+</svg>

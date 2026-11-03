@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540"
+     font-family="Microsoft YaHei, PingFang SC, system-ui, sans-serif">
+  <defs>
+    <marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7c5cff"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="538" rx="16" fill="#ffffff" stroke="#e4e9f2"/>
+  <text x="36" y="46" font-size="17" font-weight="700" fill="#1b2432">13 个地址槽：12 个直接块 + 1 个间接块</text>
+  <text x="36" y="70" font-size="12" fill="#8a97ab">addrs[0..11] 直达数据块；addrs[12] 指向一个"装满块号的清单块"</text>
+
+  <!-- 直接块 -->
+  <rect x="50" y="96" width="240" height="120" rx="10" fill="#fffaf4" stroke="#f3cb9e"/>
+  <text x="66" y="118" font-size="10.5" fill="#a35b17" font-family="Consolas, Courier New, monospace">inode.addrs[0..11]</text>
+  <g fill="#e9eef7" stroke="#cfd8e6">
+    <rect x="66" y="130" width="28" height="20" rx="4"/><rect x="102" y="130" width="28" height="20" rx="4"/>
+    <rect x="138" y="130" width="28" height="20" rx="4"/><rect x="174" y="130" width="28" height="20" rx="4"/>
+    <rect x="210" y="130" width="28" height="20" rx="4"/><rect x="246" y="130" width="28" height="20" rx="4"/>
+    <rect x="66" y="158" width="28" height="20" rx="4"/><rect x="102" y="158" width="28" height="20" rx="4"/>
+    <rect x="138" y="158" width="28" height="20" rx="4"/><rect x="174" y="158" width="28" height="20" rx="4"/>
+    <rect x="210" y="158" width="28" height="20" rx="4"/><rect x="246" y="158" width="28" height="20" rx="4"/>
+  </g>
+  <text x="66" y="202" font-size="10.5" fill="#8a97ab">12 个槽位直接写数据块号</text>
+
+  <line x1="296" y1="156" x2="338" y2="156" stroke="#7c5cff" stroke-width="1.8" marker-end="url(#ax)"/>
+
+  <rect x="344" y="96" width="300" height="120" rx="10" fill="#f7f9fc" stroke="#cfd8e6"/>
+  <text x="360" y="118" font-size="10.5" fill="#3d4a5e">磁盘上的第 0 ~ 11 块数据</text>
+  <g fill="#eef3fb" stroke="#cfd8e6">
+    <rect x="360" y="130" width="40" height="20" rx="4"/><rect x="406" y="130" width="40" height="20" rx="4"/>
+    <rect x="452" y="130" width="40" height="20" rx="4"/><rect x="498" y="130" width="40" height="20" rx="4"/>
+    <rect x="544" y="130" width="40" height="20" rx="4"/><rect x="590" y="130" width="40" height="20" rx="4"/>
+    <rect x="360" y="158" width="40" height="20" rx="4"/><rect x="406" y="158" width="40" height="20" rx="4"/>
+    <rect x="452" y="158" width="40" height="20" rx="4"/><rect x="498" y="158" width="40" height="20" rx="4"/>
+    <rect x="544" y="158" width="40" height="20" rx="4"/><rect x="590" y="158" width="40" height="20" rx="4"/>
+  </g>
+  <text x="360" y="202" font-size="10.5" fill="#8a97ab">共 12 个数据块 = 12 × 512 B = 6 KB</text>
+
+  <rect x="664" y="106" width="266" height="100" rx="10" fill="#f6fdfa" stroke="#bfe6d6"/>
+  <text x="682" y="132" font-size="12" font-weight="700" fill="#128a6b">小文件就到此为止</text>
+  <text x="682" y="156" font-size="11" fill="#4f7a6c">≤ 6 KB 的文件，一趟查表就够，</text>
+  <text x="682" y="178" font-size="11" fill="#4f7a6c">不用为了省空间再跑一次间接。</text>
+  <text x="682" y="198" font-size="10.5" fill="#8a97ab">绝大多数小文件都落在这一段</text>
+
+  <!-- 间接块 -->
+  <rect x="50" y="286" width="240" height="120" rx="10" fill="#f3efff" stroke="#cdbcf7"/>
+  <text x="66" y="308" font-size="10.5" fill="#5b3fd0" font-family="Consolas, Courier New, monospace">inode.addrs[12]</text>
+  <rect x="66" y="322" width="120" height="34" rx="6" fill="#e6e0ff" stroke="#b9a6f5"/>
+  <text x="126" y="344" text-anchor="middle" font-size="11" fill="#5b3fd0">间接指针</text>
+  <text x="66" y="384" font-size="10.5" fill="#8a97ab">这一格不存数据，只存"清单块"的地址</text>
+
+  <line x1="296" y1="346" x2="338" y2="346" stroke="#7c5cff" stroke-width="1.8" marker-end="url(#ax)"/>
+
+  <rect x="344" y="286" width="220" height="120" rx="10" fill="#faf8ff" stroke="#cdbcf7"/>
+  <text x="360" y="308" font-size="10.5" fill="#5b3fd0">间接块：一个 512 字节的清单</text>
+  <g fill="#e6e0ff" stroke="#b9a6f5">
+    <rect x="360" y="320" width="26" height="20" rx="4"/><rect x="392" y="320" width="26" height="20" rx="4"/>
+    <rect x="424" y="320" width="26" height="20" rx="4"/><rect x="456" y="320" width="26" height="20" rx="4"/>
+    <rect x="488" y="320" width="26" height="20" rx="4"/><rect x="520" y="320" width="26" height="20" rx="4"/>
+  </g>
+  <text x="360" y="362" font-size="10.5" fill="#8a97ab">…… 一共 512 / 4 = 128 个块号</text>
+  <text x="360" y="384" font-size="10.5" fill="#8a97ab">每个 uint 就是一个数据块的位置</text>
+
+  <line x1="568" y1="346" x2="610" y2="346" stroke="#7c5cff" stroke-width="1.8" marker-end="url(#ax)"/>
+
+  <rect x="616" y="286" width="176" height="120" rx="10" fill="#f7f9fc" stroke="#cfd8e6"/>
+  <text x="632" y="308" font-size="10.5" fill="#3d4a5e">最多 128 个数据块</text>
+  <text x="632" y="340" font-size="15" font-weight="700" fill="#1b2432" font-family="Consolas, Courier New, monospace">128 × 512</text>
+  <text x="632" y="366" font-size="11" fill="#657489">= 64 KB 的正文</text>
+
+  <text x="812" y="318" font-size="10.5" fill="#8a97ab">两级表格，</text>
+  <text x="812" y="338" font-size="10.5" fill="#8a97ab">用 4 字节</text>
+  <text x="812" y="358" font-size="10.5" fill="#8a97ab">换来 128 块</text>
+
+  <!-- 结论 -->
+  <rect x="50" y="440" width="860" height="70" rx="12" fill="#fbfcff" stroke="#e4e9f2"/>
+  <text x="480" y="466" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1b2432">
+    最大文件 = (12 + 128) × 512 B = 71 680 B ≈ 70 KB
+  </text>
+  <text x="480" y="492" text-anchor="middle" font-size="11.5" fill="#657489">
+    bmap 是翻译官：第 bn 块 → bn &lt; 12 直接查 addrs[bn]，否则查间接块第 bn − 12 项；还没分配就顺手 balloc 一块
+  </text>
+</svg>

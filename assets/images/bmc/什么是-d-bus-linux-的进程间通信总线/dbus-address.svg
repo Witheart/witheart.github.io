@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+  <defs>
+    <marker id="da" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="620" fill="#ffffff"/>
+  <text x="30" y="34" font-size="18" font-weight="bold" fill="#0f172a">一条 D-Bus 地址由四部分组成，缺一不可</text>
+
+  <text x="137" y="78" font-size="12.5" fill="#2563eb" text-anchor="middle">① 找谁</text>
+  <text x="372" y="78" font-size="12.5" fill="#2563eb" text-anchor="middle">② 哪个对象</text>
+  <text x="607" y="78" font-size="12.5" fill="#2563eb" text-anchor="middle">③ 哪组能力</text>
+  <text x="842" y="78" font-size="12.5" fill="#2563eb" text-anchor="middle">④ 哪一项</text>
+
+  <rect x="30" y="90" width="215" height="120" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="137" y="116" font-size="13.5" font-weight="bold" fill="#1e40af" text-anchor="middle">服务名</text>
+  <text x="137" y="142" font-size="11.5" fill="#334155" text-anchor="middle">xyz.openbmc_project</text>
+  <text x="137" y="161" font-size="11.5" fill="#334155" text-anchor="middle">.State.Host</text>
+  <text x="137" y="192" font-size="12" fill="#64748b" text-anchor="middle">比喻：找哪个人</text>
+
+  <rect x="265" y="90" width="215" height="120" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="372" y="116" font-size="13.5" font-weight="bold" fill="#1e40af" text-anchor="middle">对象路径</text>
+  <text x="372" y="142" font-size="11.5" fill="#334155" text-anchor="middle">/xyz/openbmc_project</text>
+  <text x="372" y="161" font-size="11.5" fill="#334155" text-anchor="middle">/state/host0</text>
+  <text x="372" y="192" font-size="12" fill="#64748b" text-anchor="middle">比喻：他身上的哪个抽屉</text>
+
+  <rect x="500" y="90" width="215" height="120" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="607" y="116" font-size="13.5" font-weight="bold" fill="#1e40af" text-anchor="middle">接口名</text>
+  <text x="607" y="142" font-size="11.5" fill="#334155" text-anchor="middle">xyz.openbmc_project</text>
+  <text x="607" y="161" font-size="11.5" fill="#334155" text-anchor="middle">.State.Host</text>
+  <text x="607" y="192" font-size="12" fill="#64748b" text-anchor="middle">比喻：抽屉上的哪个标签</text>
+
+  <rect x="735" y="90" width="215" height="120" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="842" y="116" font-size="13.5" font-weight="bold" fill="#9a3412" text-anchor="middle">成员名</text>
+  <text x="842" y="146" font-size="11.5" fill="#334155" text-anchor="middle">CurrentHostState</text>
+  <text x="842" y="192" font-size="12" fill="#64748b" text-anchor="middle">比喻：标签下的哪一行</text>
+
+  <line x1="248" y1="150" x2="262" y2="150" stroke="#334155" stroke-width="1.5" marker-end="url(#da)"/>
+  <line x1="483" y1="150" x2="497" y2="150" stroke="#334155" stroke-width="1.5" marker-end="url(#da)"/>
+  <line x1="718" y1="150" x2="732" y2="150" stroke="#334155" stroke-width="1.5" marker-end="url(#da)"/>
+
+  <rect x="30" y="236" width="920" height="66" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="50" y="264" font-size="12.5" font-weight="bold" fill="#0f172a">拼起来就是一条完整的命令：</text>
+  <text x="50" y="288" font-size="12.5" fill="#334155">busctl get-property  &lt;服务名&gt;  &lt;对象路径&gt;  &lt;接口名&gt;  &lt;成员名&gt;</text>
+
+  <text x="30" y="338" font-size="13.5" font-weight="bold" fill="#0f172a">同一个对象里往往不止一项，用 introspect 就能列出全部：</text>
+
+  <rect x="30" y="356" width="920" height="230" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <text x="56" y="386" font-size="12.5" fill="#1e40af">服务  xyz.openbmc_project.State.Host</text>
+  <text x="56" y="412" font-size="12.5" fill="#64748b">  └─ 对象  /xyz/openbmc_project/state/host0</text>
+  <text x="56" y="438" font-size="12.5" fill="#64748b">       └─ 接口  xyz.openbmc_project.State.Host</text>
+  <text x="56" y="464" font-size="12.5" fill="#334155">            ├─ 属性  CurrentHostState          （只读：现在是什么状态）</text>
+  <text x="56" y="490" font-size="12.5" fill="#334155">            └─ 属性  RequestedHostTransition   （可写：希望它变成什么状态）</text>
+  <text x="56" y="524" font-size="12" fill="#64748b">一个对象可以挂多个接口，一个接口里可以有多个属性、方法和信号；</text>
+  <text x="56" y="548" font-size="12" fill="#64748b">四段地址从头到尾，就是为了在这棵树上精确定位到一片叶子。</text>
+
+  <text x="30" y="608" font-size="12" fill="#b45309">注意：服务名和接口名经常长得一模一样，但它们是两个层级的标识——一个是「谁在提供服务」，一个是「这组能力叫什么」。</text>
+</svg>

@@ -14,15 +14,18 @@ toc: true
 ---
 
 ## 1 deb包安装
+
 内核mali版本为g18p0对应的用户空间的驱动就应该装比这个版本低级的，而3568SDK中只提供了g2p0和g24p0，前者版本太低，后者版本太新，故在3588SDK中找到了libmali驱动。要装的驱动包如下
+
 - RK3588SDK提供：
-libmali-bifrost-g52-g13p0-x11-gbm_1.9-1_arm64.deb
+  libmali-bifrost-g52-g13p0-x11-gbm_1.9-1_arm64.deb
 
 - RK3568SDK提供：
-librga2_2.2.0-1_arm64.deb
-xserver-xorg-core_1.20.11-1_arm64.deb
+  librga2_2.2.0-1_arm64.deb
+  xserver-xorg-core_1.20.11-1_arm64.deb
 
 注意，xserver的包有selinux这个包的依赖问题，需要手动拆包然后修改依赖的版本号，方式如下：
+
 ```bash
 cd /tmp
 mkdir xserver-fix && cd xserver-fix
@@ -30,24 +33,28 @@ dpkg-deb -R /tmp/xserver-xorg-core_1.20.11-1_arm64.deb x
 sed -i 's/libselinux1 (>= 3.1~)/libselinux1 (>= 3.0)/' x/DEBIAN/control
 dpkg-deb --build x /tmp/xserver-xorg-core_1.20.11-1_arm64-fixed.deb
 ```
+
 最终得到`xserver-xorg-core_1.20.11-1_arm64-fixed.deb`
 
-安装这几个包，使用apt update后apt install ./***
+安装这几个包，使用apt update后apt install ./\*\*\*
 `libmali-bifrost-g52-g13p0-x11-gbm_1.9-1_arm64.deb`
 `librga2_2.2.0-1_arm64.deb`
 `xserver-xorg-core_1.20.11-1_arm64-fixed.deb`
 
 ## 2 显卡加速桌面渲染的配置
+
 安装完上面的deb后，还需将3568 sdk中debian目录下有关显卡加速的配置都应用下，为此我做了个deb包。
+
 ### 2.1 包介绍
+
 #### 2.1.1 基本信息
 
-| 项目 | 值 |
-|---|---|
-| **包名** | `rk3568-kernel-5.10-overlayconf` |
-| **版本** | `1.0-2` |
-| **架构** | `arm64` |
-| **作者** | Witheart <witheart.yinjim@qq.com> |
+| 项目     | 值                                                                   |
+| -------- | -------------------------------------------------------------------- |
+| **包名** | `rk3568-kernel-5.10-overlayconf`                                     |
+| **版本** | `1.0-2`                                                              |
+| **架构** | `arm64`                                                              |
+| **作者** | Witheart <witheart.yinjim@qq.com>                                    |
 | **来源** | 3568 SDK `debian/overlay/` + `device/rockchip/common/tools/aarch64/` |
 
 #### 2.1.2 作用
@@ -60,23 +67,25 @@ dpkg-deb --build x /tmp/xserver-xorg-core_1.20.11-1_arm64-fixed.deb
 
 #### 2.1.3 包内文件清单
 
-| 文件 | 作用 |
-|---|---|
-| `usr/bin/modetest` | DRM 测试工具（`S10atomic_commit.sh` 依赖，缺它脚本会静默跳过） |
-| `etc/init.d/S10atomic_commit.sh` | 启动时为所有 DRM plane 设置 `ASYNC_COMMIT=1` |
-| `usr/lib/systemd/system/async.service` | 开机执行上述脚本的 systemd 服务 |
-| `etc/systemd/system/multi-user.target.wants/async.service` | 服务软链接（→ `/lib/systemd/system/async.service`） |
-| `etc/X11/xorg.conf.d/20-modesetting.conf` | X 配置：modesetting + glamor + FlipFB=always |
-| `etc/X11/Xsession.d/36x11-common_xhost-root` | 登录时放行 root 访问 X |
-| `etc/X11/Xsession.d/98x11-common_env` | 登录会话加载系统环境 |
-| `etc/profile.d/cogl.sh` | `COGL_DRIVER=gles2`（合成器走 GLES2） |
-| `etc/profile.d/gst.sh` | `GST_GL_API=gles2`、`GST_GL_PLATFORM=egl`（GStreamer 硬解） |
-| `etc/profile.d/qt.sh` | `QT_XCB_GL_INTEGRATION=xcb_egl`（Qt 走 EGL） |
-| `etc/profile.d/qtwebengine.sh` | Chromium GPU/硬解 flags |
-| `etc/profile.d/adbd.sh` / `ibus.sh` / `common-env.sh` / `usbdevice.sh` / `x11.sh` | ADB / 输入法 / 基础环境 / USB 设备 / 显示环境 |
-| `etc/udev/rules.d/88-rockchip-camera.rules` | 摄像头设备权限 |
-| `etc/udev/rules.d/90-pulseaudio-rockchip.rules` | 声卡权限 |
-| `etc/udev/rules.d/99-rockchip-permissions.rules` | rockchip 设备节点权限 |
+**注意，如果你使用的是fcitx，ibus.sh 可能会导致输入法用不了，安装完包后手动删除/etc/profile.d/ibus.sh即可！**
+
+| 文件                                                                              | 作用                                                           |
+| --------------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| `usr/bin/modetest`                                                                | DRM 测试工具（`S10atomic_commit.sh` 依赖，缺它脚本会静默跳过） |
+| `etc/init.d/S10atomic_commit.sh`                                                  | 启动时为所有 DRM plane 设置 `ASYNC_COMMIT=1`                   |
+| `usr/lib/systemd/system/async.service`                                            | 开机执行上述脚本的 systemd 服务                                |
+| `etc/systemd/system/multi-user.target.wants/async.service`                        | 服务软链接（→ `/lib/systemd/system/async.service`）            |
+| `etc/X11/xorg.conf.d/20-modesetting.conf`                                         | X 配置：modesetting + glamor + FlipFB=always                   |
+| `etc/X11/Xsession.d/36x11-common_xhost-root`                                      | 登录时放行 root 访问 X                                         |
+| `etc/X11/Xsession.d/98x11-common_env`                                             | 登录会话加载系统环境                                           |
+| `etc/profile.d/cogl.sh`                                                           | `COGL_DRIVER=gles2`（合成器走 GLES2）                          |
+| `etc/profile.d/gst.sh`                                                            | `GST_GL_API=gles2`、`GST_GL_PLATFORM=egl`（GStreamer 硬解）    |
+| `etc/profile.d/qt.sh`                                                             | `QT_XCB_GL_INTEGRATION=xcb_egl`（Qt 走 EGL）                   |
+| `etc/profile.d/qtwebengine.sh`                                                    | Chromium GPU/硬解 flags                                        |
+| `etc/profile.d/adbd.sh` / `ibus.sh` / `common-env.sh` / `usbdevice.sh` / `x11.sh` | ADB / 输入法 / 基础环境 / USB 设备 / 显示环境                  |
+| `etc/udev/rules.d/88-rockchip-camera.rules`                                       | 摄像头设备权限                                                 |
+| `etc/udev/rules.d/90-pulseaudio-rockchip.rules`                                   | 声卡权限                                                       |
+| `etc/udev/rules.d/99-rockchip-permissions.rules`                                  | rockchip 设备节点权限                                          |
 
 #### 2.1.4 部署后效果验证
 
@@ -179,13 +188,13 @@ echo "构建完成: $OUT"
 
 #### 2.2.3 构建要点说明
 
-| 步骤 | 注意 |
-|---|---|
-| 目录结构 | 必须按 `etc/...`、`usr/...` 相对路径，安装时才会落到 `/` 对应位置 |
-| 软链接 | `multi-user.target.wants/async.service` 必须保留为**绝对路径软链接**（`/lib/systemd/system/async.service`），不能用 `-a` 解引用复制 |
-| 权限 | 脚本 755、普通文件 644、目录 755、所有权 `root:root` |
-| fakeroot | 普通用户无法 `chown root`，用 fakeroot 让 dpkg-deb 以 root 身份记录所有权 |
-| 版本号 | 升级时递增 `Version`（如 1.0-2），dpkg 才能识别为升级 |
+| 步骤     | 注意                                                                                                                                |
+| -------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| 目录结构 | 必须按 `etc/...`、`usr/...` 相对路径，安装时才会落到 `/` 对应位置                                                                   |
+| 软链接   | `multi-user.target.wants/async.service` 必须保留为**绝对路径软链接**（`/lib/systemd/system/async.service`），不能用 `-a` 解引用复制 |
+| 权限     | 脚本 755、普通文件 644、目录 755、所有权 `root:root`                                                                                |
+| fakeroot | 普通用户无法 `chown root`，用 fakeroot 让 dpkg-deb 以 root 身份记录所有权                                                           |
+| 版本号   | 升级时递增 `Version`（如 1.0-2），dpkg 才能识别为升级                                                                               |
 
 ---
 

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600"
+     font-family="Microsoft YaHei, PingFang SC, system-ui, sans-serif">
+  <defs>
+    <marker id="sv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a97ab"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="598" rx="16" fill="#ffffff" stroke="#e4e9f2"/>
+  <text x="36" y="46" font-size="17" font-weight="700" fill="#1b2432">S / D / KILLABLE：三种睡眠对信号的态度</text>
+
+  <!-- 公共入口 -->
+  <rect x="330" y="72" width="300" height="54" rx="12" fill="#f4f6fb" stroke="#cfd8e6"/>
+  <text x="480" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#3d4a5e">进程进入内核 sleep</text>
+  <text x="480" y="115" text-anchor="middle" font-size="11" fill="#8a97ab">条件不满足 → 让出 CPU，挂到等待队列</text>
+
+  <line x1="480" y1="126" x2="480" y2="158" stroke="#8a97ab" stroke-width="1.5"/>
+  <line x1="190" y1="158" x2="770" y2="158" stroke="#8a97ab" stroke-width="1.5"/>
+  <line x1="190" y1="158" x2="190" y2="196" stroke="#8a97ab" stroke-width="1.5" marker-end="url(#sv)"/>
+  <line x1="480" y1="158" x2="480" y2="196" stroke="#8a97ab" stroke-width="1.5" marker-end="url(#sv)"/>
+  <line x1="770" y1="158" x2="770" y2="196" stroke="#8a97ab" stroke-width="1.5" marker-end="url(#sv)"/>
+
+  <!-- 三个分支 -->
+  <rect x="50" y="200" width="280" height="270" rx="14" fill="#fbfcff" stroke="#e4e9f2"/>
+  <rect x="50" y="200" width="280" height="34" rx="14" fill="#eaf1ff"/>
+  <text x="70" y="223" font-size="12" font-weight="700" fill="#1f4fb8"
+        font-family="Consolas, Courier New, monospace">S · TASK_INTERRUPTIBLE</text>
+  <g font-size="11.5" fill="#5b6a80">
+    <text x="70" y="264">· 等：管道、accept、终端输入、定时器</text>
+    <text x="70" y="292">· 来任何信号 → 立刻醒</text>
+    <text x="70" y="320">· syscall 返回 -1，errno = EINTR</text>
+    <text x="70" y="348">· 或直接进信号处理函数 → 退出</text>
+    <text x="70" y="376" font-weight="700" fill="#1f4fb8">· ps 显示：S</text>
+  </g>
+
+  <rect x="340" y="200" width="280" height="270" rx="14" fill="#fbfcff" stroke="#e4e9f2"/>
+  <rect x="340" y="200" width="280" height="34" rx="14" fill="#fff0e2"/>
+  <text x="360" y="223" font-size="12" font-weight="700" fill="#b4651b"
+        font-family="Consolas, Courier New, monospace">D · TASK_UNINTERRUPTIBLE</text>
+  <g font-size="11.5" fill="#5b6a80">
+    <text x="360" y="264">· 等：磁盘 IO、缺页换入、驱动应答</text>
+    <text x="360" y="292">· 来信号 → 只挂 pending，人不动</text>
+    <text x="360" y="320">· 硬件中断到达才被 wake_up</text>
+    <text x="360" y="348">· 退出内核前才处理信号（此时才死）</text>
+    <text x="360" y="376" font-weight="700" fill="#b4651b">· ps 显示：D</text>
+  </g>
+
+  <rect x="630" y="200" width="280" height="270" rx="14" fill="#fbfcff" stroke="#e4e9f2"/>
+  <rect x="630" y="200" width="280" height="34" rx="14" fill="#f3efff"/>
+  <text x="650" y="223" font-size="12" font-weight="700" fill="#5b3fd0"
+        font-family="Consolas, Courier New, monospace">K · TASK_KILLABLE</text>
+  <g font-size="11.5" fill="#5b6a80">
+    <text x="650" y="264">· 等：可能永久卡死的等待（NFS）</text>
+    <text x="650" y="292">· 普通信号：一律忽略</text>
+    <text x="650" y="320">· 唯独 SIGKILL 放行</text>
+    <text x="650" y="348">· S 与 D 之间的工程折中</text>
+    <text x="650" y="376" font-weight="700" fill="#5b3fd0">· ps 仍显示：D</text>
+  </g>
+
+  <!-- 底部判据 -->
+  <rect x="50" y="506" width="860" height="52" rx="12" fill="#fbfcff" stroke="#e4e9f2"/>
+  <text x="480" y="538" text-anchor="middle" font-size="12.5" fill="#3d4a5e">
+    判据不是"等多久"，而是"信号到达时，内核让不让它从等待队列里出来"
+  </text>
+</svg>

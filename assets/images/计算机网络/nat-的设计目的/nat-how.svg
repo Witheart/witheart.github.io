@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 570" width="1000" height="570" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="570" fill="#ffffff"/>
+  <text x="30" y="34" font-size="18" font-weight="bold" fill="#0f172a">收发室怎么工作：寄出去时换地址，回信时按本子送</text>
+
+  <rect x="30" y="60" width="440" height="260" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="250" y="88" font-size="14" font-weight="bold" fill="#1e40af" text-anchor="middle">寄出去的时候</text>
+
+  <rect x="60" y="104" width="380" height="56" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="250" y="126" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">笔记本寄出一封信</text>
+  <text x="250" y="147" font-size="12.5" fill="#334155" text-anchor="middle">寄件人 192.168.1.11 : 51234 → 收件方 8.8.8.8 : 53</text>
+
+  <line x1="250" y1="160" x2="250" y2="180" stroke="#334155" stroke-width="1.5" marker-end="url(#ah)"/>
+
+  <rect x="60" y="184" width="380" height="62" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="250" y="206" font-size="12.5" font-weight="bold" fill="#9a3412" text-anchor="middle">收发室把寄件人换成本楼地址</text>
+  <text x="250" y="227" font-size="12.5" fill="#334155" text-anchor="middle">100.64.1.5 : 40001 → 8.8.8.8 : 53</text>
+
+  <line x1="250" y1="246" x2="250" y2="266" stroke="#334155" stroke-width="1.5" marker-end="url(#ah)"/>
+
+  <rect x="60" y="270" width="380" height="40" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="250" y="295" font-size="12.5" fill="#334155" text-anchor="middle">对方只知道信来自 100.64.1.5</text>
+
+  <rect x="530" y="60" width="440" height="260" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="750" y="88" font-size="14" font-weight="bold" fill="#15803d" text-anchor="middle">回信的时候</text>
+
+  <rect x="560" y="104" width="380" height="56" rx="6" fill="#ffffff" stroke="#86efac" stroke-width="1.5"/>
+  <text x="750" y="126" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">回信寄到本楼地址</text>
+  <text x="750" y="147" font-size="12.5" fill="#334155" text-anchor="middle">8.8.8.8 : 53 → 100.64.1.5 : 40001</text>
+
+  <line x1="750" y1="160" x2="750" y2="180" stroke="#334155" stroke-width="1.5" marker-end="url(#ah)"/>
+
+  <rect x="560" y="184" width="380" height="62" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="750" y="206" font-size="12.5" font-weight="bold" fill="#9a3412" text-anchor="middle">收发室翻本子：编号 40001 是谁的</text>
+  <text x="750" y="227" font-size="12.5" fill="#334155" text-anchor="middle">还原成 192.168.1.11 : 51234</text>
+
+  <line x1="750" y1="246" x2="750" y2="266" stroke="#334155" stroke-width="1.5" marker-end="url(#ah)"/>
+
+  <rect x="560" y="270" width="380" height="40" rx="6" fill="#ffffff" stroke="#86efac" stroke-width="1.5"/>
+  <text x="750" y="295" font-size="12.5" fill="#334155" text-anchor="middle">信送到笔记本，笔记本毫不知情</text>
+
+  <rect x="30" y="340" width="940" height="150" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <rect x="30" y="340" width="940" height="32" rx="8" fill="#e2e8f0"/>
+  <text x="200" y="361" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">收发室的本子（会话表）</text>
+  <text x="490" y="361" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">出门时的编号</text>
+  <text x="800" y="361" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">寄给谁</text>
+  <line x1="370" y1="340" x2="370" y2="490" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="640" y1="340" x2="640" y2="490" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="30" y1="372" x2="970" y2="372" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="30" y1="410" x2="970" y2="410" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="30" y1="448" x2="970" y2="448" stroke="#94a3b8" stroke-width="1"/>
+
+  <text x="200" y="395" font-size="12.5" fill="#334155" text-anchor="middle">笔记本 51234</text>
+  <text x="505" y="395" font-size="12.5" fill="#ea580c" text-anchor="middle">40001</text>
+  <text x="805" y="395" font-size="12.5" fill="#334155" text-anchor="middle">8.8.8.8:53</text>
+
+  <text x="200" y="433" font-size="12.5" fill="#334155" text-anchor="middle">笔记本 51235</text>
+  <text x="505" y="433" font-size="12.5" fill="#ea580c" text-anchor="middle">40002</text>
+  <text x="805" y="433" font-size="12.5" fill="#334155" text-anchor="middle">1.1.1.1:443</text>
+
+  <text x="200" y="471" font-size="12.5" fill="#334155" text-anchor="middle">手机 33001</text>
+  <text x="505" y="471" font-size="12.5" fill="#ea580c" text-anchor="middle">40003</text>
+  <text x="805" y="471" font-size="12.5" fill="#334155" text-anchor="middle">8.8.8.8:53</text>
+
+  <text x="30" y="524" font-size="12.5" fill="#b45309">看第一行和第三行：笔记本和手机访问的是同一个网站，但编号不同，回信就不会送错人。</text>
+  <text x="30" y="550" font-size="12.5" fill="#64748b">本子记满或某条记录超时被划掉，正在进行的连接就断了；收发室换人（重启），本子清零，所有连接同时断。</text>
+</svg>

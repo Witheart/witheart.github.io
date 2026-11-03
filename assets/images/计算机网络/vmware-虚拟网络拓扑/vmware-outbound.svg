@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+  <defs>
+    <marker id="vo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="400" fill="#ffffff"/>
+  <text x="30" y="34" font-size="18" font-weight="bold" fill="#0f172a">虚拟机怎么上网：一路换地址，最后从你的网卡出去</text>
+
+  <text x="135" y="88" font-size="12.5" fill="#2563eb" text-anchor="middle">① 从虚拟机发出</text>
+  <text x="375" y="88" font-size="12.5" fill="#ea580c" text-anchor="middle">② 交给收发室</text>
+  <text x="615" y="88" font-size="12.5" fill="#ea580c" text-anchor="middle">③ 换成你的对外地址</text>
+  <text x="865" y="88" font-size="12.5" fill="#16a34a" text-anchor="middle">④ 出门</text>
+
+  <rect x="30" y="106" width="210" height="104" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="135" y="136" font-size="13.5" font-weight="bold" fill="#1e40af" text-anchor="middle">虚拟机</text>
+  <text x="135" y="160" font-size="12.5" fill="#334155" text-anchor="middle">192.168.78.128</text>
+  <text x="135" y="182" font-size="11.5" fill="#64748b" text-anchor="middle">URL 请求从这里发起</text>
+
+  <rect x="280" y="106" width="190" height="104" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="375" y="136" font-size="13.5" font-weight="bold" fill="#9a3412" text-anchor="middle">收发室</text>
+  <text x="375" y="158" font-size="12.5" fill="#334155" text-anchor="middle">VMware NAT</text>
+  <text x="375" y="180" font-size="11.5" fill="#ea580c" text-anchor="middle">192.168.78.2</text>
+
+  <rect x="510" y="106" width="210" height="104" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="615" y="136" font-size="13.5" font-weight="bold" fill="#1e40af" text-anchor="middle">你的物理网卡</text>
+  <text x="615" y="160" font-size="12.5" fill="#334155" text-anchor="middle">192.168.1.100</text>
+  <text x="615" y="182" font-size="11.5" fill="#64748b" text-anchor="middle">外面只看到这个地址</text>
+
+  <rect x="760" y="106" width="210" height="104" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="865" y="136" font-size="13.5" font-weight="bold" fill="#15803d" text-anchor="middle">互联网</text>
+  <text x="865" y="160" font-size="12.5" fill="#334155" text-anchor="middle">对方服务器</text>
+  <text x="865" y="182" font-size="11.5" fill="#64748b" text-anchor="middle">不知道虚拟机存在</text>
+
+  <line x1="244" y1="158" x2="274" y2="158" stroke="#334155" stroke-width="2" marker-end="url(#vo)"/>
+  <line x1="474" y1="158" x2="504" y2="158" stroke="#334155" stroke-width="2" marker-end="url(#vo)"/>
+  <line x1="724" y1="158" x2="754" y2="158" stroke="#334155" stroke-width="2" marker-end="url(#vo)"/>
+
+  <text x="30" y="256" font-size="13" fill="#0f172a">第 ① 步：虚拟机和收发室在同一个网段（192.168.78.x），所以它能直接把包交给收发室，不需要额外配置。</text>
+  <text x="30" y="282" font-size="13" fill="#0f172a">第 ② 步：收发室在登记本上记一笔「这台虚拟机用了某个编号」，然后改掉寄件地址。</text>
+  <text x="30" y="308" font-size="13" fill="#0f172a">第 ③ 步：改完之后，外面看到的就是你电脑的地址；回信也回到你电脑，再按登记本送回虚拟机。</text>
+
+  <text x="30" y="352" font-size="12.5" fill="#b45309">所以：虚拟机要上网，只要求它认识「收发室在 192.168.78.2」——也就是网卡里填好网关和 DNS。</text>
+</svg>

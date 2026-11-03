@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+  <defs>
+    <marker id="t1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="t2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <marker id="t3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="600" fill="#ffffff"/>
+  <text x="30" y="34" font-size="18" font-weight="bold" fill="#0f172a">D-Bus 上的三种交流方式</text>
+
+  <rect x="30" y="56" width="940" height="160" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="52" y="86" font-size="14" font-weight="bold" fill="#1e40af">① 方法调用：请你做一件事，然后把结果给我</text>
+  <text x="52" y="108" font-size="12" fill="#64748b">像打电话问一个问题，要等对方回答</text>
+  <rect x="72" y="126" width="150" height="60" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <text x="147" y="161" font-size="12.5" fill="#0f172a" text-anchor="middle">程序 A</text>
+  <rect x="760" y="126" width="150" height="60" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <text x="835" y="161" font-size="12.5" fill="#0f172a" text-anchor="middle">程序 B</text>
+  <line x1="226" y1="144" x2="756" y2="144" stroke="#2563eb" stroke-width="2" marker-end="url(#t1)"/>
+  <text x="490" y="138" font-size="12" fill="#2563eb" text-anchor="middle">请求（带参数）</text>
+  <line x1="756" y1="170" x2="226" y2="170" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#t2)"/>
+  <text x="490" y="190" font-size="12" fill="#64748b" text-anchor="middle">返回结果（或报错）</text>
+
+  <rect x="30" y="232" width="940" height="160" rx="10" fill="#fffbf5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="52" y="262" font-size="14" font-weight="bold" fill="#9a3412">② 属性：读一个值，或者改一个值</text>
+  <text x="52" y="284" font-size="12" fill="#64748b">像一个可以读写的登记表，单项操作，最常用</text>
+  <rect x="72" y="302" width="150" height="60" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <text x="147" y="337" font-size="12.5" fill="#0f172a" text-anchor="middle">程序 A</text>
+  <rect x="760" y="302" width="150" height="60" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <text x="835" y="337" font-size="12.5" fill="#0f172a" text-anchor="middle">程序 B</text>
+  <line x1="226" y1="320" x2="756" y2="320" stroke="#ea580c" stroke-width="2" marker-end="url(#t1)"/>
+  <text x="490" y="314" font-size="12" fill="#ea580c" text-anchor="middle">读取 CurrentHostState</text>
+  <line x1="756" y1="346" x2="226" y2="346" stroke="#ea580c" stroke-width="2" marker-end="url(#t1)"/>
+  <text x="490" y="366" font-size="12" fill="#ea580c" text-anchor="middle">写入 RequestedHostTransition（请求它变成某个状态）</text>
+
+  <rect x="30" y="408" width="940" height="160" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="52" y="438" font-size="14" font-weight="bold" fill="#15803d">③ 信号：我变了，通知所有关心这件事的人</text>
+  <text x="52" y="460" font-size="12" fill="#64748b">像广播，不等回复，也不需要知道谁在听</text>
+  <rect x="72" y="478" width="170" height="64" rx="6" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="157" y="504" font-size="12.5" fill="#0f172a" text-anchor="middle">程序 B</text>
+  <text x="157" y="526" font-size="11.5" fill="#15803d" text-anchor="middle">状态发生变化</text>
+  <rect x="560" y="474" width="120" height="44" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <text x="620" y="501" font-size="12" fill="#0f172a" text-anchor="middle">订阅者 1</text>
+  <rect x="700" y="474" width="120" height="44" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <text x="760" y="501" font-size="12" fill="#0f172a" text-anchor="middle">订阅者 2</text>
+  <rect x="840" y="474" width="120" height="44" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <text x="900" y="501" font-size="12" fill="#0f172a" text-anchor="middle">订阅者 3</text>
+  <line x1="246" y1="510" x2="556" y2="496" stroke="#16a34a" stroke-width="1.5" marker-end="url(#t3)"/>
+  <line x1="246" y1="510" x2="696" y2="496" stroke="#16a34a" stroke-width="1.5" marker-end="url(#t3)"/>
+  <line x1="246" y1="510" x2="836" y2="496" stroke="#16a34a" stroke-width="1.5" marker-end="url(#t3)"/>
+  <text x="500" y="552" font-size="11.5" fill="#15803d" text-anchor="middle">一条信号可以同时送到多个订阅者，发送方不需要知道有谁</text>
+</svg>

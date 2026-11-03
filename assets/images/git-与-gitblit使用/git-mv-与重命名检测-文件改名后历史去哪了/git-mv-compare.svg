@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="1000" height="580" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+  <rect x="0" y="0" width="1000" height="580" fill="#ffffff"/>
+  <text x="30" y="34" font-size="18" font-weight="bold" fill="#0f172a">同样是移动文件，两种做法在 git 眼里的区别</text>
+
+  <rect x="20" y="60" width="470" height="440" rx="10" fill="#fffbf5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="255" y="90" font-size="14" font-weight="bold" fill="#9a3412" text-anchor="middle">做法一：手动移动，没告诉 git</text>
+
+  <rect x="50" y="110" width="410" height="46" rx="6" fill="#1e293b"/>
+  <text x="66" y="139" font-size="12.5" fill="#e2e8f0" font-family="Consolas, monospace">$ mv old.md new.md</text>
+
+  <text x="50" y="182" font-size="12.5" font-weight="bold" fill="#0f172a">此时 git status 会看到两条记录：</text>
+
+  <rect x="50" y="194" width="410" height="92" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="66" y="220" font-size="12" fill="#dc2626" font-family="Consolas, monospace">deleted:    old.md</text>
+  <text x="66" y="244" font-size="12" fill="#b45309" font-family="Consolas, monospace">Untracked files:</text>
+  <text x="66" y="266" font-size="12" fill="#b45309" font-family="Consolas, monospace">        new.md</text>
+
+  <text x="50" y="318" font-size="12.5" font-weight="bold" fill="#0f172a">必须再补一条命令，否则提交时新文件根本没被包含：</text>
+
+  <rect x="50" y="330" width="410" height="46" rx="6" fill="#1e293b"/>
+  <text x="66" y="359" font-size="12.5" fill="#e2e8f0" font-family="Consolas, monospace">$ git add -A</text>
+
+  <text x="50" y="406" font-size="12" fill="#9a3412">漏掉这一步的后果：提交里只有「删除」，</text>
+  <text x="50" y="428" font-size="12" fill="#9a3412">新文件根本没进仓库，历史也就断在这里。</text>
+  <text x="50" y="462" font-size="12" fill="#64748b">两次操作、两个容易忘的环节 = 出错的概率翻倍。</text>
+
+  <rect x="510" y="60" width="470" height="440" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="745" y="90" font-size="14" font-weight="bold" fill="#15803d" text-anchor="middle">做法二：一条 git mv 搞定</text>
+
+  <rect x="540" y="110" width="410" height="46" rx="6" fill="#1e293b"/>
+  <text x="556" y="139" font-size="12.5" fill="#e2e8f0" font-family="Consolas, monospace">$ git mv old.md new.md</text>
+
+  <text x="540" y="182" font-size="12.5" font-weight="bold" fill="#0f172a">工作区和暂存区同时更新，status 只有一条：</text>
+
+  <rect x="540" y="194" width="410" height="92" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="556" y="220" font-size="12" fill="#16a34a" font-family="Consolas, monospace">renamed:    old.md -&gt; new.md</text>
+  <text x="556" y="244" font-size="11.5" fill="#64748b" font-family="Consolas, monospace">（顶部还有一行 Changes to be committed）</text>
+
+  <text x="540" y="318" font-size="12.5" font-weight="bold" fill="#0f172a">直接提交即可，不需要额外 add：</text>
+
+  <rect x="540" y="330" width="410" height="46" rx="6" fill="#1e293b"/>
+  <text x="556" y="359" font-size="12.5" fill="#e2e8f0" font-family="Consolas, monospace">$ git commit -m "docs: 重命名笔记"</text>
+
+  <text x="540" y="406" font-size="12" fill="#15803d">一次操作，删除与新增原子完成，</text>
+  <text x="540" y="428" font-size="12" fill="#15803d">不会出现「删了但没加」的中间状态。</text>
+  <text x="540" y="462" font-size="12" fill="#64748b">目标目录不存在会报错、目标已存在会拒绝覆盖，</text>
+  <text x="540" y="482" font-size="12" fill="#64748b">相当于自带一道防误操作检查。</text>
+
+  <text x="30" y="536" font-size="12.5" fill="#0f172a">注意：两种做法都<tspan font-weight="bold">不会</tspan>让 git 记住「这是一次重命名」——它只存快照，重命名是事后按内容相似度算出来的（见下一张图）。</text>
+  <text x="30" y="560" font-size="12.5" fill="#64748b">git mv 的价值在于流程正确、少一步不出错，而不是「给历史打标签」。</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 800" width="960" height="800"
+     font-family="Microsoft YaHei, PingFang SC, system-ui, sans-serif">
+  <defs>
+    <marker id="gm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7c5cff"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="798" rx="16" fill="#ffffff" stroke="#e4e9f2"/>
+  <text x="36" y="34" font-size="16" font-weight="700" fill="#1b2432">bget 醒来后为什么必须 goto 重新扫描</text>
+
+  <g transform="translate(0,50)">
+    <!-- 表头 -->
+    <rect x="20" y="8" width="300" height="46" rx="11" fill="#2f6fed"/>
+    <text x="170" y="37" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">进程 A · 正持有块 3</text>
+    <rect x="330" y="8" width="300" height="46" rx="11" fill="#e8833a"/>
+    <text x="480" y="37" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">进程 B · 想要块 3</text>
+    <rect x="640" y="8" width="300" height="46" rx="11" fill="#7c5cff"/>
+    <text x="790" y="37" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">进程 C · 想要块 4</text>
+
+    <line x1="170" y1="54" x2="170" y2="640" stroke="#c9d4e6" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <line x1="480" y1="54" x2="480" y2="640" stroke="#e0d4c6" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <line x1="790" y1="54" x2="790" y2="640" stroke="#d8ccff" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+    <!-- A 占住块 3 -->
+    <rect x="20" y="76" width="300" height="28" rx="8" fill="#eaf1ff" stroke="#c4d8ff"/>
+    <text x="32" y="95" font-size="11.5" font-family="Consolas, Courier New, monospace" fill="#1f4fb8">bget(3) 命中 → 标 B_BUSY</text>
+
+    <!-- B 来要块 3 -->
+    <rect x="330" y="126" width="300" height="28" rx="8" fill="#fff3e8" stroke="#f7d6b5"/>
+    <text x="342" y="145" font-size="11.5" font-family="Consolas, Courier New, monospace" fill="#a35b17">bget(3)：找到了，但 B_BUSY</text>
+    <rect x="330" y="170" width="300" height="28" rx="8" fill="#fff3e8" stroke="#f7d6b5"/>
+    <text x="342" y="189" font-size="11.5" font-family="Consolas, Courier New, monospace" fill="#a35b17">sleep(b)：睡下，等它空出来</text>
+
+    <!-- C 来要块 4 -->
+    <rect x="640" y="214" width="300" height="28" rx="8" fill="#f3efff" stroke="#d8ccff"/>
+    <text x="652" y="233" font-size="11.5" font-family="Consolas, Courier New, monospace" fill="#5b3fd0">bget(4)：未命中，架子已满</text>
+    <rect x="640" y="258" width="300" height="28" rx="8" fill="#f3efff" stroke="#d8ccff"/>
+    <text x="652" y="277" font-size="11.5" font-family="Consolas, Courier New, monospace" fill="#5b3fd0">从表尾挑到块 3 → 也 B_BUSY</text>
+    <rect x="640" y="302" width="300" height="28" rx="8" fill="#f3efff" stroke="#d8ccff"/>
+    <text x="652" y="321" font-size="11.5" font-family="Consolas, Courier New, monospace" fill="#5b3fd0">sleep(b)：只能陪着一起睡</text>
+
+    <!-- A 释放并唤醒 -->
+    <rect x="20" y="346" width="300" height="28" rx="8" fill="#eaf1ff" stroke="#c4d8ff"/>
+    <text x="32" y="365" font-size="11.5" font-family="Consolas, Courier New, monospace" fill="#1f4fb8">brelse(b)：清 B_BUSY，插表头</text>
+
+    <line x1="170" y1="392" x2="782" y2="392" stroke="#7c5cff" stroke-width="2" marker-end="url(#gm)"/>
+    <circle cx="480" cy="392" r="4" fill="#7c5cff"/>
+    <text x="300" y="384" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5b3fd0"
+          font-family="Consolas, Courier New, monospace">wakeup(b)</text>
+    <rect x="176" y="398" width="248" height="20" fill="#ffffff" opacity="0.92"/>
+    <text x="300" y="412" text-anchor="middle" font-size="11" fill="#8a97ab">B、C 同被唤醒，谁先抢到锁不一定</text>
+
+    <!-- C 抢到 -->
+    <rect x="640" y="428" width="300" height="28" rx="8" fill="#f3efff" stroke="#d8ccff"/>
+    <text x="652" y="447" font-size="11.5" font-family="Consolas, Courier New, monospace" fill="#5b3fd0">C 抢到锁：这个 buf 正合我意</text>
+    <rect x="640" y="472" width="300" height="28" rx="8" fill="#f3efff" stroke="#d8ccff"/>
+    <text x="652" y="491" font-size="11.5" font-family="Consolas, Courier New, monospace" fill="#5b3fd0">改造成块 4，标 B_BUSY 走人</text>
+
+    <!-- B 的错误与正解 -->
+    <rect x="330" y="516" width="300" height="28" rx="8" fill="#fdecea" stroke="#f3c9c4"/>
+    <text x="342" y="535" font-size="11.5" font-family="Consolas, Courier New, monospace" fill="#c0392b">若直接拿走 → 里面是块 4！</text>
+    <rect x="330" y="560" width="300" height="28" rx="8" fill="#eafaf3" stroke="#bfe6d6"/>
+    <text x="342" y="579" font-size="11.5" font-family="Consolas, Courier New, monospace" fill="#128a6b">正解：goto 重新扫描整个表</text>
+    <rect x="330" y="604" width="300" height="28" rx="8" fill="#eafaf3" stroke="#bfe6d6"/>
+    <text x="342" y="623" font-size="11.5" font-family="Consolas, Courier New, monospace" fill="#128a6b">块 3 已被换走 → 重新走淘汰流程</text>
+  </g>
+
+  <rect x="50" y="716" width="860" height="44" rx="12" fill="#fbfcff" stroke="#e4e9f2"/>
+  <text x="480" y="744" text-anchor="middle" font-size="12" fill="#3d4a5e">
+    被唤醒 ≠ 条件满足：醒来第一件事永远是重新检查，这就是 bget 外层套 for(;;) 的原因
+  </text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+  <defs>
+    <marker id="rd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="rd2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="640" fill="#ffffff"/>
+  <text x="30" y="34" font-size="18" font-weight="bold" fill="#0f172a">重命名不是被「记录」的，而是被「算」出来的</text>
+
+  <rect x="60" y="80" width="300" height="64" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="210" y="107" font-size="13.5" font-weight="bold" fill="#0f172a" text-anchor="middle">提交 A</text>
+  <text x="210" y="129" font-size="11.5" fill="#64748b" text-anchor="middle">快照：old/path.md 存在</text>
+
+  <rect x="640" y="80" width="300" height="64" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="790" y="107" font-size="13.5" font-weight="bold" fill="#0f172a" text-anchor="middle">提交 B</text>
+  <text x="790" y="129" font-size="11.5" fill="#64748b" text-anchor="middle">快照：old/path.md 消失，new/path.md 出现</text>
+
+  <line x1="364" y1="112" x2="636" y2="112" stroke="#334155" stroke-width="2" marker-end="url(#rd)"/>
+  <text x="500" y="104" font-size="12" fill="#334155" text-anchor="middle">中间发生了文件移动</text>
+
+  <rect x="60" y="180" width="300" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="210" y="214" font-size="12.5" fill="#334155" text-anchor="middle" font-family="Consolas, monospace">old/path.md</text>
+  <rect x="640" y="180" width="300" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="790" y="214" font-size="12.5" fill="#334155" text-anchor="middle" font-family="Consolas, monospace">new/path.md</text>
+
+  <path d="M364,208 C460,208 570,208 636,208" fill="none" stroke="#ea580c" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#rd2)"/>
+  <text x="500" y="196" font-size="11.5" fill="#ea580c" text-anchor="middle">内容相似度 92%</text>
+
+  <rect x="270" y="262" width="460" height="86" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="500" y="288" font-size="12.5" font-weight="bold" fill="#9a3412" text-anchor="middle">git 在对比 A 和 B 时做一件事：配对</text>
+  <text x="500" y="310" font-size="12" fill="#334155" text-anchor="middle">把 A 里「被删除的文件」和 B 里「新增的文件」按内容比对</text>
+  <text x="500" y="332" font-size="12" fill="#334155" text-anchor="middle">相似度 ≥ 阈值（默认 50%）就判定为同一个文件 → 显示为 renamed</text>
+
+  <rect x="30" y="378" width="460" height="180" rx="10" fill="#fffbf5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="52" y="406" font-size="13" font-weight="bold" fill="#9a3412">只看新路径（默认行为）</text>
+  <rect x="52" y="418" width="416" height="40" rx="6" fill="#1e293b"/>
+  <text x="66" y="444" font-size="12" fill="#e2e8f0" font-family="Consolas, monospace">git log -- new/path.md</text>
+  <text x="52" y="482" font-size="12" fill="#334155">结果：只列出提交 B 及之后的记录</text>
+  <text x="52" y="506" font-size="12" fill="#dc2626">历史看起来「从 B 才开始」，像是断了</text>
+  <text x="52" y="534" font-size="11.5" fill="#64748b">这正是很多人以为「历史丢了」的真实原因</text>
+
+  <rect x="510" y="378" width="460" height="180" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="532" y="406" font-size="13" font-weight="bold" fill="#15803d">加上 --follow（跨重命名追溯）</text>
+  <rect x="532" y="418" width="416" height="40" rx="6" fill="#1e293b"/>
+  <text x="546" y="444" font-size="12" fill="#e2e8f0" font-family="Consolas, monospace">git log --follow -- new/path.md</text>
+  <text x="532" y="482" font-size="12" fill="#334155">结果：提交 B → 提交 A，一路追到文件诞生</text>
+  <text x="532" y="506" font-size="12" fill="#16a34a">完整的修改历史回来了</text>
+  <text x="532" y="534" font-size="11.5" fill="#64748b">限制：只能用于单个文件，不能对目录使用</text>
+
+  <text x="30" y="598" font-size="12.5" fill="#0f172a">所以：git 从来没有「记住重命名」这件事，它只保存每次提交的完整快照；</text>
+  <text x="30" y="622" font-size="12.5" fill="#64748b">重命名是查看历史时按内容相似度临时推断出来的——这也是为什么「内容改动太大」会被算成两次独立操作。</text>
+</svg>

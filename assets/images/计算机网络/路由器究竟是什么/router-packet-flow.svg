@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 930" width="1000" height="930" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="arrd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="930" fill="#ffffff"/>
+  <text x="24" y="34" font-size="18" font-weight="bold" fill="#0f172a">一个包进入路由器后的处理流程（Linux netfilter 视角）</text>
+
+  <rect x="270" y="64" width="460" height="58" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="500" y="99" font-size="14" fill="#0f172a" text-anchor="middle">网卡收帧</text>
+
+  <rect x="270" y="154" width="460" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="500" y="189" font-size="13.5" fill="#1e40af" text-anchor="middle">① 校验帧、脱掉二层头，得到 IP 包</text>
+
+  <rect x="270" y="244" width="460" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="500" y="279" font-size="13.5" fill="#1e40af" text-anchor="middle">② PREROUTING：目的地址转换（DNAT）· 入口 ACL</text>
+
+  <rect x="270" y="334" width="460" height="66" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="500" y="362" font-size="14" font-weight="bold" fill="#9a3412" text-anchor="middle">③ 路由决策：查 FIB，判断目的地址是谁</text>
+  <text x="500" y="384" font-size="12.5" fill="#ea580c" text-anchor="middle">发给自己？还是继续转发？</text>
+
+  <rect x="790" y="326" width="190" height="82" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="885" y="350" font-size="12.5" font-weight="bold" fill="#0f172a" text-anchor="middle">是 → 交给本机</text>
+  <text x="885" y="371" font-size="12" fill="#64748b" text-anchor="middle">INPUT → SSH / DNS /</text>
+  <text x="885" y="390" font-size="12" fill="#64748b" text-anchor="middle">DHCP / Web 管理界面</text>
+  <line x1="734" y1="367" x2="784" y2="367" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrd)"/>
+
+  <rect x="270" y="454" width="460" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="500" y="489" font-size="13.5" fill="#1e40af" text-anchor="middle">④ FORWARD：状态防火墙（conntrack）· 转发 ACL</text>
+
+  <rect x="270" y="544" width="460" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="500" y="570" font-size="13.5" fill="#1e40af" text-anchor="middle">⑤ TTL 减 1</text>
+  <text x="500" y="590" font-size="12" fill="#b45309" text-anchor="middle">减到 0 → 丢弃并回 ICMP Time Exceeded</text>
+
+  <rect x="270" y="634" width="460" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="500" y="669" font-size="13.5" fill="#1e40af" text-anchor="middle">⑥ POSTROUTING：源地址转换（SNAT / MASQUERADE）</text>
+
+  <rect x="270" y="724" width="460" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="500" y="759" font-size="13.5" fill="#1e40af" text-anchor="middle">⑦ 查邻居表 ARP / ND → 重封装二层帧</text>
+
+  <rect x="270" y="814" width="460" height="58" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="500" y="849" font-size="13.5" fill="#15803d" text-anchor="middle">⑧ 排队 + QoS 调度 → 从出接口发出</text>
+
+  <line x1="500" y1="122" x2="500" y2="148" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="500" y1="212" x2="500" y2="238" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="500" y1="302" x2="500" y2="328" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="500" y1="400" x2="500" y2="448" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="512" y="428" font-size="12" fill="#334155">不是自己 → 进入转发路径</text>
+  <line x1="500" y1="512" x2="500" y2="538" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="500" y1="602" x2="500" y2="628" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="500" y1="692" x2="500" y2="718" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="500" y1="782" x2="500" y2="808" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <text x="30" y="478" font-size="12" fill="#64748b">数据面</text>
+  <text x="30" y="500" font-size="12" fill="#64748b">逐包执行</text>
+  <text x="24" y="900" font-size="12.5" fill="#64748b">②③⑥ 是 netfilter 的钩子位置：家用路由器、企业软路由、云端 VPC 网关基本都按这个顺序处理</text>
+</svg>

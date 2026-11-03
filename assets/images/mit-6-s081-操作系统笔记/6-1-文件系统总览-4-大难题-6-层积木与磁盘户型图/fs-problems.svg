@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470"
+     font-family="Microsoft YaHei, PingFang SC, system-ui, sans-serif">
+  <defs>
+    <marker id="fp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7c5cff"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="468" rx="16" fill="#ffffff" stroke="#e4e9f2"/>
+  <text x="36" y="46" font-size="17" font-weight="700" fill="#1b2432">四个难题，分别由哪一层兜住</text>
+
+  <!-- 行 1 -->
+  <rect x="50" y="100" width="310" height="60" rx="12" fill="#fbfcff" stroke="#e4e9f2"/>
+  <text x="70" y="126" font-size="13" font-weight="700" fill="#1b2432">① 记账难题（数据结构）</text>
+  <text x="70" y="146" font-size="11.5" fill="#657489">哪几个方格拼成《三体.txt》？</text>
+  <line x1="368" y1="130" x2="548" y2="130" stroke="#7c5cff" stroke-width="1.6" marker-end="url(#fp)"/>
+  <rect x="560" y="100" width="350" height="60" rx="12" fill="#eaf1ff" stroke="#c4d8ff"/>
+  <text x="580" y="126" font-size="12.5" font-weight="700" fill="#1f4fb8">i 节点 + 空闲位图 + 目录层</text>
+  <text x="580" y="146" font-size="11.5" fill="#5b6a80">档案袋记占用，位图记空闲，目录记名字</text>
+
+  <!-- 行 2 -->
+  <rect x="50" y="180" width="310" height="60" rx="12" fill="#fbfcff" stroke="#e4e9f2"/>
+  <text x="70" y="206" font-size="13" font-weight="700" fill="#1b2432">② 防拔插头（崩溃恢复）</text>
+  <text x="70" y="226" font-size="11.5" fill="#657489">写到一半断电，文件不能残缺</text>
+  <line x1="368" y1="210" x2="548" y2="210" stroke="#7c5cff" stroke-width="1.6" marker-end="url(#fp)"/>
+  <rect x="560" y="180" width="350" height="60" rx="12" fill="#f3efff" stroke="#cdbcf7"/>
+  <text x="580" y="206" font-size="12.5" font-weight="700" fill="#5b3fd0">日志 / 事务层</text>
+  <text x="580" y="226" font-size="11.5" fill="#5b6a80">打包装成事务：要么全写完，要么当没发生</text>
+
+  <!-- 行 3 -->
+  <rect x="50" y="260" width="310" height="60" rx="12" fill="#fbfcff" stroke="#e4e9f2"/>
+  <text x="70" y="286" font-size="13" font-weight="700" fill="#1b2432">③ 防打架（并发控制）</text>
+  <text x="70" y="306" font-size="11.5" fill="#657489">多个程序同时读写同一块</text>
+  <line x1="368" y1="290" x2="548" y2="290" stroke="#7c5cff" stroke-width="1.6" marker-end="url(#fp)"/>
+  <rect x="560" y="260" width="350" height="60" rx="12" fill="#fff3e8" stroke="#f7d6b5"/>
+  <text x="580" y="286" font-size="12.5" font-weight="700" fill="#b4651b">块缓冲层里的锁（sleeplock）</text>
+  <text x="580" y="306" font-size="11.5" fill="#5b6a80">同一时间只有一个线程能动这个块</text>
+
+  <!-- 行 4 -->
+  <rect x="50" y="340" width="310" height="60" rx="12" fill="#fbfcff" stroke="#e4e9f2"/>
+  <text x="70" y="366" font-size="13" font-weight="700" fill="#1b2432">④ 嫌磁盘太慢（缓存）</text>
+  <text x="70" y="386" font-size="11.5" fill="#657489">磁盘比内存慢成千上万倍</text>
+  <line x1="368" y1="370" x2="548" y2="370" stroke="#7c5cff" stroke-width="1.6" marker-end="url(#fp)"/>
+  <rect x="560" y="340" width="350" height="60" rx="12" fill="#e6f7f1" stroke="#a9dcc9"/>
+  <text x="580" y="366" font-size="12.5" font-weight="700" fill="#128a6b">块缓冲层里的缓存（bcache）</text>
+  <text x="580" y="386" font-size="11.5" fill="#5b6a80">常用块留在内存的"小推车"里，少跑腿</text>
+
+  <text x="480" y="440" text-anchor="middle" font-size="12" fill="#8a97ab">
+    四块硬骨头，分别落在第 1、2、3、4 层上 —— 这些层就是第 2 节的 6 层积木
+  </text>
+</svg>

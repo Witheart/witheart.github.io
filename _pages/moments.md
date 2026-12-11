@@ -2,6 +2,7 @@
 title: "足迹"
 permalink: /moments/
 layout: single
+classes: wide
 author_profile: true
 ---
 

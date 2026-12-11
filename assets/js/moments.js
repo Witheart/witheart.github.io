@@ -128,15 +128,26 @@
       toolbarEl.hidden = false;
     }
 
+    function syncTagActiveState() {
+      if (!tagFiltersEl) return;
+      var chips = tagFiltersEl.querySelectorAll('.moments-chip');
+      for (var i = 0; i < chips.length; i++) {
+        var isCur = (chips[i].getAttribute('data-tag') || 'ALL') === activeTag;
+        chips[i].classList.toggle('is-active', isCur);
+        chips[i].setAttribute('aria-pressed', isCur ? 'true' : 'false');
+      }
+    }
+
     function renderTagButtons() {
       if (!tagFiltersEl) return;
       if (tags.length === 0) {
         tagFiltersEl.innerHTML = '';
         return;
       }
-      var html = '<button type="button" class="moments-chip' + (activeTag === 'ALL' ? ' is-active' : '') + '" data-tag="ALL">全部 <span class="chip-count">' + allItems.length + '</span></button>';
+      var html = '<button type="button" class="moments-chip' + (activeTag === 'ALL' ? ' is-active' : '') + '" data-tag="ALL" aria-pressed="' + (activeTag === 'ALL' ? 'true' : 'false') + '">全部 <span class="chip-count">' + allItems.length + '</span></button>';
       tags.forEach(function (tag) {
-        html += '<button type="button" class="moments-chip' + (activeTag === tag ? ' is-active' : '') + '" data-tag="' + escapeHtml(tag) + '">' + escapeHtml(tag) + ' <span class="chip-count">' + tagCount[tag] + '</span></button>';
+        var on = activeTag === tag;
+        html += '<button type="button" class="moments-chip' + (on ? ' is-active' : '') + '" data-tag="' + escapeHtml(tag) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + escapeHtml(tag) + ' <span class="chip-count">' + tagCount[tag] + '</span></button>';
       });
       tagFiltersEl.innerHTML = html;
     }
@@ -161,7 +172,7 @@
         if (!btn) return;
         activeTag = btn.getAttribute('data-tag') || 'ALL';
         shownCount = PAGE_SIZE;
-        renderTagButtons();
+        syncTagActiveState();
         renderFeed();
       });
     }
@@ -199,12 +210,16 @@
           var fullSrc = joinBase(baseUrl, img.src);
           var alt = escapeHtml(img.caption || item.title || '照片');
           var styleAttr = '';
+          var dimAttrs = '';
+          if (img.w && img.h) {
+            dimAttrs = ' width="' + img.w + '" height="' + img.h + '"';
+          }
           if (imgs.length === 1 && img.w && img.h) {
             styleAttr = ' style="aspect-ratio:' + img.w + '/' + img.h + '"';
           }
           return (
             '<button type="button" class="moment-photo-tile" data-moment-id="' + escapeHtml(item.id) + '" data-photo-idx="' + idx + '" aria-label="查看大图 ' + (idx + 1) + '/' + imgs.length + '"' + styleAttr + '>' +
-              '<img src="' + escapeHtml(thumbSrc) + '" data-full="' + escapeHtml(fullSrc) + '" alt="' + alt + '" loading="lazy" decoding="async">' +
+              '<img src="' + escapeHtml(thumbSrc) + '" data-full="' + escapeHtml(fullSrc) + '" alt="' + alt + '"' + dimAttrs + ' loading="lazy" decoding="async">' +
             '</button>'
           );
         }).join('');
@@ -310,6 +325,7 @@
 
     var curItem = null;
     var curIdx = 0;
+    var loadSeq = 0;
 
     function preloadImg(url) {
       if (!url) return;
@@ -321,9 +337,25 @@
       if (!curItem || !curItem.images || !curItem.images.length) return;
       var imgs = curItem.images;
       var img = imgs[curIdx];
+      var thumbUrl = joinBase(baseUrl, img.thumb || img.src);
       var fullUrl = joinBase(baseUrl, img.src);
-      lbImg.src = fullUrl;
+      var seq = ++loadSeq;
+
+      // 先即时展示已缓存的缩略图，避免高清图下载期间出现黑屏空白
       lbImg.alt = img.caption || curItem.title || '';
+      if (thumbUrl && thumbUrl !== fullUrl) {
+        lbImg.src = thumbUrl;
+        var hi = new Image();
+        hi.onload = function () {
+          if (seq === loadSeq && lb.classList.contains('open')) {
+            lbImg.src = fullUrl;
+          }
+        };
+        hi.src = fullUrl;
+      } else {
+        lbImg.src = fullUrl;
+      }
+
       lbCounter.textContent = (curIdx + 1) + ' / ' + imgs.length;
 
       var cap = img.caption || curItem.text || curItem.title || '';
@@ -384,7 +416,7 @@
         if (t) {
           activeTag = (activeTag === t) ? 'ALL' : t;
           shownCount = PAGE_SIZE;
-          renderTagButtons();
+          syncTagActiveState();
           renderFeed();
           if (toolbarEl) toolbarEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         }

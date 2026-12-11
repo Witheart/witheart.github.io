@@ -32,4 +32,4 @@ author_profile: true
     baseUrl: {{ '' | relative_url | jsonify }}
   };
 </script>
-<script src="{{ '/assets/js/moments.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/moments.js' | relative_url }}?v=2"></script>

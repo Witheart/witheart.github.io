@@ -1,5 +1,5 @@
 ---
-title: "相册"
+title: "足迹"
 permalink: /moments/
 layout: single
 author_profile: true

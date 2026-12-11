@@ -1,12 +1,104 @@
 {
-  "generatedAt": "2026-12-11T03:31:46.777Z",
-  "totalMoments": 1,
-  "totalPhotos": 0,
+  "generatedAt": "2026-12-11T07:23:43.803Z",
+  "totalMoments": 4,
+  "totalPhotos": 8,
   "items": [
     {
-      "id": "2026-12-11-318ae8",
-      "date": "2026-12-11 11:30",
-      "text": "博客相册上线啦，以后用来记录生活碎片、旅途光影和当下的心情。",
+      "id": "2026-12-11-3012bf",
+      "date": "2026-12-11 15:30",
+      "text": "挑了几张山海与雪山的例图，测试一下四宫格排版和灯箱切图效果。\n\n点开任意一张可以看高清大图，支持键盘左右键和手机滑动切换，以后有新旅拍直接往本地 `moments/` 目录丢图同步就行。",
+      "images": [
+        {
+          "src": "/assets/images/moments/2026-12-11-3012bf/01.webp",
+          "thumb": "/assets/images/moments/2026-12-11-3012bf/01_thumb.webp",
+          "w": 1600,
+          "h": 1200,
+          "caption": "穿过林间就能望见一整片蓝色的海与远山"
+        },
+        {
+          "src": "/assets/images/moments/2026-12-11-3012bf/02.webp",
+          "thumb": "/assets/images/moments/2026-12-11-3012bf/02_thumb.webp",
+          "w": 1600,
+          "h": 1200,
+          "caption": "退潮后的礁石海岸，风很轻"
+        },
+        {
+          "src": "/assets/images/moments/2026-12-11-3012bf/03.webp",
+          "thumb": "/assets/images/moments/2026-12-11-3012bf/03_thumb.webp",
+          "w": 1600,
+          "h": 1200,
+          "caption": "海雾慢慢漫过对面小岛，像加了一层胶片滤镜"
+        },
+        {
+          "src": "/assets/images/moments/2026-12-11-3012bf/04.webp",
+          "thumb": "/assets/images/moments/2026-12-11-3012bf/04_thumb.webp",
+          "w": 1600,
+          "h": 1200,
+          "caption": "晴空下的雪山群峰，云刚好停在山脊上"
+        }
+      ],
+      "location": "山海之间（示例动态）",
+      "tags": [
+        "旅游",
+        "风景"
+      ]
+    },
+    {
+      "id": "2026-11-28-57e4da",
+      "date": "2026-11-28 15:10",
+      "text": "周末找了个靠窗的位置，点一杯热拿铁，晒晒太阳发会儿呆。顺便测试一下**单张竖图**自适应原比例的展示效果。",
+      "images": [
+        {
+          "src": "/assets/images/moments/2026-11-28-57e4da/01.webp",
+          "thumb": "/assets/images/moments/2026-11-28-57e4da/01_thumb.webp",
+          "w": 864,
+          "h": 1152,
+          "caption": "下午三点的树影刚好落在笔记本上"
+        }
+      ],
+      "location": "街角咖啡馆（示例动态）",
+      "tags": [
+        "生活",
+        "随拍"
+      ]
+    },
+    {
+      "id": "2026-10-15-5f8d4d",
+      "date": "2026-10-15 17:45",
+      "text": "秋天的水乡节奏很慢，从午后沿着河岸一路走到天色微蓝、灯笼亮起，顺手测试一下**三列网格**的视觉效果。",
+      "images": [
+        {
+          "src": "/assets/images/moments/2026-10-15-5f8d4d/01.webp",
+          "thumb": "/assets/images/moments/2026-10-15-5f8d4d/01_thumb.webp",
+          "w": 1152,
+          "h": 864,
+          "caption": "午后石拱桥与河岸边的银杏倒影"
+        },
+        {
+          "src": "/assets/images/moments/2026-10-15-5f8d4d/02.webp",
+          "thumb": "/assets/images/moments/2026-10-15-5f8d4d/02_thumb.webp",
+          "w": 1152,
+          "h": 864,
+          "caption": "逆光里的红枫与古寺飞檐"
+        },
+        {
+          "src": "/assets/images/moments/2026-10-15-5f8d4d/03.webp",
+          "thumb": "/assets/images/moments/2026-10-15-5f8d4d/03_thumb.webp",
+          "w": 1152,
+          "h": 864,
+          "caption": "蓝调时刻刚亮起暖灯的青石板老巷"
+        }
+      ],
+      "location": "江南古镇（示例动态）",
+      "tags": [
+        "旅游",
+        "秋日"
+      ]
+    },
+    {
+      "id": "2026-10-01-d35dc9",
+      "date": "2026-10-01 10:00",
+      "text": "博客「足迹」上线啦，以后用来记录生活碎片、旅途光影和当下的心情。",
       "images": [],
       "tags": [
         "生活"

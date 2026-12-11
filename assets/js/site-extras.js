@@ -43,6 +43,7 @@
     document.addEventListener('click', function (e) {
       var t = e.target;
       if (t && t.tagName === 'IMG' && t.closest && t.closest('.page__content')) {
+        if (t.closest('.moments-page')) return;
         var src = t.src;
         if (src) {
           e.preventDefault();

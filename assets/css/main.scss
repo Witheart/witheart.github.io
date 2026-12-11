@@ -620,3 +620,580 @@ pre.highlight .clipboard-copy-button { color: #57606a; }
 
 // 深色模式下适配
 [data-theme="dark"] .record-player .song-title { color: #8b949e; }
+
+// ===== 光影时光 / 朋友圈时光轴相册 =====
+.moments-page {
+  max-width: 780px;
+  margin-top: 0.4em;
+}
+
+.moments-hero {
+  margin-bottom: 1.2em;
+}
+
+.moments-subtitle {
+  margin: 0 0 0.55em;
+  color: #57606a;
+  font-size: 0.95em;
+}
+
+.moments-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4em 0.6em;
+  font-size: 0.84em;
+  color: #6e7781;
+
+  strong {
+    color: #24292f;
+    font-weight: 600;
+  }
+}
+
+.moments-stat-dot {
+  opacity: 0.5;
+}
+
+.moments-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7em;
+  margin-bottom: 1.5em;
+  padding-bottom: 0.9em;
+  border-bottom: 1px solid #eaecef;
+}
+
+.moments-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45em;
+}
+
+.moments-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  padding: 0.28em 0.78em;
+  border: 1px solid #d0d7de;
+  border-radius: 999px;
+  background: transparent;
+  color: #57606a;
+  font-size: 0.78em;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: all 0.15s ease;
+
+  .chip-count {
+    opacity: 0.65;
+    font-size: 0.9em;
+  }
+
+  &:hover {
+    border-color: #00adb5;
+    color: #008891;
+  }
+
+  &.is-active {
+    background: #00adb5;
+    border-color: #00adb5;
+    color: #fff;
+
+    .chip-count { opacity: 0.9; }
+  }
+}
+
+.moments-year-select {
+  padding: 0.28em 0.7em;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  background: #fff;
+  color: #24292f;
+  font-size: 0.78em;
+  cursor: pointer;
+}
+
+.moments-year-divider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin: 1.4em 0 0.85em;
+
+  span {
+    font-size: 0.85em;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #57606a;
+    padding: 0.15em 0.65em;
+    border-radius: 999px;
+    background: #f3f4f6;
+  }
+
+  &::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    margin-left: 0.75em;
+    background: #eaecef;
+  }
+}
+
+.moments-feed {
+  position: relative;
+}
+
+.moment-card {
+  display: flex;
+  gap: 1em;
+  padding-bottom: 1.6em;
+  position: relative;
+
+  &:last-child {
+    padding-bottom: 0.4em;
+  }
+}
+
+.moment-rail {
+  position: relative;
+  flex: 0 0 18px;
+  display: flex;
+  justify-content: center;
+  padding-top: 12px;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 22px;
+    bottom: -16px;
+    left: 50%;
+    width: 2px;
+    transform: translateX(-50%);
+    background: #eaecef;
+  }
+}
+
+.moment-card:last-child .moment-rail::before {
+  display: none;
+}
+
+.moment-dot {
+  position: relative;
+  z-index: 1;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #00adb5;
+  box-shadow: 0 0 0 4px rgba(0, 173, 181, 0.15);
+}
+
+.moment-main {
+  flex: 1;
+  min-width: 0;
+  padding: 1em 1.15em;
+  border: 1px solid #eaecef;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    border-color: #d0d7de;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+  }
+}
+
+.moment-header {
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+  margin-bottom: 0.7em;
+}
+
+.moments-page .moment-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #e1e4e8;
+  box-shadow: none;
+  cursor: default;
+  flex-shrink: 0;
+}
+
+.moment-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.moment-author {
+  font-size: 0.9em;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #24292f;
+}
+
+.moment-date {
+  font-size: 0.75em;
+  color: #6e7781;
+  margin-top: 0.1em;
+}
+
+.moment-tags {
+  margin-left: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.35em;
+}
+
+.moment-tag {
+  border: none;
+  background: rgba(0, 173, 181, 0.1);
+  color: #008891;
+  border-radius: 999px;
+  padding: 0.15em 0.6em;
+  font-size: 0.72em;
+  cursor: pointer;
+  transition: background 0.15s ease;
+
+  &:hover {
+    background: rgba(0, 173, 181, 0.2);
+  }
+}
+
+.moment-title {
+  margin: 0 0 0.45em;
+  font-size: 1.02em;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.moment-text {
+  font-size: 0.92em;
+  line-height: 1.72;
+  color: #24292f;
+  margin-bottom: 0.75em;
+
+  p {
+    margin: 0 0 0.5em;
+    &:last-child { margin-bottom: 0; }
+  }
+}
+
+// 朋友圈智能网格：1图自适应 / 2图双列 / 4图2x2 / 3·5·6·7·8·9图三列
+.moment-grid {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 0.7em;
+
+  &.grid-1 {
+    display: inline-grid;
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 460px;
+
+    .moment-photo-tile {
+      max-height: 440px;
+      aspect-ratio: auto;
+    }
+  }
+
+  &.grid-2,
+  &.grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 460px;
+  }
+
+  &.grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 560px;
+  }
+}
+
+.moment-photo-tile {
+  position: relative;
+  display: block;
+  padding: 0;
+  margin: 0;
+  border: none;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f3f4f6;
+  aspect-ratio: 1 / 1;
+  cursor: zoom-in;
+
+  img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    transition: transform 0.28s ease;
+  }
+
+  &:hover img {
+    transform: scale(1.04);
+  }
+}
+
+.moment-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8em;
+  margin-top: 0.35em;
+  font-size: 0.76em;
+  color: #6e7781;
+}
+
+.moment-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  color: #57606a;
+
+  i {
+    color: #00adb5;
+    font-size: 0.92em;
+  }
+}
+
+.moments-empty {
+  padding: 2.2em 1.4em;
+  text-align: center;
+  border: 1px dashed #d0d7de;
+  border-radius: 12px;
+  color: #57606a;
+  font-size: 0.9em;
+}
+
+.moments-more-wrap {
+  text-align: center;
+  margin-top: 1.2em;
+}
+
+.moments-more-btn {
+  padding: 0.55em 1.5em;
+  border: 1px solid #d0d7de;
+  border-radius: 999px;
+  background: transparent;
+  color: #24292f;
+  font-size: 0.85em;
+  cursor: pointer;
+  transition: all 0.15s ease;
+
+  &:hover {
+    border-color: #00adb5;
+    color: #008891;
+  }
+}
+
+// 专属多图灯箱
+#moments-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 3500;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(10, 12, 16, 0.92);
+  backdrop-filter: blur(6px);
+  user-select: none;
+
+  &.open {
+    display: flex;
+  }
+
+  .mlb-topbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.9em 1.2em;
+    z-index: 3;
+    pointer-events: none;
+  }
+
+  .mlb-counter {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 0.85em;
+    background: rgba(255, 255, 255, 0.12);
+    padding: 0.25em 0.75em;
+    border-radius: 999px;
+  }
+
+  .mlb-close {
+    pointer-events: auto;
+    width: 2.1em;
+    height: 2.1em;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.14);
+    color: #fff;
+    font-size: 1.5em;
+    line-height: 1;
+    cursor: pointer;
+    transition: background 0.15s ease;
+
+    &:hover { background: rgba(255, 255, 255, 0.28); }
+  }
+
+  .mlb-stage {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3.5em 4em 5.2em;
+    box-sizing: border-box;
+    cursor: zoom-out;
+
+    img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 6px;
+      box-shadow: 0 12px 48px rgba(0, 0, 0, 0.65);
+      cursor: default;
+    }
+  }
+
+  .mlb-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.14);
+    color: #fff;
+    font-size: 1.1em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.15s ease;
+
+    &:hover { background: rgba(255, 255, 255, 0.28); }
+  }
+  .mlb-prev { left: 1em; }
+  .mlb-next { right: 1em; }
+
+  .mlb-caption-bar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 0.9em 1.5em 1.15em;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.72));
+    text-align: center;
+    color: #f3f4f6;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .mlb-caption {
+    max-width: 720px;
+    margin: 0 auto 0.25em;
+    font-size: 0.9em;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .mlb-submeta {
+    font-size: 0.76em;
+    color: rgba(255, 255, 255, 0.68);
+  }
+}
+
+// 移动端适配
+@media (max-width: 600px) {
+  .moment-card { gap: 0; }
+  .moment-rail { display: none; }
+  .moment-main { padding: 0.85em 0.95em; }
+  .moment-grid.grid-1,
+  .moment-grid.grid-2,
+  .moment-grid.grid-3,
+  .moment-grid.grid-4 { max-width: 100%; }
+
+  #moments-lightbox {
+    .mlb-stage { padding: 3.2em 0.6em 4.8em; }
+    .mlb-nav { width: 36px; height: 36px; font-size: 0.95em; }
+    .mlb-prev { left: 0.4em; }
+    .mlb-next { right: 0.4em; }
+  }
+}
+
+// 深色模式适配
+[data-theme="dark"] {
+  .moments-subtitle { color: #8b949e; }
+  .moments-stats { color: #8b949e; strong { color: #eaeaea; } }
+  .moments-toolbar { border-bottom-color: #3f4552; }
+
+  .moments-chip {
+    border-color: #3f4552;
+    color: #c9d1d9;
+
+    &:hover { border-color: #8cd2d5; color: #8cd2d5; }
+    &.is-active { background: #00adb5; border-color: #00adb5; color: #fff; }
+  }
+
+  .moments-year-select {
+    background: #1e222a;
+    border-color: #3f4552;
+    color: #eaeaea;
+  }
+
+  .moments-year-divider {
+    span { background: #1e222a; color: #c9d1d9; }
+    &::after { background: #3f4552; }
+  }
+
+  .moment-rail::before { background: #3f4552; }
+
+  .moment-main {
+    background: #1e222a;
+    border-color: #3f4552;
+    box-shadow: none;
+
+    &:hover { border-color: #545d6e; }
+  }
+
+  .moments-page .moment-avatar { border-color: #3f4552; }
+  .moment-author { color: #eaeaea; }
+  .moment-date, .moment-footer { color: #8b949e; }
+  .moment-location { color: #9aa4b2; i { color: #8cd2d5; } }
+  .moment-text { color: #eaeaea; }
+
+  .moment-tag {
+    background: rgba(140, 210, 213, 0.14);
+    color: #8cd2d5;
+    &:hover { background: rgba(140, 210, 213, 0.24); }
+  }
+
+  .moment-photo-tile { background: #2b303b; }
+
+  .moments-empty {
+    border-color: #3f4552;
+    color: #8b949e;
+  }
+
+  .moments-more-btn {
+    border-color: #3f4552;
+    color: #eaeaea;
+    &:hover { border-color: #8cd2d5; color: #8cd2d5; }
+  }
+}

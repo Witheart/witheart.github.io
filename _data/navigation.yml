@@ -5,6 +5,8 @@ main:
     url: /posts/
   - title: "分类"
     url: /categories/
+  - title: "相册"
+    url: /moments/
   - title: "笔耕日历"
     url: /activity/
   - title: "关于"

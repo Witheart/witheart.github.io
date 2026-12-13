@@ -727,7 +727,9 @@
   position: fixed;
   inset: 0;
   z-index: 999;
-  background: rgba(0, 0, 0, 0.55);
+  background: rgba(0, 0, 0, 0.62);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -736,12 +738,21 @@
 .ms-modal {
   width: 100%;
   max-width: 520px;
-  background: var(--ms-bg);
-  color: var(--ms-text);
-  border: 1px solid var(--ms-border);
+  background: var(--ms-bg, #ffffff);
+  color: var(--ms-text, #24292f);
+  border: 1px solid var(--ms-border, #d8dee4);
   border-radius: 14px;
   overflow: hidden;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+[data-theme="dark"] .ms-modal {
+  background: #1e222a;
+  color: #eaeaea;
+  border-color: #3f4552;
+}
+.ms-token-masked {
+  -webkit-text-security: disc;
+  text-security: disc;
 }
 .ms-modal-head {
   display: flex;

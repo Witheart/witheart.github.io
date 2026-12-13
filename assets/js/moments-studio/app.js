@@ -1093,11 +1093,10 @@ document.addEventListener('DOMContentLoaded', () => {
     if (e.target === els.modal) closeSettingsModal();
   });
   els.toggleTokenVis.addEventListener('click', () => {
-    const isPwd = els.cfgToken.type === 'password';
-    els.cfgToken.type = isPwd ? 'text' : 'password';
-    els.toggleTokenVis.innerHTML = isPwd
-      ? '<i class="fas fa-eye-slash" aria-hidden="true"></i>'
-      : '<i class="fas fa-eye" aria-hidden="true"></i>';
+    const isMasked = els.cfgToken.classList.toggle('ms-token-masked');
+    els.toggleTokenVis.innerHTML = isMasked
+      ? '<i class="fas fa-eye" aria-hidden="true"></i>'
+      : '<i class="fas fa-eye-slash" aria-hidden="true"></i>';
   });
   els.testConnBtn.addEventListener('click', async () => {
     showModalMsg(true, '正在测试连接…');

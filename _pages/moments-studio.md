@@ -11,7 +11,7 @@ share: false
 related: false
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/moments-studio.css' | relative_url }}?v=1">
+<link rel="stylesheet" href="{{ '/assets/css/moments-studio.css' | relative_url }}?v=2">
 
 <div class="ms-studio" id="ms-studio" data-mobile-tab="editor">
   <!-- 顶部吸顶工作栏 -->
@@ -110,7 +110,7 @@ related: false
           </div>
           <div class="ms-field">
             <label for="ms-location">地点（可选）</label>
-            <input type="text" id="ms-location" list="ms-location-suggestions" placeholder="例如：深圳 · 深圳湾公园">
+            <input type="text" id="ms-location" list="ms-location-suggestions" placeholder="例如：深圳 · 深圳湾公园" autocomplete="off">
             <datalist id="ms-location-suggestions"></datalist>
           </div>
         </div>
@@ -120,7 +120,7 @@ related: false
           <label for="ms-tag-input">标签</label>
           <div class="ms-tag-box" id="ms-tag-box">
             <div class="ms-selected-tags" id="ms-selected-tags"></div>
-            <input type="text" id="ms-tag-input" placeholder="输入标签按回车添加，或点下方历史标签">
+            <input type="text" id="ms-tag-input" placeholder="输入标签按回车添加，或点下方历史标签" autocomplete="off">
           </div>
           <div class="ms-suggested-tags" id="ms-suggested-tags"></div>
         </div>
@@ -130,7 +130,7 @@ related: false
           <summary>更多选项（可选标题）</summary>
           <div class="ms-field" style="margin-top:0.65em">
             <label for="ms-title">标题（不填则像朋友圈一样直接展示正文）</label>
-            <input type="text" id="ms-title" placeholder="例如：川西四日游记">
+            <input type="text" id="ms-title" placeholder="例如：川西四日游记" autocomplete="off">
           </div>
         </details>
 
@@ -168,58 +168,58 @@ related: false
       </div>
     </section>
   </div>
-</div>
 
-<!-- GitHub 设置弹窗 -->
-<div class="ms-modal-backdrop" id="ms-settings-modal" hidden>
-  <div class="ms-modal" role="dialog" aria-modal="true" aria-labelledby="ms-modal-title">
-    <div class="ms-modal-head">
-      <h2 id="ms-modal-title">GitHub 发布配置</h2>
-      <button type="button" class="ms-icon-btn" id="ms-modal-close" aria-label="关闭">&times;</button>
-    </div>
-    <div class="ms-modal-body">
-      <div class="ms-field">
-        <label for="ms-cfg-token">Fine-grained Personal Access Token</label>
-        <div class="ms-token-input-wrap">
-          <input type="password" id="ms-cfg-token" placeholder="github_pat_..." autocomplete="off">
-          <button type="button" class="ms-icon-btn" id="ms-toggle-token-vis" aria-label="显示或隐藏 Token">
-            <i class="fas fa-eye" aria-hidden="true"></i>
-          </button>
+  <!-- GitHub 设置弹窗（置于 .ms-studio 内继承主题变量与表单样式） -->
+  <div class="ms-modal-backdrop" id="ms-settings-modal" hidden>
+      <div class="ms-modal" role="dialog" aria-modal="true" aria-labelledby="ms-modal-title">
+        <div class="ms-modal-head">
+          <h2 id="ms-modal-title">GitHub 发布配置</h2>
+          <button type="button" class="ms-icon-btn" id="ms-modal-close" aria-label="关闭">&times;</button>
         </div>
-        <p class="ms-field-help">Token 仅保存在你当前设备的浏览器本地，不会上传到任何第三方服务器。</p>
-      </div>
+        <div class="ms-modal-body">
+          <div class="ms-field">
+            <label for="ms-cfg-token">Fine-grained Personal Access Token</label>
+            <div class="ms-token-input-wrap">
+              <input type="text" id="ms-cfg-token" class="ms-token-masked" name="gh_pat_token" placeholder="github_pat_..." autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true">
+              <button type="button" class="ms-icon-btn" id="ms-toggle-token-vis" aria-label="显示或隐藏 Token">
+                <i class="fas fa-eye" aria-hidden="true"></i>
+              </button>
+            </div>
+            <p class="ms-field-help">Token 仅保存在你当前设备的浏览器本地，不会上传到任何第三方服务器。</p>
+          </div>
 
-      <div class="ms-field-row ms-field-row-3">
-        <div class="ms-field">
-          <label for="ms-cfg-owner">Owner</label>
-          <input type="text" id="ms-cfg-owner" value="Witheart">
-        </div>
-        <div class="ms-field">
-          <label for="ms-cfg-repo">Repo</label>
-          <input type="text" id="ms-cfg-repo" value="witheart.github.io">
-        </div>
-        <div class="ms-field">
-          <label for="ms-cfg-branch">Branch</label>
-          <input type="text" id="ms-cfg-branch" value="master">
-        </div>
-      </div>
+          <div class="ms-field-row ms-field-row-3">
+            <div class="ms-field">
+              <label for="ms-cfg-owner">Owner</label>
+              <input type="text" id="ms-cfg-owner" value="Witheart" autocomplete="off">
+            </div>
+            <div class="ms-field">
+              <label for="ms-cfg-repo">Repo</label>
+              <input type="text" id="ms-cfg-repo" value="witheart.github.io" autocomplete="off">
+            </div>
+            <div class="ms-field">
+              <label for="ms-cfg-branch">Branch</label>
+              <input type="text" id="ms-cfg-branch" value="master" autocomplete="off">
+            </div>
+          </div>
 
-      <details class="ms-token-guide">
-        <summary>如何获取仅授权本仓库的安全 Token？（3 步）</summary>
-        <ol>
-          <li>打开 GitHub 右上角头像 → <strong>Settings</strong> → 左侧最底 <strong>Developer settings</strong> → <strong>Personal access tokens</strong> → <strong>Fine-grained tokens</strong> → <strong>Generate new token</strong>。</li>
-          <li><strong>Repository access</strong> 选择 <em>Only select repositories</em>，只勾选 <code>Witheart/witheart.github.io</code>。</li>
-          <li>展开 <strong>Repository permissions</strong>，仅将 <strong>Contents</strong> 设为 <em>Read and write</em>，点击生成并粘贴到上方即可。</li>
-        </ol>
-      </details>
+          <details class="ms-token-guide">
+            <summary>如何获取仅授权本仓库的安全 Token？（3 步）</summary>
+            <ol>
+              <li>打开 GitHub 右上角头像 → <strong>Settings</strong> → 左侧最底 <strong>Developer settings</strong> → <strong>Personal access tokens</strong> → <strong>Fine-grained tokens</strong> → <strong>Generate new token</strong>。</li>
+              <li><strong>Repository access</strong> 选择 <em>Only select repositories</em>，只勾选 <code>Witheart/witheart.github.io</code>。</li>
+              <li>展开 <strong>Repository permissions</strong>，仅将 <strong>Contents</strong> 设为 <em>Read and write</em>，点击生成并粘贴到上方即可。</li>
+            </ol>
+          </details>
 
-      <div class="ms-modal-msg" id="ms-modal-msg" hidden></div>
-    </div>
-    <div class="ms-modal-foot">
-      <button type="button" class="ms-btn ms-btn-danger-ghost" id="ms-clear-token-btn">清除本机 Token</button>
-      <div class="ms-modal-foot-right">
-        <button type="button" class="ms-btn ms-btn-ghost" id="ms-test-conn-btn">测试连接</button>
-        <button type="button" class="ms-btn ms-btn-primary" id="ms-save-cfg-btn">保存并同步</button>
+          <div class="ms-modal-msg" id="ms-modal-msg" hidden></div>
+        </div>
+        <div class="ms-modal-foot">
+          <button type="button" class="ms-btn ms-btn-danger-ghost" id="ms-clear-token-btn">清除本机 Token</button>
+          <div class="ms-modal-foot-right">
+            <button type="button" class="ms-btn ms-btn-ghost" id="ms-test-conn-btn">测试连接</button>
+            <button type="button" class="ms-btn ms-btn-primary" id="ms-save-cfg-btn">保存并同步</button>
+          </div>
       </div>
     </div>
   </div>
@@ -236,4 +236,4 @@ related: false
   };
 </script>
 <script src="{{ '/assets/js/moments-renderer.js' | relative_url }}?v=1"></script>
-<script type="module" src="{{ '/assets/js/moments-studio/app.js' | relative_url }}?v=1"></script>
+<script type="module" src="{{ '/assets/js/moments-studio/app.js' | relative_url }}?v=2"></script>

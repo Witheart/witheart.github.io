@@ -210,6 +210,7 @@ document.addEventListener('DOMContentLoaded', () => {
     draftsMap: new Map(),
     blobsMap: new Map(),
     blobUrls: new Map(), // localBlobId -> { fullUrl, thumbUrl }
+    recentPublishedUrls: new Map(), // '/assets/images/moments/...' -> local objectURL (防刚发布1分钟内短暂裂图)
     editor: createEmptyEditorState(),
     previewFilter: 'all',
     isPublishing: false,
@@ -245,6 +246,17 @@ document.addEventListener('DOMContentLoaded', () => {
           caption: img.caption || ''
         };
       }
+      if (img && img.src) {
+        const localFull = state.recentPublishedUrls.get(img.src);
+        const localThumb = state.recentPublishedUrls.get(img.thumb || img.src);
+        if (localFull || localThumb) {
+          return {
+            ...img,
+            src: localFull || img.src,
+            thumb: localThumb || localFull || img.thumb || img.src
+          };
+        }
+      }
       return img;
     });
   }
@@ -267,9 +279,17 @@ document.addEventListener('DOMContentLoaded', () => {
   // ---- 横幅与进度提示 ----
   function showBanner(type, htmlContent) {
     els.banner.className = `ms-banner is-${type}`;
-    els.banner.innerHTML = htmlContent;
+    els.banner.innerHTML =
+      htmlContent +
+      '<button type="button" class="ms-icon-btn ms-banner-close" aria-label="关闭提示" title="关闭">&times;</button>';
     els.banner.hidden = false;
   }
+
+  els.banner.addEventListener('click', (e) => {
+    if (e.target.closest('.ms-banner-close')) {
+      hideBanner();
+    }
+  });
 
   function hideBanner() {
     els.banner.hidden = true;
@@ -733,6 +753,16 @@ document.addEventListener('DOMContentLoaded', () => {
         onProgress: ({ message, percent }) => setProgress(true, message, percent)
       });
 
+      // 在当前会话临时保留刚上传图片的本地 URL，避免 GitHub Pages 部署完成的 1 分钟内预览图短暂裂开
+      for (const up of plan.uploads) {
+        if (up && up.path && up.blob) {
+          const publicPath = up.path.startsWith('/') ? up.path : '/' + up.path;
+          const prevUrl = state.recentPublishedUrls.get(publicPath);
+          if (prevUrl) URL.revokeObjectURL(prevUrl);
+          state.recentPublishedUrls.set(publicPath, URL.createObjectURL(up.blob));
+        }
+      }
+
       // 成功后清空已发布草稿并更新线上基线
       await clearAllDrafts();
       state.draftsMap.clear();
@@ -1007,7 +1037,13 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
+  // 点击 Emoji 面板内部（含切换分类 Tab、选表情）阻止冒泡，防止触发 document 的关闭监听
+  els.emojiPanel.addEventListener('click', (e) => {
+    e.stopPropagation();
+  });
+
   els.emojiTabs.addEventListener('click', (e) => {
+    e.stopPropagation();
     const tab = e.target.closest('[data-emoji-group]');
     if (!tab) return;
     activeEmojiGroup = tab.getAttribute('data-emoji-group');
@@ -1015,6 +1051,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   els.emojiGrid.addEventListener('click', (e) => {
+    e.stopPropagation();
     const btn = e.target.closest('[data-emoji]');
     if (!btn) return;
     const emoji = btn.getAttribute('data-emoji');
@@ -1032,7 +1069,11 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   document.addEventListener('click', (e) => {
-    if (!els.emojiPanel.hidden && !els.emojiPanel.contains(e.target) && e.target !== els.emojiBtn) {
+    if (
+      !els.emojiPanel.hidden &&
+      !els.emojiPanel.contains(e.target) &&
+      !e.target.closest('#ms-emoji-btn')
+    ) {
       closeEmojiPanel();
     }
   });

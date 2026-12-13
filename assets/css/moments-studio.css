@@ -33,22 +33,29 @@
   display: none !important;
 }
 
-/* 顶栏 */
-.ms-topbar {
+/* 吸顶工作栏 + 进度条 + 横幅容器（始终吸附顶部，不随页面滚动消失） */
+.ms-sticky-header {
   position: sticky;
   top: 0;
-  z-index: 30;
+  z-index: 40;
+  margin-bottom: 1em;
+  padding-top: 0.25em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55em;
+}
+
+.ms-topbar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 0.65em;
   padding: 0.65em 0.9em;
-  margin-bottom: 1em;
   background: var(--ms-bg);
   border: 1px solid var(--ms-border);
   border-radius: var(--ms-radius);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
 }
 
 .ms-topbar-left,
@@ -182,37 +189,37 @@
   background: var(--ms-green);
 }
 
-/* 横幅与进度条 */
+/* 横幅与进度条（位于吸顶容器内，不随页面滚动） */
 .ms-banner {
-  padding: 0.7em 0.95em;
+  padding: 0.65em 0.9em;
   border-radius: 10px;
-  margin-bottom: 0.9em;
-  font-size: 0.88em;
+  font-size: 0.86em;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 0.6em;
   border: 1px solid var(--ms-border);
-  background: var(--ms-surface);
+  background: var(--ms-bg);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
 }
 .ms-banner.is-success {
-  border-color: rgba(26, 127, 55, 0.4);
-  background: rgba(26, 127, 55, 0.08);
+  border-color: rgba(26, 127, 55, 0.5);
+  background: color-mix(in srgb, var(--ms-bg) 88%, #1a7f37);
   color: var(--ms-green);
 }
 .ms-banner.is-error {
-  border-color: rgba(207, 34, 46, 0.45);
-  background: rgba(207, 34, 46, 0.08);
+  border-color: rgba(207, 34, 46, 0.55);
+  background: color-mix(in srgb, var(--ms-bg) 88%, #cf222e);
   color: var(--ms-danger);
 }
 .ms-banner.is-info {
-  border-color: rgba(0, 173, 181, 0.4);
-  background: rgba(0, 173, 181, 0.08);
+  border-color: rgba(0, 173, 181, 0.5);
+  background: color-mix(in srgb, var(--ms-bg) 90%, #00adb5);
 }
 .ms-banner-actions {
   display: flex;
-  gap: 0.55em;
+  gap: 0.5em;
   align-items: center;
   flex-wrap: wrap;
 }
@@ -220,9 +227,9 @@
 .ms-progress-wrap {
   padding: 0.65em 0.9em;
   border-radius: 10px;
-  border: 1px solid var(--ms-border);
+  border: 1px solid var(--ms-accent);
   background: var(--ms-bg);
-  margin-bottom: 0.9em;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
 }
 .ms-progress-meta {
   display: flex;
@@ -284,24 +291,46 @@
 
 .ms-editor-pane {
   position: sticky;
-  top: 4.5em;
+  top: 4.9em;
+  max-height: calc(100vh - 5.6em);
+  display: flex;
+  flex-direction: column;
 }
 
 .ms-card {
   background: var(--ms-bg);
   border: 1px solid var(--ms-border);
   border-radius: var(--ms-radius);
-  padding: 1.05em 1.1em;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  max-height: 100%;
+  overflow: hidden;
 }
 
 .ms-editor-head {
+  flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 0.5em;
-  margin-bottom: 0.85em;
-  padding-bottom: 0.6em;
+  padding: 0.85em 1.1em 0.65em;
   border-bottom: 1px solid var(--ms-border);
+}
+
+.ms-editor-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0.9em 1.1em 0.4em;
+}
+
+.ms-editor-footer {
+  flex-shrink: 0;
+  padding: 0.75em 1.1em 0.9em;
+  border-top: 1px solid var(--ms-border);
+  background: var(--ms-bg);
 }
 .ms-mode-label {
   font-weight: 700;
@@ -893,6 +922,16 @@
   }
   .ms-editor-pane {
     position: static;
+    max-height: none;
+    display: block;
+  }
+  .ms-card {
+    max-height: none;
+    overflow: visible;
+  }
+  .ms-editor-scroll {
+    overflow: visible;
+    overscroll-behavior: auto;
   }
   .ms-studio[data-mobile-tab="editor"] .ms-preview-pane {
     display: none;

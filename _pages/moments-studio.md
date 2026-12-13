@@ -11,44 +11,46 @@ share: false
 related: false
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/moments-studio.css' | relative_url }}?v=3">
+<link rel="stylesheet" href="{{ '/assets/css/moments-studio.css' | relative_url }}?v=4">
 
 <div class="ms-studio" id="ms-studio" data-mobile-tab="editor">
-  <!-- 顶部吸顶工作栏 -->
-  <header class="ms-topbar">
-    <div class="ms-topbar-left">
-      <a class="ms-back-link" href="{{ '/moments/' | relative_url }}" title="返回公开足迹页">
-        <i class="fas fa-arrow-left" aria-hidden="true"></i>
-        <span>足迹</span>
-      </a>
-      <span class="ms-sync-pill" id="ms-sync-status">加载中…</span>
-      <button type="button" class="ms-icon-btn" id="ms-refresh-btn" title="从 GitHub 刷新最新线上动态" aria-label="刷新线上动态">
-        <i class="fas fa-sync-alt" aria-hidden="true"></i>
-      </button>
+  <!-- 吸顶工作栏 + 进度条 + 状态横幅（不随页面滚动消失） -->
+  <div class="ms-sticky-header" id="ms-sticky-header">
+    <header class="ms-topbar">
+      <div class="ms-topbar-left">
+        <a class="ms-back-link" href="{{ '/moments/' | relative_url }}" title="返回公开足迹页">
+          <i class="fas fa-arrow-left" aria-hidden="true"></i>
+          <span>足迹</span>
+        </a>
+        <span class="ms-sync-pill" id="ms-sync-status">加载中…</span>
+        <button type="button" class="ms-icon-btn" id="ms-refresh-btn" title="从 GitHub 刷新最新线上动态" aria-label="刷新线上动态">
+          <i class="fas fa-sync-alt" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="ms-topbar-right">
+        <button type="button" class="ms-btn ms-btn-ghost" id="ms-settings-btn">
+          <span class="ms-dot" id="ms-token-dot"></span>
+          <span>GitHub 设置</span>
+        </button>
+        <button type="button" class="ms-btn ms-btn-primary" id="ms-publish-all-btn" disabled>
+          <i class="fas fa-cloud-upload-alt" aria-hidden="true"></i>
+          <span id="ms-publish-all-label">发布全部变更</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="ms-progress-wrap" id="ms-progress-wrap" hidden>
+      <div class="ms-progress-meta">
+        <span id="ms-progress-text">准备发布…</span>
+        <span id="ms-progress-pct">0%</span>
+      </div>
+      <div class="ms-progress-track">
+        <div class="ms-progress-bar" id="ms-progress-bar" style="width:0%"></div>
+      </div>
     </div>
 
-    <div class="ms-topbar-right">
-      <button type="button" class="ms-btn ms-btn-ghost" id="ms-settings-btn">
-        <span class="ms-dot" id="ms-token-dot"></span>
-        <span>GitHub 设置</span>
-      </button>
-      <button type="button" class="ms-btn ms-btn-primary" id="ms-publish-all-btn" disabled>
-        <i class="fas fa-cloud-upload-alt" aria-hidden="true"></i>
-        <span id="ms-publish-all-label">发布全部变更</span>
-      </button>
-    </div>
-  </header>
-
-  <!-- 进度条 / 状态横幅 -->
-  <div class="ms-banner" id="ms-banner" hidden></div>
-  <div class="ms-progress-wrap" id="ms-progress-wrap" hidden>
-    <div class="ms-progress-meta">
-      <span id="ms-progress-text">准备发布…</span>
-      <span id="ms-progress-pct">0%</span>
-    </div>
-    <div class="ms-progress-track">
-      <div class="ms-progress-bar" id="ms-progress-bar" style="width:0%"></div>
-    </div>
+    <div class="ms-banner" id="ms-banner" hidden></div>
   </div>
 
   <!-- 移动端双 Tab -->
@@ -71,6 +73,7 @@ related: false
           <button type="button" class="ms-link-btn" id="ms-cancel-edit-btn" hidden>取消编辑，回到新建</button>
         </div>
 
+        <div class="ms-editor-scroll">
         <!-- 正文与轻量 Markdown 工具条 -->
         <div class="ms-field">
           <div class="ms-field-head">
@@ -141,19 +144,22 @@ related: false
             <input type="text" id="ms-title" placeholder="例如：川西四日游记" autocomplete="off">
           </div>
         </details>
-
-        <!-- 底部提交操作 -->
-        <div class="ms-editor-actions">
-          <button type="button" class="ms-btn ms-btn-secondary" id="ms-stage-btn">
-            <i class="fas fa-inbox" aria-hidden="true"></i> 暂存到待发布
-          </button>
-          <button type="button" class="ms-btn ms-btn-primary" id="ms-stage-publish-btn">
-            <i class="fas fa-paper-plane" aria-hidden="true"></i> 暂存并立即发布
-          </button>
         </div>
-        <div class="ms-editor-foot-tip">
-          <i class="fas fa-shield-alt" aria-hidden="true"></i>
-          草稿保存在当前浏览器本地（刷新不丢）；可连续暂存多条，再统一打包成 1 次提交以节省构建时间。
+
+        <!-- 底部提交操作（固定在左侧卡片底部，始终可见可点） -->
+        <div class="ms-editor-footer">
+          <div class="ms-editor-actions">
+            <button type="button" class="ms-btn ms-btn-secondary" id="ms-stage-btn">
+              <i class="fas fa-inbox" aria-hidden="true"></i> 暂存到待发布
+            </button>
+            <button type="button" class="ms-btn ms-btn-primary" id="ms-stage-publish-btn">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i> 暂存并立即发布
+            </button>
+          </div>
+          <div class="ms-editor-foot-tip">
+            <i class="fas fa-shield-alt" aria-hidden="true"></i>
+            草稿保存在当前浏览器本地（刷新不丢）；可连续暂存多条，再统一打包成 1 次提交以节省构建时间。
+          </div>
         </div>
       </div>
     </section>
@@ -175,6 +181,7 @@ related: false
         <div class="moments-feed" id="ms-preview-feed" aria-live="polite"></div>
       </div>
     </section>
+
   </div>
 
   <!-- GitHub 设置弹窗（置于 .ms-studio 内继承主题变量与表单样式） -->
@@ -230,6 +237,7 @@ related: false
           </div>
       </div>
     </div>
+
   </div>
 </div>
 
@@ -244,4 +252,4 @@ related: false
   };
 </script>
 <script src="{{ '/assets/js/moments-renderer.js' | relative_url }}?v=1"></script>
-<script type="module" src="{{ '/assets/js/moments-studio/app.js' | relative_url }}?v=4"></script>
+<script type="module" src="{{ '/assets/js/moments-studio/app.js' | relative_url }}?v=5"></script>

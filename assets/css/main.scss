@@ -637,6 +637,34 @@ pre.highlight .clipboard-copy-button { color: #57606a; }
   margin-bottom: 1.2em;
 }
 
+.moments-hero-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8em;
+}
+
+.moments-studio-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  color: #8b949e;
+  opacity: 0.45;
+  text-decoration: none !important;
+  transition: opacity 0.15s ease, color 0.15s ease, background 0.15s ease;
+  flex-shrink: 0;
+
+  &:hover,
+  &:focus-visible {
+    opacity: 1;
+    color: #00adb5;
+    background: rgba(0, 173, 181, 0.1);
+  }
+}
+
 .moments-subtitle {
   margin: 0 0 0.55em;
   color: #57606a;
@@ -1202,5 +1230,11 @@ pre.highlight .clipboard-copy-button { color: #57606a; }
     border-color: #3f4552;
     color: #eaeaea;
     &:hover { border-color: #8cd2d5; color: #8cd2d5; }
+  }
+
+  .moments-studio-link {
+    color: #8b949e;
+    &:hover,
+    &:focus-visible { color: #8cd2d5; background: rgba(140, 210, 213, 0.14); }
   }
 }

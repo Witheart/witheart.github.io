@@ -8,7 +8,12 @@ author_profile: true
 
 <div class="moments-page">
   <div class="moments-hero">
-    <p class="moments-subtitle">记录生活碎片、旅途光影与当下的心情。</p>
+    <div class="moments-hero-top">
+      <p class="moments-subtitle">记录生活碎片、旅途光影与当下的心情。</p>
+      <a class="moments-studio-link" href="{{ '/moments-studio/' | relative_url }}" title="打开足迹工作台" aria-label="打开足迹工作台">
+        <i class="fas fa-pen-nib" aria-hidden="true"></i>
+      </a>
+    </div>
     <div class="moments-stats" id="moments-stats"></div>
   </div>
 
@@ -32,4 +37,5 @@ author_profile: true
     baseUrl: {{ '' | relative_url | jsonify }}
   };
 </script>
-<script src="{{ '/assets/js/moments.js' | relative_url }}?v=2"></script>
+<script src="{{ '/assets/js/moments-renderer.js' | relative_url }}?v=1"></script>
+<script src="{{ '/assets/js/moments.js' | relative_url }}?v=3"></script>

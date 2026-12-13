@@ -1,61 +1,11 @@
 // 光影时光 / 朋友圈时光轴页面逻辑 + 专属多图灯箱
 (function () {
   var PAGE_SIZE = 15;
-
-  function escapeHtml(str) {
-    return String(str || '')
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;')
-      .replace(/'/g, '&#39;');
-  }
-
-  // 安全渲染简单 Markdown（加粗、斜体、行内代码、链接、段落换行）
-  function renderText(raw) {
-    if (!raw) return '';
-    var text = escapeHtml(String(raw).trim());
-    // 链接 [text](https://...)
-    text = text.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, function (_, label, url) {
-      return '<a href="' + url + '" target="_blank" rel="noopener noreferrer">' + label + '</a>';
-    });
-    // 行内代码 `code`
-    text = text.replace(/`([^`]+)`/g, '<code>$1</code>');
-    // 加粗 **text**
-    text = text.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
-    // 斜体 *text*
-    text = text.replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<em>$2</em>');
-    // 段落与换行
-    var paragraphs = text.split(/\n{2,}/);
-    return paragraphs.map(function (p) {
-      return '<p>' + p.replace(/\n/g, '<br>') + '</p>';
-    }).join('');
-  }
-
-  function joinBase(baseUrl, path) {
-    if (!path) return '';
-    if (/^https?:\/\//i.test(path)) return path;
-    var b = (baseUrl || '').replace(/\/+$/, '');
-    var p = path.charAt(0) === '/' ? path : '/' + path;
-    return b + p;
-  }
-
-  function formatDateDisplay(dateStr) {
-    if (!dateStr) return '';
-    return String(dateStr).trim();
-  }
-
-  function getYear(dateStr) {
-    var m = String(dateStr || '').match(/^(\d{4})/);
-    return m ? m[1] : '';
-  }
-
-  function gridClassForCount(n) {
-    if (n <= 1) return 'grid-1';
-    if (n === 2) return 'grid-2';
-    if (n === 4) return 'grid-4';
-    return 'grid-3';
-  }
+  var R = window.MomentsRenderer;
+  if (!R) return;
+  var escapeHtml = R.escapeHtml;
+  var joinBase = R.joinBase;
+  var getYear = R.getYear;
 
   document.addEventListener('DOMContentLoaded', function () {
     var dataEl = document.getElementById('moments-data');
@@ -80,29 +30,14 @@
       payload = null;
     }
 
-    var allItems = (payload && Array.isArray(payload.items)) ? payload.items : [];
-    // 按时间倒序兜底排序
-    allItems = allItems.slice().sort(function (a, b) {
-      return String(b.date || '').localeCompare(String(a.date || ''));
-    });
+    var allItems = R.sortItems((payload && Array.isArray(payload.items)) ? payload.items : []);
 
     // 统计信息
-    var totalPhotos = 0;
-    var locationSet = {};
-    var tagCount = {};
-    var yearSet = {};
-    allItems.forEach(function (item) {
-      var imgs = Array.isArray(item.images) ? item.images : [];
-      totalPhotos += imgs.length;
-      if (item.location) locationSet[item.location] = true;
-      var y = getYear(item.date);
-      if (y) yearSet[y] = true;
-      (item.tags || []).forEach(function (tag) {
-        tagCount[tag] = (tagCount[tag] || 0) + 1;
-      });
-    });
-
-    var locationCount = Object.keys(locationSet).length;
+    var stats = R.computeStats(allItems);
+    var totalPhotos = stats.totalPhotos;
+    var locationCount = stats.locationCount;
+    var tagCount = stats.tagCount;
+    var years = stats.years;
     if (statsEl) {
       var parts = [
         '<span class="moments-stat"><strong>' + allItems.length + '</strong> 条动态</span>',
@@ -122,7 +57,6 @@
     var tags = Object.keys(tagCount).sort(function (a, b) {
       return tagCount[b] - tagCount[a] || a.localeCompare(b, 'zh-CN');
     });
-    var years = Object.keys(yearSet).sort(function (a, b) { return b.localeCompare(a); });
 
     if (toolbarEl && (tags.length > 0 || years.length > 1)) {
       toolbarEl.hidden = false;
@@ -195,64 +129,11 @@
     allItems.forEach(function (it) { itemById[it.id] = it; });
 
     function buildItemHtml(item) {
-      var imgs = Array.isArray(item.images) ? item.images : [];
-      var tagsHtml = (item.tags || []).map(function (t) {
-        return '<button type="button" class="moment-tag" data-filter-tag="' + escapeHtml(t) + '">#' + escapeHtml(t) + '</button>';
-      }).join('');
-
-      var bodyHtml = renderText(item.text);
-
-      var mediaHtml = '';
-      if (imgs.length > 0) {
-        var gClass = gridClassForCount(imgs.length);
-        var tiles = imgs.map(function (img, idx) {
-          var thumbSrc = joinBase(baseUrl, img.thumb || img.src);
-          var fullSrc = joinBase(baseUrl, img.src);
-          var alt = escapeHtml(img.caption || item.title || '照片');
-          var styleAttr = '';
-          var dimAttrs = '';
-          if (img.w && img.h) {
-            dimAttrs = ' width="' + img.w + '" height="' + img.h + '"';
-          }
-          if (imgs.length === 1 && img.w && img.h) {
-            styleAttr = ' style="aspect-ratio:' + img.w + '/' + img.h + '"';
-          }
-          return (
-            '<button type="button" class="moment-photo-tile" data-moment-id="' + escapeHtml(item.id) + '" data-photo-idx="' + idx + '" aria-label="查看大图 ' + (idx + 1) + '/' + imgs.length + '"' + styleAttr + '>' +
-              '<img src="' + escapeHtml(thumbSrc) + '" data-full="' + escapeHtml(fullSrc) + '" alt="' + alt + '"' + dimAttrs + ' loading="lazy" decoding="async">' +
-            '</button>'
-          );
-        }).join('');
-        mediaHtml = '<div class="moment-grid ' + gClass + '">' + tiles + '</div>';
-      }
-
-      var footerParts = [];
-      if (item.location) {
-        footerParts.push('<span class="moment-location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> ' + escapeHtml(item.location) + '</span>');
-      }
-      var footerHtml = footerParts.length > 0 ? '<footer class="moment-footer">' + footerParts.join('') + '</footer>' : '';
-
-      var titleHtml = item.title ? '<h3 class="moment-title">' + escapeHtml(item.title) + '</h3>' : '';
-
-      return (
-        '<article class="moment-card" data-id="' + escapeHtml(item.id) + '">' +
-          '<div class="moment-rail" aria-hidden="true"><span class="moment-dot"></span></div>' +
-          '<div class="moment-main">' +
-            '<header class="moment-header">' +
-              '<img class="moment-avatar" src="' + escapeHtml(authorAvatar) + '" alt="' + escapeHtml(authorName) + '" width="38" height="38">' +
-              '<div class="moment-meta">' +
-                '<div class="moment-author">' + escapeHtml(authorName) + '</div>' +
-                '<time class="moment-date">' + escapeHtml(formatDateDisplay(item.date)) + '</time>' +
-              '</div>' +
-              (tagsHtml ? '<div class="moment-tags">' + tagsHtml + '</div>' : '') +
-            '</header>' +
-            titleHtml +
-            (bodyHtml ? '<div class="moment-text">' + bodyHtml + '</div>' : '') +
-            mediaHtml +
-            footerHtml +
-          '</div>' +
-        '</article>'
-      );
+      return R.buildItemHtml(item, {
+        authorName: authorName,
+        authorAvatar: authorAvatar,
+        baseUrl: baseUrl
+      });
     }
 
     function renderFeed() {

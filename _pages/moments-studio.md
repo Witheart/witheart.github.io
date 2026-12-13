@@ -11,7 +11,7 @@ share: false
 related: false
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/moments-studio.css' | relative_url }}?v=2">
+<link rel="stylesheet" href="{{ '/assets/css/moments-studio.css' | relative_url }}?v=3">
 
 <div class="ms-studio" id="ms-studio" data-mobile-tab="editor">
   <!-- 顶部吸顶工作栏 -->
@@ -80,7 +80,12 @@ related: false
               <button type="button" data-md="italic" title="斜体 *文字*"><em>I</em></button>
               <button type="button" data-md="code" title="行内代码 `代码`">&lt;/&gt;</button>
               <button type="button" data-md="link" title="插入链接"><i class="fas fa-link" aria-hidden="true"></i></button>
+              <button type="button" id="ms-emoji-btn" title="插入 Emoji 表情" aria-expanded="false" aria-controls="ms-emoji-panel">😀</button>
             </div>
+          </div>
+          <div class="ms-emoji-panel" id="ms-emoji-panel" hidden>
+            <div class="ms-emoji-tabs" id="ms-emoji-tabs" role="tablist"></div>
+            <div class="ms-emoji-grid" id="ms-emoji-grid"></div>
           </div>
           <textarea id="ms-text" rows="4" placeholder="写下此刻的文字描述…… 支持 **加粗**、*斜体*、`代码`、[链接](https://...)"></textarea>
         </div>
@@ -239,4 +244,4 @@ related: false
   };
 </script>
 <script src="{{ '/assets/js/moments-renderer.js' | relative_url }}?v=1"></script>
-<script type="module" src="{{ '/assets/js/moments-studio/app.js' | relative_url }}?v=3"></script>
+<script type="module" src="{{ '/assets/js/moments-studio/app.js' | relative_url }}?v=4"></script>

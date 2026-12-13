@@ -372,9 +372,68 @@
   font-size: 0.78em;
   cursor: pointer;
 }
-.ms-md-tools button:hover {
+.ms-md-tools button:hover,
+.ms-md-tools button.is-active {
   border-color: var(--ms-accent);
   color: var(--ms-accent);
+}
+
+/* Emoji 选择面板 */
+.ms-emoji-panel {
+  margin-bottom: 0.45em;
+  border: 1px solid var(--ms-border);
+  border-radius: 10px;
+  background: var(--ms-bg);
+  overflow: hidden;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
+}
+.ms-emoji-tabs {
+  display: flex;
+  gap: 0.25em;
+  padding: 0.35em 0.45em;
+  border-bottom: 1px solid var(--ms-border);
+  background: var(--ms-surface);
+  overflow-x: auto;
+}
+.ms-emoji-tab {
+  border: none;
+  background: transparent;
+  color: var(--ms-muted);
+  font-size: 0.78em;
+  font-weight: 600;
+  padding: 0.24em 0.6em;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.ms-emoji-tab:hover {
+  color: var(--ms-text);
+}
+.ms-emoji-tab.is-active {
+  background: var(--ms-accent);
+  color: #fff;
+}
+.ms-emoji-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(34px, 1fr));
+  gap: 2px;
+  padding: 0.4em;
+  max-height: 168px;
+  overflow-y: auto;
+}
+.ms-emoji-item {
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  font-size: 1.25em;
+  line-height: 1;
+  padding: 0.28em 0;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.1s ease;
+}
+.ms-emoji-item:hover {
+  background: var(--ms-surface);
+  transform: scale(1.14);
 }
 
 .ms-field-row {

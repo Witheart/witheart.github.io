@@ -22,7 +22,62 @@ import {
 } from './github-api.js';
 
 const STORAGE_CONFIG_KEY = 'moments_studio_config_v1';
+const STORAGE_RECENT_EMOJI_KEY = 'moments_studio_recent_emoji_v1';
 const R = window.MomentsRenderer;
+
+const EMOJI_GROUPS = [
+  {
+    key: 'recent',
+    label: '常用',
+    items: []
+  },
+  {
+    key: 'face',
+    label: '表情',
+    items: [
+      '😀','😄','😁','😆','😅','😂','🤣','😊','😇','🙂','😉','😌','😍','🥰','😘','😋',
+      '😜','🤪','😎','🥳','😏','😒','😔','😴','🤯','🥺','😢','😭','😤','😠','😱','🤔',
+      '🫡','🤝','👍','👎','👏','🙌','🫶','✌️','👌','❤️','🧡','💛','💚','💙','💜','🖤',
+      '🤍','✨','🔥','🎉','💯','🌟','💫','🎵'
+    ]
+  },
+  {
+    key: 'nature',
+    label: '风景',
+    items: [
+      '☀️','🌤️','⛅','🌥️','🌦️','🌧️','⛈️','🌈','❄️','🌊','🌅','🌄','🌃','🌌','🏔️','⛰️',
+      '🌋','🏕️','🏖️','🏜️','🏝️','🌲','🌳','🌴','🌸','🌺','🌻','🍁','🍂','🌿','🌙','⭐'
+    ]
+  },
+  {
+    key: 'life',
+    label: '生活',
+    items: [
+      '☕','🍵','🧋','🍺','🍷','🥂','🍰','🧁','🍦','🍩','🍪','🍜','🍣','🍔','🍕','🍟',
+      '🥗','🍓','🍑','🍉','🍒','🥑','📸','🎞️','🎬','🎧','📚','💻','🎮','✈️','🚄','🚗',
+      '🚲','⛵','🏠','🛏️','🏃','🚶','🧳','🗺️'
+    ]
+  }
+];
+
+function loadRecentEmojis() {
+  try {
+    const raw = localStorage.getItem(STORAGE_RECENT_EMOJI_KEY);
+    const list = JSON.parse(raw || '[]');
+    return Array.isArray(list) ? list.filter((x) => typeof x === 'string' && x) : [];
+  } catch (_) {
+    return [];
+  }
+}
+
+function recordRecentEmoji(emoji) {
+  const prev = loadRecentEmojis().filter((e) => e !== emoji);
+  const next = [emoji, ...prev].slice(0, 16);
+  try {
+    localStorage.setItem(STORAGE_RECENT_EMOJI_KEY, JSON.stringify(next));
+  } catch (_) {}
+  return next;
+}
 
 function loadConfig() {
   const pageCfg = window.__MOMENTS_STUDIO_CONFIG__ || {};
@@ -106,6 +161,10 @@ document.addEventListener('DOMContentLoaded', () => {
     modeLabel: document.getElementById('ms-mode-label'),
     cancelEditBtn: document.getElementById('ms-cancel-edit-btn'),
     textInput: document.getElementById('ms-text'),
+    emojiBtn: document.getElementById('ms-emoji-btn'),
+    emojiPanel: document.getElementById('ms-emoji-panel'),
+    emojiTabs: document.getElementById('ms-emoji-tabs'),
+    emojiGrid: document.getElementById('ms-emoji-grid'),
     photoCount: document.getElementById('ms-photo-count'),
     dropzone: document.getElementById('ms-dropzone'),
     fileInput: document.getElementById('ms-file-input'),
@@ -883,7 +942,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // Markdown 快捷按钮
-  root.querySelectorAll('.ms-md-tools button').forEach((btn) => {
+  root.querySelectorAll('.ms-md-tools button[data-md]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const kind = btn.getAttribute('data-md');
       const ta = els.textInput;
@@ -901,6 +960,86 @@ document.addEventListener('DOMContentLoaded', () => {
       state.editor.text = ta.value;
       renderPreview();
     });
+  });
+
+  // Emoji 选择器
+  let activeEmojiGroup = loadRecentEmojis().length > 0 ? 'recent' : 'face';
+
+  function renderEmojiPicker() {
+    const recent = loadRecentEmojis();
+    const groups = EMOJI_GROUPS.filter((g) => g.key !== 'recent' || recent.length > 0);
+    if (!groups.some((g) => g.key === activeEmojiGroup)) {
+      activeEmojiGroup = groups[0].key;
+    }
+
+    els.emojiTabs.innerHTML = groups
+      .map(
+        (g) =>
+          `<button type="button" class="ms-emoji-tab${g.key === activeEmojiGroup ? ' is-active' : ''}" data-emoji-group="${g.key}">${g.label}</button>`
+      )
+      .join('');
+
+    const currentItems = activeEmojiGroup === 'recent'
+      ? recent
+      : (EMOJI_GROUPS.find((g) => g.key === activeEmojiGroup)?.items || []);
+
+    els.emojiGrid.innerHTML = currentItems
+      .map((em) => `<button type="button" class="ms-emoji-item" data-emoji="${em}" title="插入 ${em}">${em}</button>`)
+      .join('');
+  }
+
+  function closeEmojiPanel() {
+    els.emojiPanel.hidden = true;
+    els.emojiBtn.classList.remove('is-active');
+    els.emojiBtn.setAttribute('aria-expanded', 'false');
+  }
+
+  els.emojiBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const opening = els.emojiPanel.hidden;
+    if (opening) {
+      renderEmojiPicker();
+      els.emojiPanel.hidden = false;
+      els.emojiBtn.classList.add('is-active');
+      els.emojiBtn.setAttribute('aria-expanded', 'true');
+    } else {
+      closeEmojiPanel();
+    }
+  });
+
+  els.emojiTabs.addEventListener('click', (e) => {
+    const tab = e.target.closest('[data-emoji-group]');
+    if (!tab) return;
+    activeEmojiGroup = tab.getAttribute('data-emoji-group');
+    renderEmojiPicker();
+  });
+
+  els.emojiGrid.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-emoji]');
+    if (!btn) return;
+    const emoji = btn.getAttribute('data-emoji');
+    if (!emoji) return;
+    const ta = els.textInput;
+    const start = ta.selectionStart ?? ta.value.length;
+    const end = ta.selectionEnd ?? ta.value.length;
+    ta.value = ta.value.slice(0, start) + emoji + ta.value.slice(end);
+    const nextPos = start + emoji.length;
+    ta.focus();
+    ta.setSelectionRange(nextPos, nextPos);
+    state.editor.text = ta.value;
+    recordRecentEmoji(emoji);
+    renderPreview();
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!els.emojiPanel.hidden && !els.emojiPanel.contains(e.target) && e.target !== els.emojiBtn) {
+      closeEmojiPanel();
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !els.emojiPanel.hidden) {
+      closeEmojiPanel();
+    }
   });
 
   // 标签输入与快捷切换

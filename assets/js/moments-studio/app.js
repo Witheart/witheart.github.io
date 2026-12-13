@@ -111,6 +111,7 @@ document.addEventListener('DOMContentLoaded', () => {
     fileInput: document.getElementById('ms-file-input'),
     photoList: document.getElementById('ms-photo-list'),
     dateInput: document.getElementById('ms-date'),
+    nowDateBtn: document.getElementById('ms-now-date-btn'),
     exifTip: document.getElementById('ms-exif-tip'),
     exifDateVal: document.getElementById('ms-exif-date-val'),
     useExifBtn: document.getElementById('ms-use-exif-btn'),
@@ -234,6 +235,26 @@ document.addEventListener('DOMContentLoaded', () => {
     );
   }
 
+  function getSuggestedExifDate() {
+    for (const img of state.editor.images) {
+      if (img && img.exifDate) return img.exifDate;
+    }
+    return null;
+  }
+
+  function refreshExifTip() {
+    const suggested = getSuggestedExifDate();
+    const curDate = (state.editor.date || '').trim();
+    if (suggested && suggested !== curDate) {
+      state.editor.pendingExifDate = suggested;
+      els.exifDateVal.textContent = suggested;
+      els.exifTip.hidden = false;
+    } else {
+      state.editor.pendingExifDate = null;
+      els.exifTip.hidden = true;
+    }
+  }
+
   function syncFormFromEditor() {
     const ed = state.editor;
     if (ed.mode === 'edit') {
@@ -252,13 +273,7 @@ document.addEventListener('DOMContentLoaded', () => {
     els.titleInput.value = ed.title;
     els.moreOptions.open = Boolean(ed.title);
 
-    if (ed.pendingExifDate && !ed.dateTouchedByUser) {
-      els.exifDateVal.textContent = ed.pendingExifDate;
-      els.exifTip.hidden = false;
-    } else {
-      els.exifTip.hidden = true;
-    }
-
+    refreshExifTip();
     renderSelectedTags();
     renderSuggestedMeta();
     renderPhotoEditorList();
@@ -475,16 +490,9 @@ document.addEventListener('DOMContentLoaded', () => {
           ext: result.ext,
           caption: '',
           originalSize: result.originalSize,
-          compressedSize: result.compressedSize
+          compressedSize: result.compressedSize,
+          exifDate: result.exifDate || null
         });
-        if (
-          state.editor.mode === 'create' &&
-          !state.editor.dateTouchedByUser &&
-          !state.editor.pendingExifDate &&
-          result.exifDate
-        ) {
-          state.editor.pendingExifDate = result.exifDate;
-        }
       } catch (err) {
         errors.push(`${file.name}: ${err.message || err}`);
       }
@@ -849,14 +857,19 @@ document.addEventListener('DOMContentLoaded', () => {
   els.dateInput.addEventListener('input', () => {
     state.editor.date = els.dateInput.value;
     state.editor.dateTouchedByUser = true;
-    els.exifTip.hidden = true;
+    refreshExifTip();
+    renderPreview();
+  });
+  els.nowDateBtn.addEventListener('click', () => {
+    state.editor.date = formatNowDateTime();
+    state.editor.dateTouchedByUser = true;
+    syncFormFromEditor();
     renderPreview();
   });
   els.useExifBtn.addEventListener('click', () => {
     if (!state.editor.pendingExifDate) return;
     state.editor.date = state.editor.pendingExifDate;
     state.editor.dateTouchedByUser = true;
-    state.editor.pendingExifDate = null;
     syncFormFromEditor();
     renderPreview();
   });
@@ -976,6 +989,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const tmp = state.editor.images[idx];
         state.editor.images[idx] = state.editor.images[target];
         state.editor.images[target] = tmp;
+        refreshExifTip();
         renderPhotoEditorList();
         renderPreview();
       }
@@ -985,6 +999,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (delBtn) {
       const idx = parseInt(delBtn.getAttribute('data-del-photo'), 10);
       state.editor.images.splice(idx, 1);
+      refreshExifTip();
       renderPhotoEditorList();
       renderPreview();
     }
@@ -1028,6 +1043,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (targetIdx !== state.dragPhotoIdx && targetIdx >= 0) {
       const [moved] = state.editor.images.splice(state.dragPhotoIdx, 1);
       state.editor.images.splice(targetIdx, 0, moved);
+      refreshExifTip();
       renderPhotoEditorList();
       renderPreview();
     }

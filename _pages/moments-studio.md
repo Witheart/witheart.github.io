@@ -101,7 +101,10 @@ related: false
         <!-- 时间与 EXIF 提示 -->
         <div class="ms-field-row">
           <div class="ms-field">
-            <label for="ms-date">时间</label>
+            <div class="ms-field-head">
+              <label for="ms-date">时间</label>
+              <button type="button" class="ms-link-btn" id="ms-now-date-btn" title="填入当前时间">设为现在</button>
+            </div>
             <input type="text" id="ms-date" placeholder="YYYY-MM-DD HH:mm" autocomplete="off">
             <div class="ms-exif-tip" id="ms-exif-tip" hidden>
               <span>检测到拍摄时间 <strong id="ms-exif-date-val"></strong></span>
@@ -236,4 +239,4 @@ related: false
   };
 </script>
 <script src="{{ '/assets/js/moments-renderer.js' | relative_url }}?v=1"></script>
-<script type="module" src="{{ '/assets/js/moments-studio/app.js' | relative_url }}?v=2"></script>
+<script type="module" src="{{ '/assets/js/moments-studio/app.js' | relative_url }}?v=3"></script>

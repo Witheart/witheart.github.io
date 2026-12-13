@@ -210,7 +210,7 @@ function renderToBlob(source, width, height, mime, quality) {
 export async function processImageFile(file) {
   let exifDate = null;
   try {
-    const headSlice = await file.slice(0, 131072).arrayBuffer();
+    const headSlice = await file.slice(0, 262144).arrayBuffer();
     exifDate = parseJpegExifDate(headSlice);
   } catch (_) {
     exifDate = null;
